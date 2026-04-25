@@ -1,0 +1,36 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   freq   R-squared:                       0.377
+Model:                            OLS   Adj. R-squared:                  0.337
+Method:                 Least Squares   F-statistic:                     339.9
+Date:                Mon, 16 Feb 2026   Prob (F-statistic):           1.41e-09
+Time:                        16:28:37   Log-Likelihood:                 501.99
+No. Observations:                 200   AIC:                            -978.0
+Df Residuals:                     187   BIC:                            -935.1
+Df Model:                          12                                         
+Covariance Type:              cluster                                         
+====================================================================================================================
+                                                       coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------
+Intercept                                            0.0500   1.43e-17    3.5e+15      0.000       0.050       0.050
+C(source_file)[T.bacillus_subtilis.fasta]        -1.325e-08   2.01e-17  -6.59e+08      0.000   -1.32e-08   -1.32e-08
+C(source_file)[T.drosophila_melanogaster.fasta]  -1.729e-06   2.49e-17  -6.94e+10      0.000   -1.73e-06   -1.73e-06
+C(source_file)[T.ecoli.fasta]                     -3.79e-07   1.77e-17  -2.14e+10      0.000   -3.79e-07   -3.79e-07
+C(source_file)[T.halobacterium_sp.fasta]          2.707e-08   1.81e-17   1.49e+09      0.000    2.71e-08    2.71e-08
+C(source_file)[T.homo_sapiens.fasta]             -1.044e-05   1.69e-17  -6.18e+11      0.000   -1.04e-05   -1.04e-05
+C(source_file)[T.methanococcus_jannaschii.fasta] -1.555e-06   1.46e-17  -1.07e+11      0.000   -1.56e-06   -1.56e-06
+C(source_file)[T.mycoplasma_pneumoniae.fasta]     2.707e-08    4.2e-17   6.45e+08      0.000    2.71e-08    2.71e-08
+C(source_file)[T.saccharomyces_cerevisiae.fasta]  2.707e-08   2.41e-17   1.12e+09      0.000    2.71e-08    2.71e-08
+C(source_file)[T.synechocystis.fasta]            -1.747e-08   1.86e-17  -9.38e+08      0.000   -1.75e-08   -1.75e-08
+dGf_abs                                             -0.0015      0.001     -1.848      0.065      -0.003    8.93e-05
+biosyn_cost                                         -0.0115      0.000    -25.874      0.000      -0.012      -0.011
+codon_deg                                            0.0059      0.001      4.194      0.000       0.003       0.009
+==============================================================================
+Omnibus:                       35.623   Durbin-Watson:                   1.943
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               49.602
+Skew:                           1.072   Prob(JB):                     1.69e-11
+Kurtosis:                       4.164   Cond. No.                         12.8
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)

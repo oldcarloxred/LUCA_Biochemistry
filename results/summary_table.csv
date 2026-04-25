@@ -1,0 +1,19 @@
+Category,Metric,Value,Interpretation
+Dataset,LUCA total residues,"496,253,586",Largest ancestral proteome analysis
+Dataset,Species coverage,"4,881 (3 domains)",Bacteria + Archaea + Eukarya
+Dataset,Validation residues,"7,668,886",Independent test set
+Thermodynamics,Pearson r (ΔG vs freq),r = -0.761***,Strong negative correlation
+Thermodynamics,Variance explained,R² = 57.9%,58% by thermodynamics alone
+Thermodynamics,95% CI (bootstrap),"[-0.88, -0.59]",Robust uncertainty estimate
+Prebiotic,Murchison correlation,ρ = 0.78**,LUCA ~ meteoritic abundances
+ML Model,Algorithm,Ridge Regression,Regularized linear model
+ML Model,R² (nested LOO-CV),0.616,Rigorous cross-validation
+ML Model,Spearman ρ,0.80,Ranking preservation
+ML Model,Features,16 engineered,"4 categories, SHAP interpreted"
+Validation,Miller-Urey (prebiotic),ρ = 0.75**,Predicts prebiotic synthesis
+Validation,Modern organisms,ρ = 0.83***,Generalizes to extant life
+Validation,E. coli K-12,ρ = 0.94***,Exceptional model fit
+Exoplanets,Mean correlation,ρ = 0.80 ± 0.04,Across 10 scenarios
+Exoplanets,Best scenario,Super-Earth Ocean (ρ = 0.87),High pressure favors stability
+Interpretability,Top SHAP feature,codons (0.0052),Genetic code degeneracy
+Interpretability,Synergy gain,+27%,Combined > sum of parts

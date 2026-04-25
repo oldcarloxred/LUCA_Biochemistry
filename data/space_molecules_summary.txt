@@ -1,0 +1,225 @@
+======================================================================
+CAPÍTULO 5: AMINOÁCIDOS EXTRATERRESTRES
+The Universal Biochemical Code
+======================================================================
+
+RESUMEN EJECUTIVO
+----------------------------------------
+De los 20 aminoácidos proteinogénicos estándar:
+  • 8 han sido detectados en meteoritos/cometas
+  • 12 NO han sido detectados en el espacio
+  • GLICINA es el más abundante universalmente
+
+======================================================================
+AMINOÁCIDOS DETECTADOS EN EL ESPACIO (8 de 20)
+======================================================================
+
+# 1  Glycine              (G  )
+     Abundancia: 1500-8000 ppb
+     Fuentes: Meteoritos, Cometa 67P, Cometa Wild 2, Ryugu
+     Nota: El más simple, puede formarse sin agua líquida
+
+# 2  Alanine              (A  )
+     Abundancia: 150-3500 ppb
+     Fuentes: Meteoritos, Ryugu
+     Nota: Segundo más abundante en CM2
+
+# 5  Glutamic acid        (E  )
+     Abundancia: 40-500 ppb
+     Fuentes: Meteoritos, Ryugu
+     Nota: Aminoácido ácido
+
+# 6  Valine               (V  )
+     Abundancia: 50-600 ppb
+     Fuentes: Meteoritos, Ryugu
+     Nota: Aminoácido hidrofóbico ramificado
+
+# 7  Aspartic acid        (D  )
+     Abundancia: 50-300 ppb
+     Fuentes: Meteoritos, Ryugu
+     Nota: Aminoácido ácido
+
+# 8  Leucine              (L  )
+     Abundancia: 100-200 ppb
+     Fuentes: Meteoritos
+     Nota: Aminoácido hidrofóbico
+
+# 9  Isoleucine           (I  )
+     Abundancia: 50-150 ppb
+     Fuentes: Meteoritos
+     Nota: Aminoácido hidrofóbico ramificado
+
+#10  Proline              (P  )
+     Abundancia: 50-100 ppb
+     Fuentes: Meteoritos
+     Nota: Aminoácido cíclico
+
+======================================================================
+AMINOÁCIDOS NO DETECTADOS EN ESPACIO (12 de 20)
+======================================================================
+
+  • Phenylalanine   (F): Biosíntesis compleja, anillo aromático
+  • Tryptophan      (W): Más complejo de los 20, requiere biosíntesis
+  • Methionine      (M): Contiene azufre, posible contaminante
+  • Cysteine        (C): Contiene azufre, muy reactivo
+  • Tyrosine        (Y): Derivado de fenilalanina
+  • Histidine       (H): Anillo imidazol complejo
+  • Lysine          (K): Cadena larga con grupo amino
+  • Arginine        (R): Grupo guanidino complejo
+  • Asparagine      (N): Amida, se degrada fácilmente
+  • Glutamine       (Q): Amida, se degrada fácilmente
+  • Serine          (S): Posible contaminante terrestre
+  • Threonine       (T): Posible contaminante terrestre
+
+======================================================================
+METEORITOS ANALIZADOS
+======================================================================
+
+▶ Murchison
+  Tipo: CM2 carbonaceous chondrite
+  Aminoácidos totales: 70
+  Proteinogénicos: 8
+  Hallazgos clave:
+    - Glicina es el aminoácido más abundante (~3 ppm)
+    - 8 aminoácidos proteinogénicos detectados
+    - Aminoácidos racémicos (D/L ≈ 1) confirman origen extraterrestre
+
+▶ Orgueil
+  Tipo: CI1 carbonaceous chondrite
+  Aminoácidos totales: 20
+  Proteinogénicos: 6
+  Hallazgos clave:
+    - β-alanina es más abundante que glicina (diferente a CM)
+    - Posible origen cometario del cuerpo padre
+    - Alteración acuosa más intensa que Murchison
+
+▶ Murray
+  Tipo: CM2 carbonaceous chondrite
+  Aminoácidos totales: 40
+  Proteinogénicos: 7
+  Hallazgos clave:
+    - Distribución similar a Murchison
+    - Confirmó que CM2 son ricos en aminoácidos α
+
+▶ Ryugu
+  Tipo: C-type asteroid (similar to CI/CM)
+  Aminoácidos totales: 15
+  Proteinogénicos: 5
+  Hallazgos clave:
+    - 15 tipos de aminoácidos detectados
+    - Aminoácidos racémicos (D/L ≈ 1) confirman origen extraterrestre
+    - Primera muestra de asteroide sin contaminación terrestre
+
+▶ GRA 95229
+  Tipo: CR2 carbonaceous chondrite
+  Aminoácidos totales: N/A
+  Proteinogénicos: N/A
+  Hallazgos clave:
+    - CR2 tienen hasta 100x más aminoácidos que CM
+    - Condiciones más reducidas preservaron aminoácidos
+    - Glicina y alanina dominan la distribución
+
+======================================================================
+COMETAS ANALIZADOS
+======================================================================
+
+▶ 67P/Churyumov-Gerasimenko
+  Tipo: Jupiter-family comet
+  Misión: ESA Rosetta
+  Aminoácidos: Glycine
+  Hallazgos clave:
+    - Primera detección inequívoca de glicina en un cometa
+    - Glicina correlacionada con polvo (liberada de granos)
+    - Glicina puede formarse sin agua líquida
+
+▶ Wild 2 (81P)
+  Tipo: Jupiter-family comet
+  Misión: NASA Stardust
+  Aminoácidos: Glycine, β-alanine (tentativo)
+  Hallazgos clave:
+    - Glicina detectada en aerogel de captura
+    - Firma isotópica 13C confirma origen extraterrestre
+    - Ratio β-alanina/glicina: 0.05-0.5
+
+▶ 2I/Borisov
+  Tipo: INTERSTELLAR COMET
+  Misión: N/A
+  Hallazgos clave:
+    - Ratio CO/H2O 9-26x mayor que cometas del Sistema Solar
+    - HCN detectado - precursor de aminoácidos
+    - Formado en región muy fría (<-250°C)
+
+======================================================================
+🌟 COMETA INTERESTELAR: 2I/BORISOV
+======================================================================
+
+Origen: Sistema estelar externo (posiblemente enana roja)
+Descubierto: 2019-08-30
+Significado: Primer objeto de otro sistema estelar estudiado químicamente
+
+Moléculas detectadas:
+  • H2O (agua)
+  • CO (monóxido de carbono) - extremadamente alto
+  • HCN (cianuro de hidrógeno)
+  • CN (cianógeno)
+  • C2 (carbono diatómico)
+
+Ratio CO/H2O: 35-155% (vs 4% promedio Solar)
+
+Hallazgos clave:
+  • Ratio CO/H2O 9-26x mayor que cometas del Sistema Solar
+  • HCN detectado - precursor de aminoácidos
+  • Formado en región muy fría (<-250°C)
+  • Química similar pero no idéntica a cometas locales
+  • Demuestra que química orgánica es universal entre sistemas estelares
+
+======================================================================
+MEDIO INTERESTELAR (ISM)
+======================================================================
+
+Estado de detección de glicina:
+  • Detectada directamente: No
+  • Isómero detectado: Sí (Glicolamida, 2023)
+  • Precursores detectados: Sí
+
+Precursores de aminoácidos en ISM:
+  • Methylamine (CH3NH2): Precursor directo de glicina
+  • Formaldehyde (H2CO): Precursor en síntesis Strecker
+  • Hydrogen cyanide (HCN): Precursor en síntesis Strecker
+  • Ammonia (NH3): Fuente de nitrógeno para aminoácidos
+  • Glycolamide (NH2C(O)CH2OH): Isómero de glicina, detectado 2023
+
+======================================================================
+COMPARACIÓN PRELIMINAR: LUCA vs ESPACIO
+======================================================================
+
+AA   Nombre             LUCA %     En Espacio   Rank Esp.
+------------------------------------------------------------
+L    Leucine            10.32%     ✓ Sí         8
+A    Alanine            9.89%      ✓ Sí         2
+G    Glycine            7.97%      ✓ Sí         1
+V    Valine             7.93%      ✓ Sí         6
+E    Glutamic acid      6.13%      ✓ Sí         5
+I    Isoleucine         6.10%      ✓ Sí         9
+R    Arginine           5.92%      ✗ No         -
+S    Serine             5.63%      ✗ No         -
+D    Aspartic acid      5.49%      ✓ Sí         7
+T    Threonine          5.44%      ✗ No         -
+K    Lysine             4.71%      ✗ No         -
+P    Proline            4.68%      ✓ Sí         10
+F    Phenylalanine      3.94%      ✗ No         -
+Q    Glutamine          3.38%      ✗ No         -
+N    Asparagine         3.19%      ✗ No         -
+Y    Tyrosine           2.64%      ✗ No         -
+M    Methionine         2.52%      ✗ No         -
+H    Histidine          2.03%      ✗ No         -
+W    Tryptophan         1.16%      ✗ No         -
+C    Cysteine           0.92%      ✗ No         -
+
+======================================================================
+ARCHIVOS GENERADOS:
+  • space_aminoacids.json
+  • meteorite_aminoacids.csv
+  • space_molecules_summary.txt
+  • space_vs_luca_comparison.json
+======================================================================

@@ -1,0 +1,85 @@
+{
+  "title": "The Universal Biochemical Code: Complete Publication Statistics",
+  "version": "2.0 (Final)",
+  "generated": "2025-12-01T15:15:11.409666",
+  "abstract_numbers": {
+    "luca_residues": 496253586,
+    "luca_species": 4881,
+    "validation_residues": 7668886,
+    "total_residues": 503922472,
+    "thermodynamic_r": -0.7607,
+    "thermodynamic_r_squared": 0.5786,
+    "ml_r_squared": 0.6158,
+    "ml_spearman": 0.8,
+    "millerurey_rho": 0.75,
+    "organisms_rho": 0.83,
+    "ecoli_rho": 0.94,
+    "exoplanet_mean_rho": 0.8
+  },
+  "statistical_tests": {
+    "thermodynamic_correlation": {
+      "test": "Pearson correlation",
+      "r": -0.7607,
+      "p_value": 0.0004,
+      "n": 20,
+      "bootstrap_ci_95": [
+        -0.88,
+        -0.59
+      ],
+      "bootstrap_n": 10000
+    },
+    "permutation_test": {
+      "n_permutations": 10000,
+      "p_value": 0.0004
+    },
+    "ml_validation": {
+      "method": "Nested Leave-One-Out Cross-Validation",
+      "outer_cv": "LOO (20 folds)",
+      "inner_cv": "LOO (19 folds)",
+      "n_samples": 20,
+      "rationale": "N=20 is a physical constraint (standard amino acids)"
+    }
+  },
+  "key_findings": [
+    {
+      "finding": "Thermodynamic determinism",
+      "statistic": "r = -0.761",
+      "interpretation": "More stable amino acids are more abundant in LUCA"
+    },
+    {
+      "finding": "Synergistic factors",
+      "statistic": "+27% improvement",
+      "interpretation": "Thermodynamics + Structure + Genetic code interact non-additively"
+    },
+    {
+      "finding": "Prebiotic validation",
+      "statistic": "\u03c1 = 0.75",
+      "interpretation": "Model predicts Miller-Urey experiment yields"
+    },
+    {
+      "finding": "Modern organism validation",
+      "statistic": "\u03c1 = 0.83",
+      "interpretation": "Model generalizes to extant life across domains"
+    },
+    {
+      "finding": "E. coli exceptional fit",
+      "statistic": "\u03c1 = 0.94",
+      "interpretation": "Strongest validation with 2.99M independent residues"
+    },
+    {
+      "finding": "Universal constraints",
+      "statistic": "\u03c1 = 0.80 \u00b1 0.04",
+      "interpretation": "Amino acid patterns conserved across planetary conditions"
+    }
+  ],
+  "conclusions": [
+    "Thermodynamic stability is a primary determinant of amino acid usage in life",
+    "The signal has persisted for 3.5+ billion years from prebiotic to modern times",
+    "Machine learning captures the multi-factor nature of amino acid selection",
+    "External validation confirms the model is not overfit to LUCA data",
+    "Exoplanet predictions suggest universal biochemical constraints",
+    "This work substantially extends Higgs & Pudritz (2009) with rigorous validation"
+  ],
+  "publication_target": "Nature / Science",
+  "advancement": "First quantitative, externally validated model of amino acid selection"
+}

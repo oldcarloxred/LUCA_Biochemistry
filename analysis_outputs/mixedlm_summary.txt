@@ -1,0 +1,18 @@
+        Mixed Linear Model Regression Results
+======================================================
+Model:            MixedLM Dependent Variable: freq    
+No. Observations: 200     Method:             ML      
+No. Groups:       10      Scale:              0.0004  
+Min. group size:  20      Log-Likelihood:     502.3550
+Max. group size:  20      Converged:          Yes     
+Mean group size:  20.0                                
+------------------------------------------------------
+            Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+------------------------------------------------------
+Intercept    0.056    0.011  5.148 0.000  0.035  0.077
+dGf_abs     -0.001    0.001 -1.315 0.189 -0.003  0.001
+biosyn_cost -0.002    0.000 -4.623 0.000 -0.002 -0.001
+codon_deg    0.005    0.001  3.893 0.000  0.002  0.007
+mw           0.000    0.000  0.856 0.392 -0.000  0.000
+Group Var    0.000                                    
+======================================================

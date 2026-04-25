@@ -1,0 +1,34 @@
+{
+  "date": "2025-11-30 12:23:16",
+  "organisms": {
+    "methanopyrus_kandleri": {
+      "name": "Methanopyrus kandleri AV19",
+      "taxonomy_id": "190192",
+      "file": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\organism_proteomes\\methanopyrus_kandleri.fasta",
+      "downloaded": true
+    },
+    "pyrococcus_furiosus": {
+      "name": "Pyrococcus furiosus DSM 3638",
+      "taxonomy_id": "186497",
+      "file": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\organism_proteomes\\pyrococcus_furiosus.fasta",
+      "downloaded": true
+    },
+    "thermococcus_gammatolerans": {
+      "name": "Thermococcus gammatolerans EJ3",
+      "taxonomy_id": "593117",
+      "file": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\organism_proteomes\\thermococcus_gammatolerans.fasta",
+      "downloaded": true
+    },
+    "escherichia_coli": {
+      "name": "Escherichia coli K-12 MG1655",
+      "taxonomy_id": "511145",
+      "file": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\organism_proteomes\\escherichia_coli.fasta",
+      "downloaded": true
+    }
+  },
+  "summary": {
+    "total_organisms": 4,
+    "successfully_downloaded": 4,
+    "failed": 0
+  }
+}

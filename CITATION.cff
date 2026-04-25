@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: >-
+  LUCA_Biochemistry — Thermodynamic determinism of the universal
+  amino-acid alphabet
+message: If you use this work, please cite it using this metadata.
+type: software
+authors:
+  - alias: oldcarloxred
+date-released: "2026-04-21"
+doi: 10.5281/zenodo.xxxxxxx
+url: https://github.com/oldcarloxred/LUCA_Biochemistry
+license: MIT
+keywords:
+  - origin of life
+  - LUCA
+  - amino acid composition
+  - thermodynamics
+  - HKF model
+  - astrobiology
+  - Miller-Urey
+  - prebiotic chemistry
+  - Weiss 2016
+  - universal biochemistry

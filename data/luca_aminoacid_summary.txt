@@ -1,0 +1,70 @@
+======================================================================
+INVENTARIO DE AMINOÁCIDOS DE LUCA
+The Universal Biochemical Code - Capítulo 4
+======================================================================
+
+RESUMEN GENERAL
+----------------------------------------
+Archivos KO analizados:    185
+Secuencias procesadas:     1.302.200
+Residuos estándar:         496.502.223
+Caracteres no estándar:    6.862
+Fecha de análisis:         2025-11-27 10:57:43
+
+FRECUENCIA DE AMINOÁCIDOS (ordenado por abundancia)
+----------------------------------------------------------------------
+Rank  AA  Nombre            Conteo         Frecuencia         %
+----------------------------------------------------------------------
+1     L   Leucine           51.261.653     0.103246     10.32%
+2     A   Alanine           49.087.468     0.098867      9.89%
+3     G   Glycine           39.560.225     0.079678      7.97%
+4     V   Valine            39.391.293     0.079338      7.93%
+5     E   Glutamic acid     30.451.949     0.061333      6.13%
+6     I   Isoleucine        30.293.854     0.061015      6.10%
+7     R   Arginine          29.405.906     0.059226      5.92%
+8     S   Serine            27.944.140     0.056282      5.63%
+9     D   Aspartic acid     27.237.182     0.054858      5.49%
+10    T   Threonine         27.032.921     0.054447      5.44%
+11    K   Lysine            23.403.869     0.047137      4.71%
+12    P   Proline           23.225.532     0.046778      4.68%
+13    F   Phenylalanine     19.575.721     0.039427      3.94%
+14    Q   Glutamine         16.764.112     0.033764      3.38%
+15    N   Asparagine        15.848.998     0.031921      3.19%
+16    Y   Tyrosine          13.121.395     0.026428      2.64%
+17    M   Methionine        12.529.202     0.025235      2.52%
+18    H   Histidine         10.079.599     0.020301      2.03%
+19    W   Tryptophan        5.736.165      0.011553      1.16%
+20    C   Cysteine          4.551.039      0.009166      0.92%
+----------------------------------------------------------------------
+
+AMINOÁCIDOS MÁS ABUNDANTES (Top 5)
+----------------------------------------
+  1. Leucine (L): 10.32%
+  2. Alanine (A): 9.89%
+  3. Glycine (G): 7.97%
+  4. Valine (V): 7.93%
+  5. Glutamic acid (E): 6.13%
+
+AMINOÁCIDOS MENOS ABUNDANTES (Bottom 5)
+----------------------------------------
+  16. Tyrosine (Y): 2.64%
+  17. Methionine (M): 2.52%
+  18. Histidine (H): 2.03%
+  19. Tryptophan (W): 1.16%
+  20. Cysteine (C): 0.92%
+
+CARACTERES NO ESTÁNDAR ENCONTRADOS
+----------------------------------------
+  'X': 6.006
+  'U': 814
+  'B': 22
+  'Z': 10
+  'J': 10
+
+======================================================================
+ARCHIVOS GENERADOS:
+  - luca_aminoacid_inventory.json
+  - luca_aminoacid_frequencies.csv
+  - luca_aminoacid_per_ko.csv
+  - luca_aminoacid_summary.txt
+======================================================================

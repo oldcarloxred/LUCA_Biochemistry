@@ -1,0 +1,82 @@
+{
+  "groups": {
+    "detected": {
+      "aminoacids": [
+        "G",
+        "A",
+        "E",
+        "V",
+        "D",
+        "L",
+        "I",
+        "P"
+      ],
+      "n": 8,
+      "luca_frequencies": [
+        0.08,
+        0.1,
+        0.06,
+        0.08,
+        0.05,
+        0.1,
+        0.06,
+        0.05
+      ],
+      "mean": 0.07,
+      "median": 0.07,
+      "std": 0.02,
+      "sum_percentage": 0.59
+    },
+    "undetected": {
+      "aminoacids": [
+        "F",
+        "W",
+        "M",
+        "C",
+        "Y",
+        "H",
+        "K",
+        "R",
+        "N",
+        "Q",
+        "S",
+        "T"
+      ],
+      "n": 12,
+      "luca_frequencies": [
+        0.04,
+        0.01,
+        0.03,
+        0.01,
+        0.03,
+        0.02,
+        0.05,
+        0.06,
+        0.03,
+        0.03,
+        0.06,
+        0.05
+      ],
+      "mean": 0.03,
+      "median": 0.03,
+      "std": 0.02,
+      "sum_percentage": 0.41
+    }
+  },
+  "mann_whitney_u": {
+    "statistic": 90.0,
+    "p_value_two_sided": 0.000476,
+    "p_value_greater": 0.000238,
+    "significant_005": 1,
+    "interpretation": "Extremadamente significativo (p < 0.001)"
+  },
+  "t_test": {
+    "t_statistic": 4.567,
+    "p_value": 0.000239
+  },
+  "effect_size": {
+    "cohens_d": 2.161,
+    "interpretation": "Grande"
+  },
+  "ratio_detected_to_undetected": 2.12
+}

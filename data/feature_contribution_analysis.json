@@ -1,0 +1,105 @@
+{
+  "models": [
+    {
+      "model": "1_Genetic_Code_Only",
+      "features": [
+        "codons"
+      ],
+      "n_features": 1,
+      "r2": 0.34439375851898557,
+      "mae": 0.01772789724544844,
+      "spearman_rho": 0.4947368421052631,
+      "spearman_p": 0.02657864740545714
+    },
+    {
+      "model": "2_Thermodynamics_Only",
+      "features": [
+        "abs_delta_g",
+        "log_abs_dg"
+      ],
+      "n_features": 2,
+      "r2": 0.3279654554157517,
+      "mae": 0.016240002916520876,
+      "spearman_rho": 0.6812030075187969,
+      "spearman_p": 0.0009435725086737288
+    },
+    {
+      "model": "3_Structure_Only",
+      "features": [
+        "complexity",
+        "mw",
+        "heavy_atoms",
+        "carbon_atoms",
+        "sqrt_complexity",
+        "log_mw"
+      ],
+      "n_features": 6,
+      "r2": 0.33997964650414814,
+      "mae": 0.016687875579992368,
+      "spearman_rho": 0.7172932330827068,
+      "spearman_p": 0.0003711409336667313
+    },
+    {
+      "model": "4_Thermo+Structure",
+      "features": [
+        "abs_delta_g",
+        "log_abs_dg",
+        "complexity",
+        "mw",
+        "heavy_atoms",
+        "carbon_atoms",
+        "sqrt_complexity",
+        "log_mw",
+        "dg_per_carbon",
+        "dg_per_heavy",
+        "carbon_ratio",
+        "complexity_per_mw",
+        "dg_complexity",
+        "dg_mw"
+      ],
+      "n_features": 14,
+      "r2": 0.35127241583419744,
+      "mae": 0.017349244414623478,
+      "spearman_rho": 0.6390977443609022,
+      "spearman_p": 0.002416579396833125
+    },
+    {
+      "model": "5_Full_Model",
+      "features": [
+        "abs_delta_g",
+        "complexity",
+        "mw",
+        "heavy_atoms",
+        "carbon_atoms",
+        "codons",
+        "log_abs_dg",
+        "sqrt_complexity",
+        "log_mw",
+        "dg_per_carbon",
+        "dg_per_heavy",
+        "carbon_ratio",
+        "complexity_per_mw",
+        "dg_complexity",
+        "dg_mw",
+        "codons_complexity"
+      ],
+      "n_features": 16,
+      "r2": 0.41951276666187964,
+      "mae": 0.015098776511382982,
+      "spearman_rho": 0.7353383458646616,
+      "spearman_p": 0.0002205569821210309
+    }
+  ],
+  "interpretation": {
+    "genetic_code_only": 0.34439375851898557,
+    "thermodynamics_only": 0.3279654554157517,
+    "structure_only": 0.33997964650414814,
+    "thermo_structure": 0.35127241583419744,
+    "full_model": 0.41951276666187964
+  },
+  "key_findings": {
+    "thermodynamics_outperforms_genetic_code": false,
+    "r2_difference_thermo_vs_genetic": -0.016428303103233843,
+    "full_model_best": true
+  }
+}

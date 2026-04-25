@@ -1,0 +1,60 @@
+================================================================================
+DATOS DE VALIDACIÓN EXTERNA - RESUMEN
+================================================================================
+
+OBJETIVO:
+Estos datos NO se usan para entrenamiento del modelo.
+Se usan para VALIDACIÓN EXTERNA después de entrenar con LUCA.
+Esto evita circularidad y demuestra poder predictivo real.
+
+1. DATOS MILLER-UREY
+----------------------------------------
+Experimentos incluidos: 5
+AA detectados (consenso): 13/20
+AA NO detectados: 7/20
+Detectados: G, A, D, E, V, S, L, I, P, T, M, C, F
+NO detectados: Y, H, N, Q, K, R, W
+
+Top 5 en Miller-Urey (consenso):
+  1. G: 0.380
+  2. A: 0.260
+  3. D: 0.085
+  4. E: 0.080
+  5. V: 0.065
+
+2. DATOS DE ORGANISMOS
+----------------------------------------
+Organismos incluidos: 4
+
+Methanopyrus kandleri:
+  Dominio: Archaea
+  Ambiente: Hyperthermophile (90-110°C)
+  Temperatura óptima: 98°C
+  Fuente: Literature approximate - NEEDS DOWNLOAD
+
+Pyrococcus furiosus:
+  Dominio: Archaea
+  Ambiente: Hyperthermophile (70-103°C)
+  Temperatura óptima: 100°C
+  Fuente: Literature approximate - NEEDS DOWNLOAD
+
+Thermococcus gammatolerans:
+  Dominio: Archaea
+  Ambiente: Hyperthermophile + radioresistant
+  Temperatura óptima: 88°C
+  Fuente: Literature approximate - NEEDS DOWNLOAD
+
+Escherichia coli K12:
+  Dominio: Bacteria
+  Ambiente: Mesophile (37°C)
+  Fuente: Literature well-characterized
+
+
+3. SIGUIENTE PASO
+----------------------------------------
+⚠️  IMPORTANTE: Los datos de organismos son PLACEHOLDERS.
+    Deben descargarse de NCBI/UniProt usando script dedicado.
+
+Ejecutar: python scripts/09b_download_organism_proteomes.py
+
+Fecha de compilación: 2025-11-30 12:08:47

@@ -1,0 +1,230 @@
+{
+  "metadata": {
+    "project": "The Universal Biochemical Code",
+    "chapter": 4,
+    "description": "Amino acid inventory of LUCA proteins",
+    "date": "2025-11-27T10:57:43.622603",
+    "source": "Weiss et al. 2016 LUCA genes via KEGG"
+  },
+  "summary": {
+    "total_ko_analyzed": 185,
+    "total_sequences": 1302200,
+    "total_standard_residues": 496502223,
+    "total_non_standard": 6862
+  },
+  "global_counts": {
+    "A": 49087468,
+    "C": 4551039,
+    "D": 27237182,
+    "E": 30451949,
+    "F": 19575721,
+    "G": 39560225,
+    "H": 10079599,
+    "I": 30293854,
+    "K": 23403869,
+    "L": 51261653,
+    "M": 12529202,
+    "N": 15848998,
+    "P": 23225532,
+    "Q": 16764112,
+    "R": 29405906,
+    "S": 27944140,
+    "T": 27032921,
+    "V": 39391293,
+    "W": 5736165,
+    "Y": 13121395
+  },
+  "global_frequencies": {
+    "A": 0.09886656237589495,
+    "C": 0.009166200651633337,
+    "D": 0.05485812698969527,
+    "E": 0.06133295600571762,
+    "F": 0.039427257508975945,
+    "G": 0.07967784063677798,
+    "H": 0.020301216254574553,
+    "I": 0.06101453849885381,
+    "K": 0.047137490862754906,
+    "L": 0.10324556593173602,
+    "M": 0.025234936359992893,
+    "N": 0.031921303200287986,
+    "P": 0.046778304152728836,
+    "Q": 0.03376442485736866,
+    "R": 0.05922613160183172,
+    "S": 0.05628200379678864,
+    "T": 0.054446727018984564,
+    "V": 0.07933759644012711,
+    "W": 0.011553150689518664,
+    "Y": 0.026427666165756522
+  },
+  "ranked_by_frequency": [
+    {
+      "rank": 1,
+      "aminoacid": "L",
+      "name": "Leucine",
+      "frequency": 0.10324556593173602,
+      "percentage": "10.32%"
+    },
+    {
+      "rank": 2,
+      "aminoacid": "A",
+      "name": "Alanine",
+      "frequency": 0.09886656237589495,
+      "percentage": "9.89%"
+    },
+    {
+      "rank": 3,
+      "aminoacid": "G",
+      "name": "Glycine",
+      "frequency": 0.07967784063677798,
+      "percentage": "7.97%"
+    },
+    {
+      "rank": 4,
+      "aminoacid": "V",
+      "name": "Valine",
+      "frequency": 0.07933759644012711,
+      "percentage": "7.93%"
+    },
+    {
+      "rank": 5,
+      "aminoacid": "E",
+      "name": "Glutamic acid",
+      "frequency": 0.06133295600571762,
+      "percentage": "6.13%"
+    },
+    {
+      "rank": 6,
+      "aminoacid": "I",
+      "name": "Isoleucine",
+      "frequency": 0.06101453849885381,
+      "percentage": "6.10%"
+    },
+    {
+      "rank": 7,
+      "aminoacid": "R",
+      "name": "Arginine",
+      "frequency": 0.05922613160183172,
+      "percentage": "5.92%"
+    },
+    {
+      "rank": 8,
+      "aminoacid": "S",
+      "name": "Serine",
+      "frequency": 0.05628200379678864,
+      "percentage": "5.63%"
+    },
+    {
+      "rank": 9,
+      "aminoacid": "D",
+      "name": "Aspartic acid",
+      "frequency": 0.05485812698969527,
+      "percentage": "5.49%"
+    },
+    {
+      "rank": 10,
+      "aminoacid": "T",
+      "name": "Threonine",
+      "frequency": 0.054446727018984564,
+      "percentage": "5.44%"
+    },
+    {
+      "rank": 11,
+      "aminoacid": "K",
+      "name": "Lysine",
+      "frequency": 0.047137490862754906,
+      "percentage": "4.71%"
+    },
+    {
+      "rank": 12,
+      "aminoacid": "P",
+      "name": "Proline",
+      "frequency": 0.046778304152728836,
+      "percentage": "4.68%"
+    },
+    {
+      "rank": 13,
+      "aminoacid": "F",
+      "name": "Phenylalanine",
+      "frequency": 0.039427257508975945,
+      "percentage": "3.94%"
+    },
+    {
+      "rank": 14,
+      "aminoacid": "Q",
+      "name": "Glutamine",
+      "frequency": 0.03376442485736866,
+      "percentage": "3.38%"
+    },
+    {
+      "rank": 15,
+      "aminoacid": "N",
+      "name": "Asparagine",
+      "frequency": 0.031921303200287986,
+      "percentage": "3.19%"
+    },
+    {
+      "rank": 16,
+      "aminoacid": "Y",
+      "name": "Tyrosine",
+      "frequency": 0.026427666165756522,
+      "percentage": "2.64%"
+    },
+    {
+      "rank": 17,
+      "aminoacid": "M",
+      "name": "Methionine",
+      "frequency": 0.025234936359992893,
+      "percentage": "2.52%"
+    },
+    {
+      "rank": 18,
+      "aminoacid": "H",
+      "name": "Histidine",
+      "frequency": 0.020301216254574553,
+      "percentage": "2.03%"
+    },
+    {
+      "rank": 19,
+      "aminoacid": "W",
+      "name": "Tryptophan",
+      "frequency": 0.011553150689518664,
+      "percentage": "1.16%"
+    },
+    {
+      "rank": 20,
+      "aminoacid": "C",
+      "name": "Cysteine",
+      "frequency": 0.009166200651633337,
+      "percentage": "0.92%"
+    }
+  ],
+  "non_standard_characters": {
+    "X": 6006,
+    "Z": 10,
+    "U": 814,
+    "J": 10,
+    "B": 22
+  },
+  "aminoacid_names": {
+    "A": "Alanine",
+    "R": "Arginine",
+    "N": "Asparagine",
+    "D": "Aspartic acid",
+    "C": "Cysteine",
+    "E": "Glutamic acid",
+    "Q": "Glutamine",
+    "G": "Glycine",
+    "H": "Histidine",
+    "I": "Isoleucine",
+    "L": "Leucine",
+    "K": "Lysine",
+    "M": "Methionine",
+    "F": "Phenylalanine",
+    "P": "Proline",
+    "S": "Serine",
+    "T": "Threonine",
+    "W": "Tryptophan",
+    "Y": "Tyrosine",
+    "V": "Valine"
+  }
+}

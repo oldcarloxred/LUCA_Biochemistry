@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+venv_*/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.log
+temp_*
+PROJECT_SCAN_RESULT.txt
+
+# Local-only: raw sequence data (re-downloadable via download_proteomes.py,
+# also archived as tarball on Zenodo). Keep aggregated CSV/JSON in repo.
+archive/
+data/sequences/
+data/proteomes/
+data/proteomes_full/
+data/organism_proteomes/
+data_expansion/proteomes/
+*.fasta
+*.fa
+*.fastq

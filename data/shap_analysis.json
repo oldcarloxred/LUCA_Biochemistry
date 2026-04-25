@@ -1,0 +1,556 @@
+{
+  "global_importance": [
+    {
+      "feature": "codons",
+      "importance": 0.005189051830945911
+    },
+    {
+      "feature": "dg_per_heavy",
+      "importance": 0.00448929027730177
+    },
+    {
+      "feature": "dg_per_carbon",
+      "importance": 0.0034380938609211175
+    },
+    {
+      "feature": "complexity_per_mw",
+      "importance": 0.0026812009823902493
+    },
+    {
+      "feature": "codons_complexity",
+      "importance": 0.002425974159291667
+    },
+    {
+      "feature": "dg_complexity",
+      "importance": 0.002179026013695029
+    },
+    {
+      "feature": "complexity",
+      "importance": 0.001999452948282683
+    },
+    {
+      "feature": "heavy_atoms",
+      "importance": 0.001880162342838063
+    },
+    {
+      "feature": "dg_mw",
+      "importance": 0.0018680508216345655
+    },
+    {
+      "feature": "abs_delta_g",
+      "importance": 0.0018108527265733687
+    },
+    {
+      "feature": "carbon_ratio",
+      "importance": 0.0017823525483030781
+    },
+    {
+      "feature": "log_mw",
+      "importance": 0.0016085783995902886
+    },
+    {
+      "feature": "sqrt_complexity",
+      "importance": 0.0015637332211120732
+    },
+    {
+      "feature": "carbon_atoms",
+      "importance": 0.0007520901425587064
+    },
+    {
+      "feature": "mw",
+      "importance": 0.0005596154172397749
+    },
+    {
+      "feature": "log_abs_dg",
+      "importance": 0.0002509597203863536
+    }
+  ],
+  "aminoacid_explanations": [
+    {
+      "amino_acid": "A",
+      "luca_freq": 0.09886656237589495,
+      "top_feature": "dg_per_heavy",
+      "top_shap_value": 0.010044298273065388,
+      "all_shap_values": {
+        "abs_delta_g": 0.003923916750203993,
+        "complexity": 0.003647031500533951,
+        "mw": -0.0011311262197103622,
+        "heavy_atoms": -0.0033357718985836606,
+        "carbon_atoms": 0.0010909949598845432,
+        "codons": 0.003624705323087217,
+        "log_abs_dg": 0.000666555787719295,
+        "sqrt_complexity": 0.0031943330439555087,
+        "log_mw": -0.003706963922960779,
+        "dg_per_carbon": 0.0060722390736706435,
+        "dg_per_heavy": 0.010044298273065388,
+        "carbon_ratio": 0.0010980121165876135,
+        "complexity_per_mw": 0.005163381085136233,
+        "dg_complexity": 0.003380493871325957,
+        "dg_mw": 0.0034861897232397526,
+        "codons_complexity": -0.003482913829487042
+      }
+    },
+    {
+      "amino_acid": "C",
+      "luca_freq": 0.009166200651633337,
+      "top_feature": "dg_per_heavy",
+      "top_shap_value": -0.010015441572635902,
+      "all_shap_values": {
+        "abs_delta_g": -0.0008622846852105847,
+        "complexity": -1.8326791459969594e-05,
+        "mw": -0.0003724050495589051,
+        "heavy_atoms": -0.002324931929315885,
+        "carbon_atoms": 0.0010909949598845432,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -0.0001573629609601616,
+        "sqrt_complexity": -0.0002598941112965951,
+        "log_mw": -0.0008862145287786573,
+        "dg_per_carbon": -0.00817109262652109,
+        "dg_per_heavy": -0.010015441572635902,
+        "carbon_ratio": 0.002410307120335367,
+        "complexity_per_mw": -0.0018775078785196694,
+        "dg_complexity": 6.78334842797007e-05,
+        "dg_mw": 0.0001964759149202038,
+        "codons_complexity": -0.0015524304136050786
+      }
+    },
+    {
+      "amino_acid": "D",
+      "luca_freq": 0.05485812698969527,
+      "top_feature": "codons",
+      "top_shap_value": -0.0040062532518332404,
+      "all_shap_values": {
+        "abs_delta_g": 0.00021351288513489342,
+        "complexity": 0.0007147448669388144,
+        "mw": -8.992513775321769e-05,
+        "heavy_atoms": -0.0003032519907803328,
+        "carbon_atoms": 0.0006267417854655887,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -5.1548145366422724e-05,
+        "sqrt_complexity": 0.0002905819414353017,
+        "log_mw": -2.3941512673052296e-05,
+        "dg_per_carbon": -0.0019968043436398106,
+        "dg_per_heavy": -0.0004257246716097014,
+        "carbon_ratio": 0.0021186860083914215,
+        "complexity_per_mw": 0.0006416656820226913,
+        "dg_complexity": 0.0011070816287998486,
+        "dg_mw": 0.0005709854340015777,
+        "codons_complexity": -0.002195924885565733
+      }
+    },
+    {
+      "amino_acid": "E",
+      "luca_freq": 0.06133295600571762,
+      "top_feature": "codons",
+      "top_shap_value": -0.0040062532518332404,
+      "all_shap_values": {
+        "abs_delta_g": -9.385784924952868e-05,
+        "complexity": -1.8326791459969594e-05,
+        "mw": 0.00024200058776050062,
+        "heavy_atoms": 0.0007075879784874432,
+        "carbon_atoms": 0.00016248861104663416,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -8.390072584769073e-05,
+        "sqrt_complexity": -0.0002598941112965951,
+        "log_mw": 0.00089546012825892,
+        "dg_per_carbon": -0.0006247402807773035,
+        "dg_per_heavy": 0.00033470991077635975,
+        "carbon_ratio": 0.0010980121165876135,
+        "complexity_per_mw": 0.00013758514185401908,
+        "dg_complexity": 0.0005141363684294576,
+        "dg_mw": -3.972630344710328e-05,
+        "codons_complexity": -0.0015524304136050786
+      }
+    },
+    {
+      "amino_acid": "F",
+      "luca_freq": 0.039427257508975945,
+      "top_feature": "codons",
+      "top_shap_value": -0.0040062532518332404,
+      "all_shap_values": {
+        "abs_delta_g": -0.0005658914770541779,
+        "complexity": -0.0014844701082575376,
+        "mw": 0.0006692691980796562,
+        "heavy_atoms": 0.002729267917022995,
+        "carbon_atoms": -0.001694524086629184,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -0.0001301706471198459,
+        "sqrt_complexity": -0.0012534937328536897,
+        "log_mw": 0.001957648835116716,
+        "dg_per_carbon": 0.003021029943400213,
+        "dg_per_heavy": 0.0018405951428906292,
+        "carbon_ratio": -0.0034950203965295234,
+        "complexity_per_mw": -0.001246265522265963,
+        "dg_complexity": -0.0007182060851514024,
+        "dg_mw": -0.0009599346918305016,
+        "codons_complexity": -0.0002654414696837698
+      }
+    },
+    {
+      "amino_acid": "G",
+      "luca_freq": 0.07967784063677798,
+      "top_feature": "dg_per_heavy",
+      "top_shap_value": 0.012370553818197136,
+      "all_shap_values": {
+        "abs_delta_g": 0.004516703166516808,
+        "complexity": 0.004380103158932734,
+        "mw": -0.0014628153623833726,
+        "heavy_atoms": -0.004346611867851437,
+        "carbon_atoms": 0.001555248134303498,
+        "codons": 0.003624705323087217,
+        "log_abs_dg": 0.000972934723791427,
+        "sqrt_complexity": 0.00435612263322556,
+        "log_mw": -0.005277829032359361,
+        "dg_per_carbon": 0.007150289408776899,
+        "dg_per_heavy": 0.012370553818197136,
+        "carbon_ratio": 0.0029352251218344675,
+        "complexity_per_mw": 0.006979519474809331,
+        "dg_complexity": 0.0035362444696720972,
+        "dg_mw": 0.0038172732140736997,
+        "codons_complexity": -0.004769902773408351
+      }
+    },
+    {
+      "amino_acid": "H",
+      "luca_freq": 0.020301216254574553,
+      "top_feature": "complexity_per_mw",
+      "top_shap_value": -0.004512921058199669,
+      "all_shap_values": {
+        "abs_delta_g": -0.001872217098187973,
+        "complexity": -0.002950613425055105,
+        "mw": 0.00043197660884925024,
+        "heavy_atoms": 0.0017184279477552194,
+        "carbon_atoms": -0.00030176456337232047,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -0.00024110840944154208,
+        "sqrt_complexity": -0.002141565535795721,
+        "log_mw": 0.0013829806649987564,
+        "dg_per_carbon": -0.002146144649801716,
+        "dg_per_heavy": -0.0031500760639466894,
+        "carbon_ratio": 0.00026291529602086197,
+        "complexity_per_mw": -0.004512921058199669,
+        "dg_complexity": -0.00286865732898319,
+        "dg_mw": -0.0017267634834305567,
+        "codons_complexity": 0.001021547474237539
+      }
+    },
+    {
+      "amino_acid": "I",
+      "luca_freq": 0.06101453849885381,
+      "top_feature": "dg_per_heavy",
+      "top_shap_value": 0.005343089401663872,
+      "all_shap_values": {
+        "abs_delta_g": 0.0019040519242492168,
+        "complexity": 0.0018143523545369905,
+        "mw": -0.00013558562600991608,
+        "heavy_atoms": -0.0003032519907803328,
+        "carbon_atoms": -0.00030176456337232047,
+        "codons": -0.00019077396437301134,
+        "log_abs_dg": 0.00017101477157483835,
+        "sqrt_complexity": 0.0012110341578006713,
+        "log_mw": -0.0001579450099141255,
+        "dg_per_carbon": 0.004275488515160218,
+        "dg_per_heavy": 0.005343089401663872,
+        "carbon_ratio": -0.00196400955882381,
+        "complexity_per_mw": 0.0027870499826427647,
+        "dg_complexity": 0.002359917582163094,
+        "dg_mw": 0.0017965807985794073,
+        "codons_complexity": -0.0017133040315952422
+      }
+    },
+    {
+      "amino_acid": "K",
+      "luca_freq": 0.047137490862754906,
+      "top_feature": "dg_per_heavy",
+      "top_shap_value": -0.004418942724927644,
+      "all_shap_values": {
+        "abs_delta_g": -0.001641689047399656,
+        "complexity": -0.0022175417666563213,
+        "mw": 0.00021976180073392224,
+        "heavy_atoms": 0.0007075879784874432,
+        "carbon_atoms": -0.00030176456337232047,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -0.00022307833590528968,
+        "sqrt_complexity": -0.001708651442018484,
+        "log_mw": 0.0008366588684084605,
+        "dg_per_carbon": -0.0017541263461267153,
+        "dg_per_heavy": -0.004418942724927644,
+        "carbon_ratio": -0.0007392008886592409,
+        "complexity_per_mw": -0.004011224225761668,
+        "dg_complexity": -0.0020899043372524916,
+        "dg_mw": -0.0012118540321424322,
+        "codons_complexity": 0.0003780530022768846
+      }
+    },
+    {
+      "amino_acid": "L",
+      "luca_freq": 0.10324556593173602,
+      "top_feature": "codons",
+      "top_shap_value": 0.011255663898007674,
+      "all_shap_values": {
+        "abs_delta_g": 0.002079692343897458,
+        "complexity": 0.002180888183736382,
+        "mw": -0.00013558562600991608,
+        "heavy_atoms": -0.0003032519907803328,
+        "carbon_atoms": -0.00030176456337232047,
+        "codons": 0.011255663898007674,
+        "log_abs_dg": 0.0002002388616145271,
+        "sqrt_complexity": 0.0015513144501859352,
+        "log_mw": -0.0001579450099141255,
+        "dg_per_carbon": 0.004574169127484031,
+        "dg_per_heavy": 0.00594244670797801,
+        "carbon_ratio": -0.00196400955882381,
+        "complexity_per_mw": 0.003545862122520256,
+        "dg_complexity": 0.0025552889467551822,
+        "dg_mw": 0.0019186104614391682,
+        "codons_complexity": 0.0016650419461981935
+      }
+    },
+    {
+      "amino_acid": "M",
+      "luca_freq": 0.025234936359992893,
+      "top_feature": "codons",
+      "top_shap_value": -0.007821732539293467,
+      "all_shap_values": {
+        "abs_delta_g": -0.001026947578630811,
+        "complexity": -0.0007513984498587537,
+        "mw": 0.0002912098186278233,
+        "heavy_atoms": -0.0003032519907803328,
+        "carbon_atoms": 0.00016248861104663416,
+        "codons": -0.007821732539293467,
+        "log_abs_dg": -0.00017191163214799152,
+        "sqrt_complexity": -0.0007722647283541674,
+        "log_mw": 0.0010242492429101938,
+        "dg_per_carbon": -0.0024759378259092578,
+        "dg_per_heavy": -0.004658685647453298,
+        "carbon_ratio": 7.733822478380478e-05,
+        "complexity_per_mw": -0.0010665194512347808,
+        "dg_complexity": -0.0005451498647668022,
+        "dg_mw": -0.0008355827255026179,
+        "codons_complexity": -0.003482913829487042
+      }
+    },
+    {
+      "amino_acid": "N",
+      "luca_freq": 0.031921303200287986,
+      "top_feature": "dg_per_carbon",
+      "top_shap_value": -0.004244375951376489,
+      "all_shap_values": {
+        "abs_delta_g": -0.0007305543704744042,
+        "complexity": -0.0007513984498587537,
+        "mw": -0.00011311025614262898,
+        "heavy_atoms": -0.0003032519907803328,
+        "carbon_atoms": 0.0006267417854655887,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -0.00014544215697838244,
+        "sqrt_complexity": -0.0007722647283541674,
+        "log_mw": -9.174011620525256e-05,
+        "dg_per_carbon": -0.004244375951376489,
+        "dg_per_heavy": -0.0036472701930481913,
+        "carbon_ratio": 0.0021186860083914215,
+        "complexity_per_mw": -0.0024379917834126967,
+        "dg_complexity": -0.0003484122668558893,
+        "dg_mw": -6.374766628600233e-05,
+        "codons_complexity": -0.0009089359416444243
+      }
+    },
+    {
+      "amino_acid": "P",
+      "luca_freq": 0.046778304152728836,
+      "top_feature": "dg_per_carbon",
+      "top_shap_value": 0.004144815747268552,
+      "all_shap_values": {
+        "abs_delta_g": 0.0023102203946857754,
+        "complexity": 0.0014478165253375983,
+        "mw": -0.0005150645025059986,
+        "heavy_atoms": -0.002324931929315885,
+        "carbon_atoms": 0.00016248861104663416,
+        "codons": 0.003624705323087217,
+        "log_abs_dg": 0.00024109873571273138,
+        "sqrt_complexity": 0.0008891890551409107,
+        "log_mw": -0.0013545588308098487,
+        "dg_per_carbon": 0.004144815747268552,
+        "dg_per_heavy": 0.00390356158560581,
+        "carbon_ratio": -0.002838872894655647,
+        "complexity_per_mw": 0.0009801583866699542,
+        "dg_complexity": 0.0023913409484960877,
+        "dg_mw": 0.002324992054783226,
+        "codons_complexity": 0.0003780530022768846
+      }
+    },
+    {
+      "amino_acid": "Q",
+      "luca_freq": 0.03376442485736866,
+      "top_feature": "codons",
+      "top_shap_value": -0.0040062532518332404,
+      "all_shap_values": {
+        "abs_delta_g": -0.0011806329458230228,
+        "complexity": -0.0014844701082575376,
+        "mw": 0.00021881546937108928,
+        "heavy_atoms": 0.0007075879784874432,
+        "carbon_atoms": 0.00016248861104663416,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -0.000185153693495812,
+        "sqrt_complexity": -0.0012534937328536897,
+        "log_mw": 0.0008341483077522857,
+        "dg_per_carbon": -0.002780840950989816,
+        "dg_per_heavy": -0.003002961088760495,
+        "carbon_ratio": 0.0010980121165876135,
+        "complexity_per_mw": -0.0026517998444057452,
+        "dg_complexity": -0.001177260480276867,
+        "dg_mw": -0.000853492488002648,
+        "codons_complexity": -0.0002654414696837698
+      }
+    },
+    {
+      "amino_acid": "R",
+      "luca_freq": 0.05922613160183172,
+      "top_feature": "codons_complexity",
+      "top_shap_value": 0.0171089092732539,
+      "all_shap_values": {
+        "abs_delta_g": -0.003068767457041618,
+        "complexity": -0.0036836850834538895,
+        "mw": 0.0008824303375578171,
+        "heavy_atoms": 0.002729267917022995,
+        "carbon_atoms": -0.00030176456337232047,
+        "codons": 0.011255663898007674,
+        "log_abs_dg": -0.00032627968881907124,
+        "sqrt_complexity": -0.00255520974075397,
+        "log_mw": 0.0024448707051506345,
+        "dg_per_carbon": -0.004180906321257679,
+        "dg_per_heavy": -0.004565036068341717,
+        "carbon_ratio": 0.0010980121165876135,
+        "complexity_per_mw": -0.004122298364981458,
+        "dg_complexity": -0.004647493110094364,
+        "dg_mw": -0.003544870098937493,
+        "codons_complexity": 0.0171089092732539
+      }
+    },
+    {
+      "amino_acid": "S",
+      "luca_freq": 0.05628200379678864,
+      "top_feature": "codons",
+      "top_shap_value": 0.011255663898007674,
+      "all_shap_values": {
+        "abs_delta_g": 0.0009490071424119046,
+        "complexity": 0.002180888183736382,
+        "mw": -0.0007525936745771126,
+        "heavy_atoms": -0.002324931929315885,
+        "carbon_atoms": 0.0010909949598845432,
+        "codons": 0.011255663898007674,
+        "log_abs_dg": 3.453765839809976e-05,
+        "sqrt_complexity": 0.0015513144501859352,
+        "log_mw": -0.0021916583440779046,
+        "dg_per_carbon": -0.002780840950989814,
+        "dg_per_heavy": -0.002068605859452918,
+        "carbon_ratio": 0.002410307120335367,
+        "complexity_per_mw": 0.0020535578067125493,
+        "dg_complexity": 0.0021800301951843664,
+        "dg_mw": 0.0017214141033261312,
+        "codons_complexity": 0.0016650419461981935
+      }
+    },
+    {
+      "amino_acid": "T",
+      "luca_freq": 0.054446727018984564,
+      "top_feature": "dg_per_heavy",
+      "top_shap_value": -0.00453694119460824,
+      "all_shap_values": {
+        "abs_delta_g": -0.000302430847581816,
+        "complexity": 0.0007147448669388144,
+        "mw": -0.00042066794906339423,
+        "heavy_atoms": -0.0013140919600481086,
+        "carbon_atoms": 0.0006267417854655887,
+        "codons": 0.003624705323087217,
+        "log_abs_dg": -0.00010482411253719304,
+        "sqrt_complexity": 0.0002905819414353017,
+        "log_mw": -0.0010419982043971055,
+        "dg_per_carbon": -0.003225128361821485,
+        "dg_per_heavy": -0.00453694119460824,
+        "carbon_ratio": 0.0010980121165876135,
+        "complexity_per_mw": -0.0004028416103687036,
+        "dg_complexity": 0.0008502297648606004,
+        "dg_mw": 0.0006153068922292026,
+        "codons_complexity": 0.0016650419461981935
+      }
+    },
+    {
+      "amino_acid": "V",
+      "luca_freq": 0.07933759644012711,
+      "top_feature": "dg_per_heavy",
+      "top_shap_value": 0.005113647932840491,
+      "all_shap_values": {
+        "abs_delta_g": 0.002211422658633639,
+        "complexity": 0.0029139598421351665,
+        "mw": -0.0004672747686829256,
+        "heavy_atoms": -0.0013140919600481086,
+        "carbon_atoms": 0.00016248861104663416,
+        "codons": 0.003624705323087217,
+        "log_abs_dg": 0.0002232166650526175,
+        "sqrt_complexity": 0.0023028605377556073,
+        "log_mw": -0.001194989483812678,
+        "dg_per_carbon": 0.003948806595431051,
+        "dg_per_heavy": 0.005113647932840491,
+        "carbon_ratio": -0.001198504139970955,
+        "complexity_per_mw": 0.0045232301415347,
+        "dg_complexity": 0.0028476628769839004,
+        "dg_mw": 0.002232679619753282,
+        "codons_complexity": -0.002195924885565733
+      }
+    },
+    {
+      "amino_acid": "W",
+      "luca_freq": 0.011553150689518664,
+      "top_feature": "codons",
+      "top_shap_value": -0.007821732539293467,
+      "all_shap_values": {
+        "abs_delta_g": -0.004144565027387096,
+        "complexity": -0.004416756741852674,
+        "mw": 0.001592888608204785,
+        "heavy_atoms": 0.0057617878248263235,
+        "carbon_atoms": -0.002623030435467094,
+        "codons": -0.007821732539293467,
+        "log_abs_dg": -0.0003930563839895189,
+        "sqrt_complexity": -0.0029519489055251685,
+        "log_mw": 0.003903963238944477,
+        "dg_per_carbon": 0.0006166510141935337,
+        "dg_per_heavy": -0.002530967210038112,
+        "carbon_ratio": -0.00318881822898838,
+        "complexity_per_mw": -0.003089371956227235,
+        "dg_complexity": -0.006494640557146828,
+        "dg_mw": -0.006025162302449575,
+        "codons_complexity": -0.0018741776495854057
+      }
+    },
+    {
+      "amino_acid": "Y",
+      "luca_freq": 0.026427666165756522,
+      "top_feature": "codons",
+      "top_shap_value": -0.0040062532518332404,
+      "all_shap_values": {
+        "abs_delta_g": -0.0026186888816929987,
+        "complexity": -0.0022175417666563213,
+        "mw": 0.0010478017432129058,
+        "heavy_atoms": 0.003740107886290771,
+        "carbon_atoms": -0.001694524086629184,
+        "codons": -0.0040062532518332404,
+        "log_abs_dg": -0.00029576031125461437,
+        "sqrt_complexity": -0.001708651442018484,
+        "log_mw": 0.0028058040043624456,
+        "dg_per_carbon": 0.0005774491838260344,
+        "dg_per_heavy": -0.0018722504781947843,
+        "carbon_ratio": -0.0024350898165794144,
+        "complexity_per_mw": -0.00139326812852491,
+        "dg_complexity": -0.0029005361064224585,
+        "dg_mw": -0.003419374424316721,
+        "codons_complexity": 0.0003780530022768846
+      }
+    }
+  ],
+  "metadata": {
+    "date": "2025-11-30 20:24:20",
+    "model": "Ridge",
+    "n_features": 16,
+    "n_samples": 20
+  }
+}

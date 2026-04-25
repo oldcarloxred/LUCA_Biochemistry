@@ -1,0 +1,26 @@
+{
+  "pairwise": {
+    "Archaea_vs_Bacteria": {
+      "F": 0.9702135640170846,
+      "p": 0.39
+    },
+    "Archaea_vs_Eukarya": {
+      "F": 0.7276209630742013,
+      "p": 0.543
+    },
+    "Bacteria_vs_Eukarya": {
+      "F": 5.4045673769900615,
+      "p": 0.009
+    }
+  },
+  "bonferroni": {
+    "Archaea_vs_Bacteria": 1.0,
+    "Archaea_vs_Eukarya": 1.0,
+    "Bacteria_vs_Eukarya": 0.026999999999999996
+  },
+  "bh": {
+    "Archaea_vs_Bacteria": 0.585,
+    "Archaea_vs_Eukarya": 0.543,
+    "Bacteria_vs_Eukarya": 0.026999999999999996
+  }
+}

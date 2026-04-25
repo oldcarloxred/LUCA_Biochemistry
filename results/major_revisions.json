@@ -1,0 +1,153 @@
+{
+  "correction_1_weiss_validation": {
+    "weiss_kos": 187,
+    "our_kos": 187,
+    "overlap": 187,
+    "overlap_pct": 100.0
+  },
+  "correction_2_model_comparison": {
+    "A) Original 16 features": {
+      "features": [
+        "abs_delta_g",
+        "complexity_index",
+        "molecular_weight",
+        "heavy_atoms",
+        "carbon_atoms",
+        "codons",
+        "log_abs_dg",
+        "sqrt_complexity",
+        "log_mw",
+        "dg_per_carbon",
+        "dg_per_heavy",
+        "carbon_ratio",
+        "complexity_per_mw",
+        "dg_complexity",
+        "dg_mw",
+        "codons_complexity"
+      ],
+      "r2": 0.6357026650386961,
+      "rho": 0.863157894736842,
+      "mae": 0.012164512089158416,
+      "n_per_p": 1.25
+    },
+    "B) 5 features WITH codons": {
+      "features": [
+        "abs_delta_g",
+        "complexity_index",
+        "molecular_weight",
+        "codons",
+        "carbon_ratio"
+      ],
+      "r2": 0.6123256768801879,
+      "rho": 0.7834586466165413,
+      "mae": 0.012594743128974245,
+      "n_per_p": 4.0
+    },
+    "C) 4 features NO codons": {
+      "features": [
+        "abs_delta_g",
+        "complexity_index",
+        "molecular_weight",
+        "carbon_atoms"
+      ],
+      "r2": 0.40292209441432614,
+      "rho": 0.6646616541353383,
+      "mae": 0.01562209602479592,
+      "n_per_p": 5.0
+    },
+    "D) 3 features (\u0394G + MW + complexity)": {
+      "features": [
+        "abs_delta_g",
+        "molecular_weight",
+        "complexity_index"
+      ],
+      "r2": 0.4464603924396432,
+      "rho": 0.675187969924812,
+      "mae": 0.01511542812351981,
+      "n_per_p": 6.666666666666667
+    },
+    "E) 2 features (\u0394G + MW)": {
+      "features": [
+        "abs_delta_g",
+        "molecular_weight"
+      ],
+      "r2": 0.45984045218940883,
+      "rho": 0.6285714285714286,
+      "mae": 0.015384764721152749,
+      "n_per_p": 10.0
+    },
+    "F) 1 feature (\u0394G only)": {
+      "features": [
+        "abs_delta_g"
+      ],
+      "r2": 0.4755701932216675,
+      "rho": 0.6992481203007518,
+      "mae": 0.014522416660243884,
+      "n_per_p": 20.0
+    },
+    "G) 1 feature (MW only)": {
+      "features": [
+        "molecular_weight"
+      ],
+      "r2": 0.2316753260972736,
+      "rho": 0.40751879699248117,
+      "mae": 0.016961966209725756,
+      "n_per_p": 20.0
+    },
+    "H) 1 feature (codons only)": {
+      "features": [
+        "codons"
+      ],
+      "r2": 0.3491968456740254,
+      "rho": 0.4947368421052631,
+      "mae": 0.01775860577322158,
+      "n_per_p": 20.0
+    },
+    "I) 1 feature (biosynthetic cost)": {
+      "features": [
+        "biosynthetic_cost"
+      ],
+      "r2": 0.14239358634772425,
+      "rho": 0.2857142857142857,
+      "mae": 0.01843120790111153,
+      "n_per_p": 20.0
+    },
+    "J) 3 features (\u0394G + MW + hydrophobicity)": {
+      "features": [
+        "abs_delta_g",
+        "molecular_weight",
+        "carbon_ratio"
+      ],
+      "r2": 0.41808010232963355,
+      "rho": 0.6406015037593984,
+      "mae": 0.01584353520844861,
+      "n_per_p": 6.666666666666667
+    }
+  },
+  "correction_3_dg_vs_cost": {
+    "r_dg_simple": -0.7606587952969109,
+    "r_cost_simple": -0.501652766376194,
+    "r_dg_cost_collinearity": 0.6354002253954177,
+    "r_dg_partial": -0.6615479968006159,
+    "r_cost_partial": -0.03656754616863926,
+    "p_dg_partial": 0.0014897627715878112,
+    "p_cost_partial": 0.8783544223798881
+  },
+  "correction_4_mw_vs_dg": {
+    "r_mw_simple": -0.5873420012314146,
+    "r_dg_simple": -0.7606587952969109,
+    "r_mw_partial_controlling_dg": 0.30875780392654895,
+    "r_dg_partial_controlling_mw": -0.6465308131830264,
+    "mw_dg_collinearity": 0.8915120750488207,
+    "shared_variance_pct": 79.4793779957854
+  },
+  "correction_5_permutation": {
+    "3feature_real_r2": 0.4464603924396432,
+    "3feature_perm_p": 0.0005,
+    "3feature_null_mean": -0.21641194862871466,
+    "3feature_null_95pct": 0.05782741090069376,
+    "dg_only_real_r2": 0.4755701932216675,
+    "dg_only_perm_p": 0.0001,
+    "n_permutations": 10000
+  }
+}

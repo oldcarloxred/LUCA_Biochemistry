@@ -1,0 +1,158 @@
+{
+  "title": "Robustness of the thermodynamic -> LUCA correlation",
+  "n_AAs": 20,
+  "seed": 20260422,
+  "cross_descriptor_consistency": {
+    "|\u0394G_syn| (synthesis, canonical)": {
+      "column": "abs_delta_g",
+      "spearman_rho": -0.724812030075188,
+      "pearson_r": -0.7606591808988202,
+      "permutation_p_5k": 0.0008
+    },
+    "\u0394G_syn (signed)": {
+      "column": "delta_g",
+      "spearman_rho": 0.724812030075188,
+      "pearson_r": 0.7606591808988202,
+      "permutation_p_5k": 0.0002
+    },
+    "\u0394G_f (HKF formation)": {
+      "column": "dGf",
+      "spearman_rho": -0.2300751879699248,
+      "pearson_r": -0.1710525414672407,
+      "permutation_p_5k": 0.3232
+    },
+    "\u0394H_f (HKF enthalpy)": {
+      "column": "dHf",
+      "spearman_rho": -0.05263157894736842,
+      "pearson_r": 0.002694344671787696,
+      "permutation_p_5k": 0.8318
+    },
+    "S (HKF entropy)": {
+      "column": "S",
+      "spearman_rho": -0.45112781954887216,
+      "pearson_r": -0.5131000697125023,
+      "permutation_p_5k": 0.0462
+    },
+    "Cp (HKF heat capacity)": {
+      "column": "Cp",
+      "spearman_rho": -0.393984962406015,
+      "pearson_r": -0.4285495104537159,
+      "permutation_p_5k": 0.0912
+    },
+    "V (HKF molar volume)": {
+      "column": "V",
+      "spearman_rho": -0.31127819548872177,
+      "pearson_r": -0.3759225988239848,
+      "permutation_p_5k": 0.1774
+    },
+    "\u03c9 (Born coefficient)": {
+      "column": "omega",
+      "spearman_rho": -0.31879699248120297,
+      "pearson_r": -0.20849536690708817,
+      "permutation_p_5k": 0.1674
+    },
+    "Ea_decomp": {
+      "column": "Ea_decomp",
+      "spearman_rho": 0.5094210455944755,
+      "pearson_r": 0.4916942041912411,
+      "permutation_p_5k": 0.0216
+    },
+    "Chemical complexity": {
+      "column": "Complexity",
+      "spearman_rho": -0.5244926741623595,
+      "pearson_r": -0.5800236018170324,
+      "permutation_p_5k": 0.0186
+    },
+    "Molecular weight": {
+      "column": "MW",
+      "spearman_rho": -0.5377962020035851,
+      "pearson_r": -0.5873207338657515,
+      "permutation_p_5k": 0.0164
+    }
+  },
+  "parameter_perturbation_dGf": {
+    "n_draws": 10000,
+    "sigma_dGf_fractional": 0.05,
+    "rho_mean": -0.720492932330827,
+    "rho_std": 0.02425981379919937,
+    "rho_95CI": [
+      -0.7669172932330827,
+      -0.669172932330827
+    ],
+    "frac_signal_preserved_abs_rho_gte_0.5": 1.0,
+    "frac_signal_preserved_abs_rho_gte_0.7": 0.8161
+  },
+  "temperature_sensitivity_298_to_450K": {
+    "T_K": [
+      298.15,
+      303.21166666666664,
+      308.2733333333333,
+      313.335,
+      318.39666666666665,
+      323.4583333333333,
+      328.52,
+      333.58166666666665,
+      338.6433333333333,
+      343.705,
+      348.76666666666665,
+      353.8283333333333,
+      358.89,
+      363.95166666666665,
+      369.0133333333333,
+      374.075,
+      379.13666666666666,
+      384.1983333333333,
+      389.26,
+      394.32166666666666,
+      399.3833333333333,
+      404.445,
+      409.50666666666666,
+      414.5683333333333,
+      419.63,
+      424.69166666666666,
+      429.75333333333333,
+      434.815,
+      439.87666666666667,
+      444.93833333333333,
+      450.0
+    ],
+    "rho_vs_T": [
+      -0.2300751879699248,
+      -0.2300751879699248,
+      -0.2300751879699248,
+      -0.2300751879699248,
+      -0.24962406015037594,
+      -0.22857142857142856,
+      -0.24962406015037594,
+      -0.24962406015037594,
+      -0.2601503759398496,
+      -0.25112781954887214,
+      -0.23458646616541348,
+      -0.23458646616541348,
+      -0.20601503759398496,
+      -0.19849624060150375,
+      -0.19849624060150375,
+      -0.19849624060150375,
+      -0.1744360902255639,
+      -0.16541353383458643,
+      -0.16541353383458643,
+      -0.15939849624060148,
+      -0.14887218045112782,
+      -0.14887218045112782,
+      -0.14887218045112782,
+      -0.15037593984962402,
+      -0.14586466165413534,
+      -0.14586466165413534,
+      -0.14586466165413534,
+      -0.1518796992481203,
+      -0.1518796992481203,
+      -0.13984962406015036,
+      -0.13984962406015036
+    ],
+    "min_rho": -0.2601503759398496,
+    "max_rho": -0.13984962406015036,
+    "rho_range": 0.12030075187969921,
+    "sign_flips": 0
+  },
+  "interpretation": "A real physical signal should (i) show up across independent thermodynamic descriptors, (ii) survive realistic parameter noise, and (iii) preserve sign across the T-range relevant to early-Earth hydrothermal chemistry (25-180 C). Conversely, a result that hinges on one specific Amend-Helgeson 1997 tabulation would fail at least one of these tests."
+}

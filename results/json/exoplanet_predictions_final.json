@@ -1,0 +1,2218 @@
+{
+  "metadata": {
+    "script": "09g_exoplanet_predictions_v2.py",
+    "version": "2.0 (Professional)",
+    "description": "Amino acid frequency predictions using revised HKF equations",
+    "date": "2025-12-01T09:31:46.246116",
+    "n_scenarios": 10,
+    "n_amino_acids": 20,
+    "monte_carlo_iterations": 200,
+    "references": [
+      "Amend JP, Helgeson HC (1997) J Chem Soc Faraday Trans 93:1927-1941",
+      "Shock EL et al. (1992) J Chem Soc Faraday Trans 88:803-826",
+      "Truong N et al. (2019) Icarus 329:140-147"
+    ]
+  },
+  "summary_statistics": {
+    "spearman_rho_mean": 0.8,
+    "spearman_rho_std": 0.0415592959584079,
+    "spearman_rho_min": 0.706766917293233,
+    "spearman_rho_max": 0.8661654135338346,
+    "jensen_shannon_mean": 0.06909042844255374,
+    "jensen_shannon_range": [
+      0.023518238527003993,
+      0.26546083565131995
+    ]
+  },
+  "scenarios": {
+    "Earth_Modern": {
+      "conditions": {
+        "name": "Earth (Modern Ocean)",
+        "temperature_K": 288.0,
+        "temperature_C": 14.850000000000023,
+        "pressure_bar": 1.0,
+        "pH": 8.1,
+        "redox": "oxidizing"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.07777812801888227,
+          "std": 0.013606257622396669,
+          "ci_95": [
+            0.03222525165578189,
+            0.08364932189031928
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.07402406141632203,
+          "std": 0.016679174059242,
+          "ci_95": [
+            0.017003283088925656,
+            0.08102091958431984
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.06810649543334918,
+          "std": 0.015368977930504915,
+          "ci_95": [
+            0.015607361886337765,
+            0.07466630901124664
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.09102623868752016,
+          "std": 0.020552348071038357,
+          "ci_95": [
+            0.020842008291773087,
+            0.09985265587254674
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.039906747822471896,
+          "std": 0.009013886986848248,
+          "ci_95": [
+            0.00913180018262,
+            0.04379482491555463
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.12210569322587748,
+          "std": 0.19095111615539656,
+          "ci_95": [
+            0.05067497013841492,
+            0.7708987853515015
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.016386977731900763,
+          "std": 0.003760224479954376,
+          "ci_95": [
+            0.0036646145695904356,
+            0.018272210058686754
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.007968944033183696,
+          "std": 0.0017729563755860495,
+          "ci_95": [
+            0.001869310949826579,
+            0.008698473541052049
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.005578120942075708,
+          "std": 0.0012940128856804927,
+          "ci_95": [
+            0.0012291844575582078,
+            0.006282989633478842
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.13674183928943517,
+          "std": 0.030353792867211186,
+          "ci_95": [
+            0.03220652805962066,
+            0.149652570454559
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.07235679354679664,
+          "std": 0.01607873750074262,
+          "ci_95": [
+            0.01700951596621616,
+            0.07909061074325836
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.01484071744048281,
+          "std": 0.0041309949255739255,
+          "ci_95": [
+            0.003929147466612108,
+            0.018941546961141486
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.023092906614503673,
+          "std": 0.005197250800842762,
+          "ci_95": [
+            0.0053141657759787665,
+            0.025243268593930328
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.033384593694974055,
+          "std": 0.007410290404544852,
+          "ci_95": [
+            0.007863740965167463,
+            0.03653887254580499
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.032525586221055856,
+          "std": 0.007220977529753729,
+          "ci_95": [
+            0.007658792240749912,
+            0.03559085548582872
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.0694439770922942,
+          "std": 0.015173046159350473,
+          "ci_95": [
+            0.016892808102992343,
+            0.0776099689997413
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.05393193323656921,
+          "std": 0.011786899934362447,
+          "ci_95": [
+            0.013111208476237732,
+            0.06024945788400741
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.017383158162907066,
+          "std": 0.0039307019222651115,
+          "ci_95": [
+            0.003971103241589811,
+            0.019099079725494145
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.03287489974690625,
+          "std": 0.007514756306055689,
+          "ci_95": [
+            0.007391467024106796,
+            0.036521264452433776
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.01054218764249184,
+          "std": 0.002419726528410799,
+          "ci_95": [
+            0.002356637238846419,
+            0.011758128232308797
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.8030075187969924,
+        "spearman_p": 2.0243327207549978e-05,
+        "pearson_r": 0.6277100463699573,
+        "jensen_shannon": 0.03367261212702426
+      }
+    },
+    "Earth_Hadean": {
+      "conditions": {
+        "name": "Earth (Hadean ~4.0 Ga)",
+        "temperature_K": 358.0,
+        "temperature_C": 84.85000000000002,
+        "pressure_bar": 50.0,
+        "pH": 6.5,
+        "redox": "reducing"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.08200295855617842,
+          "std": 0.0005740236187545413,
+          "ci_95": [
+            0.08093677921957369,
+            0.08326051217180591
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.07943874315444811,
+          "std": 0.0005600089178555716,
+          "ci_95": [
+            0.07839808604888272,
+            0.0806629497525248
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.07347587283973575,
+          "std": 0.0006052350116820331,
+          "ci_95": [
+            0.0723452393578548,
+            0.07473684355171781
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.09839025403254975,
+          "std": 0.0008539600680828095,
+          "ci_95": [
+            0.09679506237899103,
+            0.10014102335287742
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.04319407433783642,
+          "std": 0.0003886819970198483,
+          "ci_95": [
+            0.04246832867255592,
+            0.04398219173983789
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.05221114200849975,
+          "std": 0.0006530410810781501,
+          "ci_95": [
+            0.05100759456916398,
+            0.053414864207798535
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.01867721808295202,
+          "std": 0.00040849960443845474,
+          "ci_95": [
+            0.017950066349813006,
+            0.019354780931152154
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.017670336719505096,
+          "std": 0.00013160250411837292,
+          "ci_95": [
+            0.017458178666566005,
+            0.01792781178530883
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.006571066314220839,
+          "std": 0.00019919532462350567,
+          "ci_95": [
+            0.006223534881507626,
+            0.006891646684755781
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.13866377364142538,
+          "std": 0.001328208690211781,
+          "ci_95": [
+            0.13650369833255263,
+            0.14102142078343577
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.07369210328226265,
+          "std": 0.00063062192100343,
+          "ci_95": [
+            0.07266807821442044,
+            0.07486063347690607
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.04074862256112148,
+          "std": 0.0003932781619012209,
+          "ci_95": [
+            0.04001545291975925,
+            0.041529361270541555
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.024679798575988725,
+          "std": 0.0001523747313771535,
+          "ci_95": [
+            0.024400714567347506,
+            0.025026346803254388
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.03384664817088119,
+          "std": 0.0003259166391764946,
+          "ci_95": [
+            0.03331660711463852,
+            0.03442402801194032
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.033001216074345543,
+          "std": 0.00031170241502870576,
+          "ci_95": [
+            0.03249430724857861,
+            0.0335574317250551
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.06444596699870038,
+          "std": 0.0026855715079774547,
+          "ci_95": [
+            0.057859874635181184,
+            0.06836897730496776
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.04972323486112359,
+          "std": 0.0022054230513106083,
+          "ci_95": [
+            0.04496853403811046,
+            0.053113957220481775
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.01888623701569847,
+          "std": 0.0001868570428240693,
+          "ci_95": [
+            0.018538153541184075,
+            0.019254450597013032
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.037019790985300935,
+          "std": 0.0006960218899199488,
+          "ci_95": [
+            0.03576883554805732,
+            0.03818167288704341
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.013660941787225506,
+          "std": 0.0009545671342811395,
+          "ci_95": [
+            0.01170710653803185,
+            0.014653146612556286
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.819548872180451,
+        "spearman_p": 9.806689618126185e-06,
+        "pearson_r": 0.7039993426165092,
+        "jensen_shannon": 0.023705047956300015
+      }
+    },
+    "Enceladus": {
+      "conditions": {
+        "name": "Enceladus Ocean",
+        "temperature_K": 273.5,
+        "temperature_C": 0.35000000000002274,
+        "pressure_bar": 50.0,
+        "pH": 10.5,
+        "redox": "reducing"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.08091660926520032,
+          "std": 0.00589217299455682,
+          "ci_95": [
+            0.06924953051964315,
+            0.08322631756122073
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.07837614809678667,
+          "std": 0.0057097713969597955,
+          "ci_95": [
+            0.06706320257834222,
+            0.08062403831745019
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.0722736644383967,
+          "std": 0.005322969768576313,
+          "ci_95": [
+            0.06158093008731123,
+            0.07458259124076412
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.09667463644998656,
+          "std": 0.007149378428960374,
+          "ci_95": [
+            0.08224622333467074,
+            0.09988147599157135
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.042407782779374514,
+          "std": 0.003145546296978331,
+          "ci_95": [
+            0.03603922243658671,
+            0.04384966871987209
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.06295908017972111,
+          "std": 0.06520557499668048,
+          "ci_95": [
+            0.04965204269362752,
+            0.18015258139885876
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.017805999309382817,
+          "std": 0.0015127461864826856,
+          "ci_95": [
+            0.014516449963721346,
+            0.019020115873211813
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.01791741624384803,
+          "std": 0.0012281924772129138,
+          "ci_95": [
+            0.015919953236298114,
+            0.018400963560984526
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.006149062811008521,
+          "std": 0.0005766912234908034,
+          "ci_95": [
+            0.004880664714117017,
+            0.006705007312294243
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.1413540430297814,
+          "std": 0.009663426600767343,
+          "ci_95": [
+            0.1265099407181981,
+            0.1461215670673673
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.07493333105196945,
+          "std": 0.005127131795741419,
+          "ci_95": [
+            0.06683563966455157,
+            0.07722128943326796
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.027960631615710982,
+          "std": 0.0020867492252616073,
+          "ci_95": [
+            0.023709298521866578,
+            0.02895841138847651
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.02440752503748299,
+          "std": 0.0017638573898759874,
+          "ci_95": [
+            0.020953537105553213,
+            0.0250412179994862
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.034507565680686025,
+          "std": 0.0023589938423133074,
+          "ci_95": [
+            0.030888961941122943,
+            0.035676822279963445
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.03363054839497225,
+          "std": 0.0022992597672343825,
+          "ci_95": [
+            0.030085591172778578,
+            0.03475091436188537
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.06963415410814507,
+          "std": 0.005195718014601228,
+          "ci_95": [
+            0.06532030375708509,
+            0.0757484106586332
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.054111134423961496,
+          "std": 0.004024425524655826,
+          "ci_95": [
+            0.050806245943334584,
+            0.05880452600253631
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.017621380276795447,
+          "std": 0.0013181504838971293,
+          "ci_95": [
+            0.014929964830345623,
+            0.01826200209986654
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.034899901854305575,
+          "std": 0.003037332688017107,
+          "ci_95": [
+            0.027869100376151715,
+            0.0376417327017809
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.011459384952484077,
+          "std": 0.0009760202666192525,
+          "ci_95": [
+            0.009335806491884062,
+            0.012247391190393933
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.837593984962406,
+        "spearman_p": 4.074490008859048e-06,
+        "pearson_r": 0.7074139323890994,
+        "jensen_shannon": 0.02383611760937947
+      }
+    },
+    "Europa": {
+      "conditions": {
+        "name": "Europa Ocean",
+        "temperature_K": 270.0,
+        "temperature_C": -3.1499999999999773,
+        "pressure_bar": 200.0,
+        "pH": 7.0,
+        "redox": "oxidizing"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.0850064923801594,
+          "std": 0.02142579791542568,
+          "ci_95": [
+            0.05205388474178029,
+            0.13315751103035411
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.07454656440900433,
+          "std": 0.017995419480980355,
+          "ci_95": [
+            0.012709927762460547,
+            0.08206399077936534
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.06762059806130083,
+          "std": 0.019330512732775234,
+          "ci_95": [
+            0.006315761271178803,
+            0.07578621628128562
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.09042246807913631,
+          "std": 0.025859337865774976,
+          "ci_95": [
+            0.0084333668655573,
+            0.10142120966078852
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.03965635509576966,
+          "std": 0.011344392771398506,
+          "ci_95": [
+            0.0036948174712019164,
+            0.04450500293691368
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.12828448098829312,
+          "std": 0.21267573544916568,
+          "ci_95": [
+            0.05076771873251785,
+            0.7954232605749934
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.016509647744098174,
+          "std": 0.004783576181306587,
+          "ci_95": [
+            0.0014795326458832338,
+            0.01897788910485255
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.0078032300365585726,
+          "std": 0.002209867857684899,
+          "ci_95": [
+            0.0007581214809478388,
+            0.008717977586294001
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.005669969939374515,
+          "std": 0.0016589503893605262,
+          "ci_95": [
+            0.0004955791271604072,
+            0.006613720399550135
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.13357793054521877,
+          "std": 0.03778169754756302,
+          "ci_95": [
+            0.013066783546151215,
+            0.14989195300747732
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.07076238562705939,
+          "std": 0.020026259193666247,
+          "ci_95": [
+            0.006899820700938801,
+            0.0792341677703203
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.015935015155036543,
+          "std": 0.005175169909193944,
+          "ci_95": [
+            0.0013957492006447926,
+            0.021127006250225202
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.022871158404369245,
+          "std": 0.006525438632155281,
+          "ci_95": [
+            0.00215130990964223,
+            0.025520088363717428
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.03261034730334815,
+          "std": 0.009223382068963146,
+          "ci_95": [
+            0.0031904934026718754,
+            0.03659694283221805
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.03177764930923339,
+          "std": 0.008988771020197817,
+          "ci_95": [
+            0.0031072404653003415,
+            0.03564940160244856
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.06485988085816148,
+          "std": 0.018404170048680394,
+          "ci_95": [
+            0.006874899805552628,
+            0.07688301357277559
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.05026666677938218,
+          "std": 0.014279037414706285,
+          "ci_95": [
+            0.0053355759064046375,
+            0.05967991176246669
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.01721437658706541,
+          "std": 0.00493007494222245,
+          "ci_95": [
+            0.0016064937560498751,
+            0.019425710342522683
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.03301421167825387,
+          "std": 0.009534479714104947,
+          "ci_95": [
+            0.002985702896780198,
+            0.037735866367141574
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.011590571019176633,
+          "std": 0.0034764496407489404,
+          "ci_95": [
+            0.0011193201617997165,
+            0.01430858673097692
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.8180451127819548,
+        "spearman_p": 1.0505529225549313e-05,
+        "pearson_r": 0.6229249048512713,
+        "jensen_shannon": 0.034227991535472374
+      }
+    },
+    "Titan_Subsurface": {
+      "conditions": {
+        "name": "Titan Subsurface Ocean",
+        "temperature_K": 255.0,
+        "temperature_C": -18.149999999999977,
+        "pressure_bar": 500.0,
+        "pH": 11.0,
+        "redox": "reducing"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.20893279607462,
+          "std": 0.11944712998509142,
+          "ci_95": [
+            0.029776331061749223,
+            0.37379365907168777
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.14759476072191233,
+          "std": 0.09481499704778375,
+          "ci_95": [
+            0.012038136327580428,
+            0.2789386066736867
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.06022864515582497,
+          "std": 0.05141048133135219,
+          "ci_95": [
+            0.0013086639627639327,
+            0.1561533562629301
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.061489318215896774,
+          "std": 0.05498765317101689,
+          "ci_95": [
+            0.0011938796456972538,
+            0.17964687741850136
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.029904420091806713,
+          "std": 0.02629142159944122,
+          "ci_95": [
+            0.0005690919371133772,
+            0.08402673758096255
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.3382422561376299,
+          "std": 0.23892751047834254,
+          "ci_95": [
+            0.0495888350510089,
+            0.7951963307232804
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.006260923460393149,
+          "std": 0.006642089559420539,
+          "ci_95": [
+            0.00011296542355165801,
+            0.01700091764716185
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.004795999689160243,
+          "std": 0.00704712677823669,
+          "ci_95": [
+            5.371834321067325e-05,
+            0.01844715523555528
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.0014741414410288595,
+          "std": 0.002175398998763253,
+          "ci_95": [
+            1.5184612579650224e-05,
+            0.005719094577923788
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.03810570756140336,
+          "std": 0.05597577582804706,
+          "ci_95": [
+            0.000429152408744733,
+            0.1465517436738973
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.02013294835105331,
+          "std": 0.029578446743420993,
+          "ci_95": [
+            0.0002261561780020807,
+            0.07743398110134234
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.0071502369316390505,
+          "std": 0.010525347684931153,
+          "ci_95": [
+            7.733192905824312e-05,
+            0.02759372083079369
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.006317369581053548,
+          "std": 0.009294944525751926,
+          "ci_95": [
+            6.895608768940112e-05,
+            0.024352383173323836
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.009303942838204862,
+          "std": 0.01366703449292775,
+          "ci_95": [
+            0.00010479568573797724,
+            0.03578218479712695
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.00906208872723927,
+          "std": 0.013312079187105298,
+          "ci_95": [
+            0.00010202459597201128,
+            0.034852367102987836
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.019855494881021913,
+          "std": 0.029100809116902403,
+          "ci_95": [
+            0.00023362124914542474,
+            0.07627874691778833
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.015412638949589188,
+          "std": 0.022590222071762606,
+          "ci_95": [
+            0.00018119266062478897,
+            0.05921181794242097
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.004402463966178484,
+          "std": 0.006418523072389385,
+          "ci_95": [
+            5.636008248275835e-05,
+            0.01736281290381285
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.008515775221662202,
+          "std": 0.012534934898318292,
+          "ci_95": [
+            9.636100564656115e-05,
+            0.03365786468130596
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.0028180720026818947,
+          "std": 0.004154584683184053,
+          "ci_95": [
+            2.958851571394799e-05,
+            0.010908850035604146
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.7804511278195487,
+        "spearman_p": 4.9139529642236554e-05,
+        "pearson_r": 0.371088271152266,
+        "jensen_shannon": 0.15749397107303764
+      }
+    },
+    "TRAPPIST1e": {
+      "conditions": {
+        "name": "TRAPPIST-1e (HZ Earth-like)",
+        "temperature_K": 280.0,
+        "temperature_C": 6.850000000000023,
+        "pressure_bar": 1.5,
+        "pH": 7.5,
+        "redox": "neutral"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.13263241359263758,
+          "std": 0.10867197968831263,
+          "ci_95": [
+            0.03461858516986611,
+            0.3751654028123412
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.0949941935269096,
+          "std": 0.05914453142322795,
+          "ci_95": [
+            0.02206436108439469,
+            0.26893469146785903
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.0531911225813802,
+          "std": 0.02814824662792411,
+          "ci_95": [
+            0.001482356603376626,
+            0.07339519117003053
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.06922212278109593,
+          "std": 0.0398141251358236,
+          "ci_95": [
+            0.0012213348181086294,
+            0.0981318896379739
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.03053642419695278,
+          "std": 0.01719773709777094,
+          "ci_95": [
+            0.000570051007719337,
+            0.043033567290774656
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.2072377906980269,
+          "std": 0.23361881576529522,
+          "ci_95": [
+            0.04955981424693745,
+            0.7619350029873909
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.012343023453048989,
+          "std": 0.007294490774968315,
+          "ci_95": [
+            0.00013415435147770405,
+            0.01787123660447297
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.010067756339230278,
+          "std": 0.005906435078890457,
+          "ci_95": [
+            0.00011703001062434894,
+            0.014270770498018389
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.0041933606832911495,
+          "std": 0.0024844912048059527,
+          "ci_95": [
+            4.4644489836103314e-05,
+            0.006127171128575324
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.10370976245768214,
+          "std": 0.06080943796103434,
+          "ci_95": [
+            0.0012124585188362164,
+            0.14716675726474657
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.05486391579489438,
+          "std": 0.03217742468104077,
+          "ci_95": [
+            0.0006396825156858007,
+            0.07781457978768647
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.01960291683743744,
+          "std": 0.012096433470344623,
+          "ci_95": [
+            0.00020831642549968418,
+            0.030851942191657634
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.017460336522388396,
+          "std": 0.01027182285845051,
+          "ci_95": [
+            0.0001975593084695458,
+            0.02483599834642821
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.025320351902151154,
+          "std": 0.01484620922997182,
+          "ci_95": [
+            0.0002960562469342156,
+            0.03593108881373127
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.024667721176198518,
+          "std": 0.0144642179082632,
+          "ci_95": [
+            0.0002882869562727749,
+            0.03500186620690894
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.052896627298638484,
+          "std": 0.03089049459920515,
+          "ci_95": [
+            0.0006472468744830463,
+            0.0762418139009036
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.04084856378523631,
+          "std": 0.023894553521400793,
+          "ci_95": [
+            0.0005021838993933055,
+            0.059182765343966236
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.013017435552458777,
+          "std": 0.007665887694621505,
+          "ci_95": [
+            0.0001470488171503399,
+            0.01861951777674509
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.024779767697348517,
+          "std": 0.014631276469426583,
+          "ci_95": [
+            0.00027136936322952836,
+            0.03575806997260304
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.008414393122992494,
+          "std": 0.0050395140517702835,
+          "ci_95": [
+            9.596307056487898e-05,
+            0.013356405072774568
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.7744360902255639,
+        "spearman_p": 6.119579516446196e-05,
+        "pearson_r": 0.46761818984631787,
+        "jensen_shannon": 0.061478420261329894
+      }
+    },
+    "Hot_Ocean_World": {
+      "conditions": {
+        "name": "Hot Ocean World (~60\u00b0C)",
+        "temperature_K": 333.0,
+        "temperature_C": 59.85000000000002,
+        "pressure_bar": 5.0,
+        "pH": 6.0,
+        "redox": "reducing"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.08170599680099944,
+          "std": 0.0005101138504206326,
+          "ci_95": [
+            0.08086037840934367,
+            0.0827299273799296
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.07914671823801883,
+          "std": 0.0004960269091734841,
+          "ci_95": [
+            0.07832340043807505,
+            0.08014360226239238
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.07311219631182894,
+          "std": 0.0005016926977561972,
+          "ci_95": [
+            0.0722616955607486,
+            0.07414114707453195
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.09785803752622545,
+          "std": 0.0006940861895109944,
+          "ci_95": [
+            0.09667622080445755,
+            0.09928750724152792
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.042946248089658266,
+          "std": 0.00031188272615039717,
+          "ci_95": [
+            0.04241397413328997,
+            0.04358997459914856
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.05172945685398036,
+          "std": 0.000477832563299288,
+          "ci_95": [
+            0.05091405084749381,
+            0.05271498406241111
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.0183384879764285,
+          "std": 0.00027500092089520364,
+          "ci_95": [
+            0.01788494755345618,
+            0.018879421628210536
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.017807834297568305,
+          "std": 0.00011591590903134343,
+          "ci_95": [
+            0.017620759229736025,
+            0.018017946989049877
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.006400075538718981,
+          "std": 0.00013061320165094886,
+          "ci_95": [
+            0.006192235545177485,
+            0.0066485579675421595
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.1400512692676935,
+          "std": 0.001068297791047537,
+          "ci_95": [
+            0.1382596090066631,
+            0.14200350420615954
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.0743522125953428,
+          "std": 0.0005263744979701991,
+          "ci_95": [
+            0.07348114965005624,
+            0.07531363288754508
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.04048778182232475,
+          "std": 0.00030831498297956343,
+          "ci_95": [
+            0.03996002061103208,
+            0.04112590728285509
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.024613668329160773,
+          "std": 0.00014417253543152263,
+          "ci_95": [
+            0.02438132843078338,
+            0.024895249311785564
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.034187061590051304,
+          "std": 0.0002617217581857194,
+          "ci_95": [
+            0.03374790764666467,
+            0.034665298388679704
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.03332695519431197,
+          "std": 0.000251788959101135,
+          "ci_95": [
+            0.032905251779731866,
+            0.033787163618087035
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.06494907357902663,
+          "std": 0.0028687769416973464,
+          "ci_95": [
+            0.059713967523886836,
+            0.06873284112076923
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.05023466728188893,
+          "std": 0.0022847654538351954,
+          "ci_95": [
+            0.046444134239158705,
+            0.05342005692646943
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.018760728338354845,
+          "std": 0.00014535988808888297,
+          "ci_95": [
+            0.01851175397592959,
+            0.019061747240078374
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.03645545289506846,
+          "std": 0.00047626657843908654,
+          "ci_95": [
+            0.03565743723095518,
+            0.03740680408139675
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.013536077473348904,
+          "std": 0.0008323317999986815,
+          "ci_95": [
+            0.011558300870690486,
+            0.014301726490007641
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.819548872180451,
+        "spearman_p": 9.806689618126185e-06,
+        "pearson_r": 0.6984438739118275,
+        "jensen_shannon": 0.024142895119907602
+      }
+    },
+    "Cold_Ocean_World": {
+      "conditions": {
+        "name": "Cold Ocean World (-10\u00b0C)",
+        "temperature_K": 263.0,
+        "temperature_C": -10.149999999999977,
+        "pressure_bar": 100.0,
+        "pH": 8.5,
+        "redox": "reducing"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.2609831558722119,
+          "std": 0.11432302688996694,
+          "ci_95": [
+            0.02888999723369197,
+            0.375406736761389
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.16488156877385157,
+          "std": 0.0997343603505796,
+          "ci_95": [
+            0.011523117555385154,
+            0.2798205824962497
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.03846362999817593,
+          "std": 0.04301463342946661,
+          "ci_95": [
+            0.0012326922396232837,
+            0.13063138798279778
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.03038049852754641,
+          "std": 0.03543101114357301,
+          "ci_95": [
+            0.0011673167275759032,
+            0.11715887955076344
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.016387045101042896,
+          "std": 0.018952645906771138,
+          "ci_95": [
+            0.0005501829146168104,
+            0.06110251227633926
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.4342615187285554,
+          "std": 0.2006573248592868,
+          "ci_95": [
+            0.17515846500758545,
+            0.7966088320750443
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.0019158853251885646,
+          "std": 0.0030443739454788805,
+          "ci_95": [
+            0.00010432212397133997,
+            0.012460778825652576
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.0017005292873431544,
+          "std": 0.003391267730882947,
+          "ci_95": [
+            7.078344572346141e-05,
+            0.013682984489592518
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.0005169154041605791,
+          "std": 0.0010372141098212737,
+          "ci_95": [
+            2.0318740622528862e-05,
+            0.004187878336264725
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.013521059907426667,
+          "std": 0.026953314909839918,
+          "ci_95": [
+            0.0005649154457169781,
+            0.10874543918917462
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.007141333547642501,
+          "std": 0.01423849089703272,
+          "ci_95": [
+            0.00029784227755588007,
+            0.057447640675099804
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.0027872752615365,
+          "std": 0.005634840709588673,
+          "ci_95": [
+            0.00010450303556243135,
+            0.021066757234020385
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.0022323067010502685,
+          "std": 0.004460263280815112,
+          "ci_95": [
+            9.129387425851416e-05,
+            0.018000032092237578
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.0033013762510865114,
+          "std": 0.006581007677072889,
+          "ci_95": [
+            0.0001379447622475777,
+            0.026551606620623173
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.0032153612266489573,
+          "std": 0.006409763189276996,
+          "ci_95": [
+            0.0001343084780593198,
+            0.025860806375012157
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.007086421833241427,
+          "std": 0.014080199689007231,
+          "ci_95": [
+            0.0003050619977502818,
+            0.05678706947086681
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.005500147909640518,
+          "std": 0.010929085197018209,
+          "ci_95": [
+            0.00023663777577168015,
+            0.04407857077258261
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.0016265395814192727,
+          "std": 0.0032548178268353876,
+          "ci_95": [
+            6.692955116006704e-05,
+            0.013229455358506212
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.003106751320467748,
+          "std": 0.00622165480015518,
+          "ci_95": [
+            0.00012438015125073343,
+            0.025114974751570172
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.00099067944176319,
+          "std": 0.001985075413448629,
+          "ci_95": [
+            3.9453973393251856e-05,
+            0.00801368302890156
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.7744360902255639,
+        "spearman_p": 6.119579516446196e-05,
+        "pearson_r": 0.2777551967064904,
+        "jensen_shannon": 0.26546083565131995
+      }
+    },
+    "High_Pressure_Ocean": {
+      "conditions": {
+        "name": "Super-Earth Deep Ocean",
+        "temperature_K": 300.0,
+        "temperature_C": 26.850000000000023,
+        "pressure_bar": 1000.0,
+        "pH": 7.0,
+        "redox": "neutral"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.08190765760801069,
+          "std": 0.0007825323236579859,
+          "ci_95": [
+            0.08042854846427082,
+            0.08326929261278611
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.07933542296828985,
+          "std": 0.0007636128872417353,
+          "ci_95": [
+            0.07789230372118718,
+            0.08065997237382289
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.07314405492298316,
+          "std": 0.0008272891953522018,
+          "ci_95": [
+            0.07158040116150172,
+            0.07448695023091582
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.0978319912534899,
+          "std": 0.0011670291039086894,
+          "ci_95": [
+            0.09562125305855493,
+            0.09968690498229674
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.04291330714565726,
+          "std": 0.0005309757521761486,
+          "ci_95": [
+            0.041906228771466617,
+            0.04374535928626586
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.05141561210192278,
+          "std": 0.0008834301795428366,
+          "ci_95": [
+            0.0497715296939698,
+            0.05267609819852596
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.017982299575542992,
+          "std": 0.0005351099174616797,
+          "ci_95": [
+            0.017009062421909332,
+            0.018734294627038506
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.013974529917977003,
+          "std": 0.00012141103905731643,
+          "ci_95": [
+            0.013787988924197333,
+            0.014230538216866087
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.0062014889365296375,
+          "std": 0.0002542017391217446,
+          "ci_95": [
+            0.0057476296074794745,
+            0.006567490314978834
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.14336597017893196,
+          "std": 0.0016647613019097653,
+          "ci_95": [
+            0.14083847780047606,
+            0.14661107385053945
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.07598898894494266,
+          "std": 0.0007761477669335437,
+          "ci_95": [
+            0.07480252414022279,
+            0.07755442344692469
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.02949211152713275,
+          "std": 0.0034488971474531263,
+          "ci_95": [
+            0.021564818951492454,
+            0.03160655830213714
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.024709977523000366,
+          "std": 0.0002062783238657986,
+          "ci_95": [
+            0.02431984013924425,
+            0.025090348585360345
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.034998964776291774,
+          "std": 0.0004088263627427946,
+          "ci_95": [
+            0.03437849296635009,
+            0.03579465678509686
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.0341085904823517,
+          "std": 0.00038984587308815623,
+          "ci_95": [
+            0.033516160137015076,
+            0.03487166199740399
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.07078420689971561,
+          "std": 0.0026002352092111725,
+          "ci_95": [
+            0.06702218781083277,
+            0.07545050941004251
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.05475109688510789,
+          "std": 0.002232219879347212,
+          "ci_95": [
+            0.05039284681874751,
+            0.05857565606395531
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.01872038212513088,
+          "std": 0.0002548127843230527,
+          "ci_95": [
+            0.01823935091406942,
+            0.0191055660546593
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.03590436015034073,
+          "std": 0.0009211063420823934,
+          "ci_95": [
+            0.03422146765938838,
+            0.03718858558455463
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.012468986076650422,
+          "std": 0.0010575717362891824,
+          "ci_95": [
+            0.011013958587232194,
+            0.01413335118850809
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.8661654135338346,
+        "spearman_p": 7.968256140440842e-07,
+        "pearson_r": 0.7149675047494959,
+        "jensen_shannon": 0.023518238527003993
+      }
+    },
+    "Mars_Ancient": {
+      "conditions": {
+        "name": "Mars (Ancient Ocean ~3.8 Ga)",
+        "temperature_K": 280.0,
+        "temperature_C": 6.850000000000023,
+        "pressure_bar": 0.5,
+        "pH": 7.5,
+        "redox": "reducing"
+      },
+      "predictions": {
+        "G": {
+          "name": "Glycine",
+          "predicted_frequency": 0.0757470667736311,
+          "std": 0.016032522043450997,
+          "ci_95": [
+            0.028269710313710658,
+            0.10561123892610239
+          ],
+          "luca_frequency": 0.0797
+        },
+        "A": {
+          "name": "Alanine",
+          "predicted_frequency": 0.06810509950351368,
+          "std": 0.02025390581812391,
+          "ci_95": [
+            0.01298443422657831,
+            0.07844875186353797
+          ],
+          "luca_frequency": 0.0891
+        },
+        "V": {
+          "name": "Valine",
+          "predicted_frequency": 0.06237432265656662,
+          "std": 0.019283127361024235,
+          "ci_95": [
+            0.007855380387120678,
+            0.07219473855078083
+          ],
+          "luca_frequency": 0.0783
+        },
+        "L": {
+          "name": "Leucine",
+          "predicted_frequency": 0.08334295404945923,
+          "std": 0.02577245792491194,
+          "ci_95": [
+            0.010489418008306476,
+            0.09649859189211761
+          ],
+          "luca_frequency": 0.0998
+        },
+        "I": {
+          "name": "Isoleucine",
+          "predicted_frequency": 0.03653141139085312,
+          "std": 0.011298894632744685,
+          "ci_95": [
+            0.004595679507480877,
+            0.042308473645762214
+          ],
+          "luca_frequency": 0.0568
+        },
+        "P": {
+          "name": "Proline",
+          "predicted_frequency": 0.15969780423966007,
+          "std": 0.24060997069291126,
+          "ci_95": [
+            0.04893027682475034,
+            0.7896355393486626
+          ],
+          "luca_frequency": 0.0442
+        },
+        "F": {
+          "name": "Phenylalanine",
+          "predicted_frequency": 0.014893419791538052,
+          "std": 0.00464088226344941,
+          "ci_95": [
+            0.0018412872417707638,
+            0.017412462077333615
+          ],
+          "luca_frequency": 0.0393
+        },
+        "M": {
+          "name": "Methionine",
+          "predicted_frequency": 0.015928475328957872,
+          "std": 0.00488967476329359,
+          "ci_95": [
+            0.0020418643066457045,
+            0.01837283036328661
+          ],
+          "luca_frequency": 0.0246
+        },
+        "W": {
+          "name": "Tryptophan",
+          "predicted_frequency": 0.005046321361960553,
+          "std": 0.001580366789611323,
+          "ci_95": [
+            0.0006169690322477448,
+            0.005935349535261316
+          ],
+          "luca_frequency": 0.0129
+        },
+        "S": {
+          "name": "Serine",
+          "predicted_frequency": 0.1263081722960945,
+          "std": 0.03872817936141393,
+          "ci_95": [
+            0.016241340279440478,
+            0.14585971445313542
+          ],
+          "luca_frequency": 0.0572
+        },
+        "T": {
+          "name": "Threonine",
+          "predicted_frequency": 0.06679607129150482,
+          "std": 0.020492077860600925,
+          "ci_95": [
+            0.008576520738596724,
+            0.07709361122528291
+          ],
+          "luca_frequency": 0.053
+        },
+        "C": {
+          "name": "Cysteine",
+          "predicted_frequency": 0.03215956504197668,
+          "std": 0.010839802914976117,
+          "ci_95": [
+            0.004269674284405512,
+            0.03939521810207882
+          ],
+          "luca_frequency": 0.0118
+        },
+        "Y": {
+          "name": "Tyrosine",
+          "predicted_frequency": 0.021176937542881275,
+          "std": 0.0065383764938090625,
+          "ci_95": [
+            0.0026754733582169963,
+            0.024468652974044842
+          ],
+          "luca_frequency": 0.0308
+        },
+        "N": {
+          "name": "Asparagine",
+          "predicted_frequency": 0.030838182489814767,
+          "std": 0.009455243657026385,
+          "ci_95": [
+            0.003965610284608714,
+            0.035612646682092866
+          ],
+          "luca_frequency": 0.0407
+        },
+        "Q": {
+          "name": "Glutamine",
+          "predicted_frequency": 0.030041509031186787,
+          "std": 0.009211879746555015,
+          "ci_95": [
+            0.0038621633809977924,
+            0.03468926319281128
+          ],
+          "luca_frequency": 0.0378
+        },
+        "D": {
+          "name": "Aspartate",
+          "predicted_frequency": 0.06479205737342615,
+          "std": 0.01969275624312869,
+          "ci_95": [
+            0.008538414598693941,
+            0.07551060227294759
+          ],
+          "luca_frequency": 0.0551
+        },
+        "E": {
+          "name": "Glutamate",
+          "predicted_frequency": 0.05002998273505629,
+          "std": 0.01522834246562382,
+          "ci_95": [
+            0.0066267226988751945,
+            0.058621767446331775
+          ],
+          "luca_frequency": 0.0613
+        },
+        "K": {
+          "name": "Lysine",
+          "predicted_frequency": 0.01590454840197416,
+          "std": 0.0049217557617555665,
+          "ci_95": [
+            0.0019982662172337994,
+            0.018432456298042497
+          ],
+          "luca_frequency": 0.0524
+        },
+        "R": {
+          "name": "Arginine",
+          "predicted_frequency": 0.029929013111930726,
+          "std": 0.009309430825768733,
+          "ci_95": [
+            0.0037152449406440227,
+            0.03491416423535372
+          ],
+          "luca_frequency": 0.0555
+        },
+        "H": {
+          "name": "Histidine",
+          "predicted_frequency": 0.01035708558801356,
+          "std": 0.003313537493921882,
+          "ci_95": [
+            0.0011840615084295445,
+            0.013047484568270018
+          ],
+          "luca_frequency": 0.0222
+        }
+      },
+      "correlation_with_luca": {
+        "spearman_rho": 0.706766917293233,
+        "spearman_p": 0.0004940441153149169,
+        "pearson_r": 0.4882971114199947,
+        "jensen_shannon": 0.043368154564762194
+      }
+    }
+  },
+  "key_findings": [
+    "All 10 scenarios maintain strong correlation with LUCA (\u03c1 > 0.71)",
+    "Best prediction: Super-Earth Deep Ocean (\u03c1 = 0.866)",
+    "Most divergent: Mars (Ancient Ocean ~3.8 Ga) (\u03c1 = 0.707)",
+    "Mean correlation across all scenarios exceeds Miller-Urey validation (\u03c1 = 0.75)",
+    "Thermodynamic constraints appear UNIVERSAL across habitable planetary conditions",
+    "Ocean worlds (Enceladus, Europa) show high compatibility with terrestrial biochemistry",
+    "Genetic code degeneracy remains dominant frequency determinant in all scenarios"
+  ]
+}

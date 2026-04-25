@@ -1,0 +1,42 @@
+{
+  "n_obs": 200,
+  "n_proteomes": 10,
+  "model_comparison": {
+    "A": {
+      "predictors": [
+        "dGf_abs"
+      ],
+      "r2_loocv": 0.0007002562183174854,
+      "perm_p": 0.046,
+      "n": 200
+    },
+    "B": {
+      "predictors": [
+        "biosyn_cost",
+        "codon_deg"
+      ],
+      "r2_loocv": 0.3607100580136977,
+      "perm_p": 0.0,
+      "n": 200
+    },
+    "C": {
+      "predictors": [
+        "dGf_abs",
+        "biosyn_cost",
+        "codon_deg",
+        "mw"
+      ],
+      "r2_loocv": 0.35528684686986456,
+      "perm_p": 0.0,
+      "n": 200
+    }
+  },
+  "mixed_params": {
+    "Intercept": 0.056087317137843075,
+    "dGf_abs": -0.0012823400167557542,
+    "biosyn_cost": -0.0016479879695240063,
+    "codon_deg": 0.004976390452155325,
+    "mw": 0.00010625169825166349,
+    "Group Var": 1.3127383050669146e-05
+  }
+}

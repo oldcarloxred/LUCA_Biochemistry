@@ -1,0 +1,11 @@
+Aspect,Higgs & Pudritz (2009),This Project (2025)
+Amino acids analyzed,10 (early canonical set),20 (complete canonical set)
+Dataset size,"~1,000 synthetic residues",496M (LUCA) + 7.7M (validation)
+Thermodynamic correlation,Qualitative observation,r = -0.76*** (R² = 58%)
+Machine learning model,None,"Ridge: R² = 0.62, ρ = 0.80"
+External validation (prebiotic),None,ρ = 0.75** (4 experiments)
+External validation (modern),None,"ρ = 0.83*** (4 organisms, 7.7M res)"
+Cross-domain generalization,None,Prebiotic → LUCA → Modern
+Interpretability (SHAP),None,Full SHAP feature importance
+Exoplanet predictions,Conceptual discussion only,Quantitative HKF (10 scenarios)
+Publication impact potential,500+ citations (seminal work),Extends & validates H&P 2009

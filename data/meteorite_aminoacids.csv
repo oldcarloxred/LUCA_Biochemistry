@@ -1,0 +1,43 @@
+meteorite,type,aminoacid_code,aminoacid_name,abundance_ppb,proteinogenic
+Murchison,CM2 carbonaceous chondrite,G,Glycine,3000,Yes
+Murchison,CM2 carbonaceous chondrite,A,Alanine,1700,Yes
+Murchison,CM2 carbonaceous chondrite,V,Valine,400,Yes
+Murchison,CM2 carbonaceous chondrite,L,Leucine,200,Yes
+Murchison,CM2 carbonaceous chondrite,I,Isoleucine,150,Yes
+Murchison,CM2 carbonaceous chondrite,P,Proline,100,Yes
+Murchison,CM2 carbonaceous chondrite,D,Aspartic acid,300,Yes
+Murchison,CM2 carbonaceous chondrite,E,Glutamic acid,500,Yes
+Orgueil,CI1 carbonaceous chondrite,G,Glycine,1500,Yes
+Orgueil,CI1 carbonaceous chondrite,A,Alanine,150,Yes
+Orgueil,CI1 carbonaceous chondrite,V,Valine,50,Yes
+Orgueil,CI1 carbonaceous chondrite,D,Aspartic acid,100,Yes
+Orgueil,CI1 carbonaceous chondrite,E,Glutamic acid,120,Yes
+Murray,CM2 carbonaceous chondrite,G,Glycine,2500,Yes
+Murray,CM2 carbonaceous chondrite,A,Alanine,1400,Yes
+Murray,CM2 carbonaceous chondrite,V,Valine,350,Yes
+Murray,CM2 carbonaceous chondrite,L,Leucine,180,Yes
+Murray,CM2 carbonaceous chondrite,I,Isoleucine,120,Yes
+Murray,CM2 carbonaceous chondrite,D,Aspartic acid,250,Yes
+Murray,CM2 carbonaceous chondrite,E,Glutamic acid,400,Yes
+Ryugu,C-type asteroid (similar to CI/CM),G,Glycine,800,Yes
+Ryugu,C-type asteroid (similar to CI/CM),A,Alanine,400,Yes
+Ryugu,C-type asteroid (similar to CI/CM),V,Valine,100,Yes
+Ryugu,C-type asteroid (similar to CI/CM),D,Aspartic acid,50,Yes
+Ryugu,C-type asteroid (similar to CI/CM),E,Glutamic acid,40,Yes
+GRA 95229,CR2 carbonaceous chondrite,G,Glycine,8000,Yes
+GRA 95229,CR2 carbonaceous chondrite,A,Alanine,3500,Yes
+GRA 95229,CR2 carbonaceous chondrite,V,Valine,600,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),G,Glycine,1200,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),A,Alanine,600,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),V,Valine,150,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),L,Leucine,80,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),I,Isoleucine,60,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),P,Proline,40,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),D,Aspartic acid,200,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),E,Glutamic acid,180,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),S,Serine,90,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),T,Threonine,70,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),K,Lysine,30,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),F,Phenylalanine,20,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),Y,Tyrosine,15,Yes
+Bennu,C-type asteroid (OSIRIS-REx return sample),W,Tryptophan,5,Yes

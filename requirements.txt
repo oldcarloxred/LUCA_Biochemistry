@@ -1,0 +1,33 @@
+# The Universal Biochemical Code
+# Python dependencies for complete analysis pipeline
+# Python 3.10+ required
+
+# Core scientific computing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Machine learning
+scikit-learn>=1.3.0
+shap>=0.42.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Bioinformatics
+biopython>=1.81
+
+# Statistics
+statsmodels>=0.14.0
+
+# Utilities
+tqdm>=4.65.0
+joblib>=1.3.0
+
+# Optional: For Jupyter notebooks
+# jupyter>=1.0.0
+# ipywidgets>=8.0.0
+
+# Optional: For advanced thermodynamic calculations
+# chempy>=0.8.0

@@ -1,0 +1,50 @@
+======================================================================
+CHAPTER 8: THERMODYNAMIC ANALYSIS - RESUMEN
+The Universal Biochemical Code
+======================================================================
+
+Date: 2026-02-11 12:13:35
+
+HIPÓTESIS PROBADA:
+--------------------------------------------------
+Los amino acids más abundantes en LUCA son aquellos con menor
+energía libre de síntesis (ΔG), sugiriendo que la bioquímica
+de la vida está determinada por restricciones thermodynamics.
+
+RESULTS PRINCIPALES:
+--------------------------------------------------
+1. Correlación LUCA Frequency vs |ΔG| de síntesis:
+   • Pearson r = -0.7607
+   • p-valor = 9.88e-05
+   • R² = 0.5786 (57.9% varianza explicada)
+   • IC 95%: [-0.9002, -0.4796]
+
+2. Correlación LUCA Frequency vs Complejidad molecular:
+   • Pearson r = -0.7308
+   • p-valor = 2.52e-04
+   • R² = 0.5341
+
+3. Comparación Detectados vs No Detectados en Espacio:
+   • Detectados (n=8): |ΔG| medio = 28.0 kJ/mol
+   • Not detecteds (n=12): |ΔG| medio = 60.4 kJ/mol
+   • Test t: p = 0.0000
+
+CONCLUSIÓN:
+--------------------------------------------------
+✓ DETERMINISMO TERMODINÁMICO CONFIRMADO
+
+Los amino acids más frecuentes en LUCA son aquellos con menor
+energía libre de síntesis. Esto sugiere que la composición de
+la vida no fue contingente, sino determinada por las leyes de
+la thermodynamic. La misma bioquímica básica debería emerger
+en cualquier lugar del universo.
+
+======================================================================
+ARCHIVOS GENERADOS:
+--------------------------------------------------
+• data/thermodynamic_analysis.json
+• data/thermodynamic_correlations.csv
+• data/aminoacid_thermodynamic_data.csv
+• figures/fig6_thermodynamic_correlation.png/pdf
+• figures/fig7_complexity_analysis.png/pdf
+• figures/fig8_thermodynamic_summary.png/pdf

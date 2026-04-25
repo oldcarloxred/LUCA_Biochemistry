@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "description": "Comparación preliminar LUCA vs Espacio",
+    "note": "Análisis completo en Capítulo 6"
+  },
+  "aminoacids": {
+    "G": {
+      "name": "Glycine",
+      "luca_frequency": 0.07967784063677798,
+      "luca_percentage": "7.97%",
+      "detected_in_space": true,
+      "space_rank": 1,
+      "space_abundance_ppb": "1500-8000"
+    },
+    "A": {
+      "name": "Alanine",
+      "luca_frequency": 0.09886656237589495,
+      "luca_percentage": "9.89%",
+      "detected_in_space": true,
+      "space_rank": 2,
+      "space_abundance_ppb": "150-3500"
+    },
+    "V": {
+      "name": "Valine",
+      "luca_frequency": 0.07933759644012711,
+      "luca_percentage": "7.93%",
+      "detected_in_space": true,
+      "space_rank": 6,
+      "space_abundance_ppb": "50-600"
+    },
+    "L": {
+      "name": "Leucine",
+      "luca_frequency": 0.10324556593173602,
+      "luca_percentage": "10.32%",
+      "detected_in_space": true,
+      "space_rank": 8,
+      "space_abundance_ppb": "100-200"
+    },
+    "I": {
+      "name": "Isoleucine",
+      "luca_frequency": 0.06101453849885381,
+      "luca_percentage": "6.10%",
+      "detected_in_space": true,
+      "space_rank": 9,
+      "space_abundance_ppb": "50-150"
+    },
+    "P": {
+      "name": "Proline",
+      "luca_frequency": 0.046778304152728836,
+      "luca_percentage": "4.68%",
+      "detected_in_space": true,
+      "space_rank": 10,
+      "space_abundance_ppb": "50-100"
+    },
+    "D": {
+      "name": "Aspartic acid",
+      "luca_frequency": 0.05485812698969527,
+      "luca_percentage": "5.49%",
+      "detected_in_space": true,
+      "space_rank": 7,
+      "space_abundance_ppb": "50-300"
+    },
+    "E": {
+      "name": "Glutamic acid",
+      "luca_frequency": 0.06133295600571762,
+      "luca_percentage": "6.13%",
+      "detected_in_space": true,
+      "space_rank": 5,
+      "space_abundance_ppb": "40-500"
+    },
+    "F": {
+      "name": "Phenylalanine",
+      "luca_frequency": 0.039427257508975945,
+      "luca_percentage": "3.94%",
+      "detected_in_space": false,
+      "reason_not_detected": "Biosíntesis compleja, anillo aromático"
+    },
+    "W": {
+      "name": "Tryptophan",
+      "luca_frequency": 0.011553150689518664,
+      "luca_percentage": "1.16%",
+      "detected_in_space": false,
+      "reason_not_detected": "Más complejo de los 20, requiere biosíntesis"
+    },
+    "M": {
+      "name": "Methionine",
+      "luca_frequency": 0.025234936359992893,
+      "luca_percentage": "2.52%",
+      "detected_in_space": false,
+      "reason_not_detected": "Contiene azufre, posible contaminante"
+    },
+    "C": {
+      "name": "Cysteine",
+      "luca_frequency": 0.009166200651633337,
+      "luca_percentage": "0.92%",
+      "detected_in_space": false,
+      "reason_not_detected": "Contiene azufre, muy reactivo"
+    },
+    "Y": {
+      "name": "Tyrosine",
+      "luca_frequency": 0.026427666165756522,
+      "luca_percentage": "2.64%",
+      "detected_in_space": false,
+      "reason_not_detected": "Derivado de fenilalanina"
+    },
+    "H": {
+      "name": "Histidine",
+      "luca_frequency": 0.020301216254574553,
+      "luca_percentage": "2.03%",
+      "detected_in_space": false,
+      "reason_not_detected": "Anillo imidazol complejo"
+    },
+    "K": {
+      "name": "Lysine",
+      "luca_frequency": 0.047137490862754906,
+      "luca_percentage": "4.71%",
+      "detected_in_space": false,
+      "reason_not_detected": "Cadena larga con grupo amino"
+    },
+    "R": {
+      "name": "Arginine",
+      "luca_frequency": 0.05922613160183172,
+      "luca_percentage": "5.92%",
+      "detected_in_space": false,
+      "reason_not_detected": "Grupo guanidino complejo"
+    },
+    "N": {
+      "name": "Asparagine",
+      "luca_frequency": 0.031921303200287986,
+      "luca_percentage": "3.19%",
+      "detected_in_space": false,
+      "reason_not_detected": "Amida, se degrada fácilmente"
+    },
+    "Q": {
+      "name": "Glutamine",
+      "luca_frequency": 0.03376442485736866,
+      "luca_percentage": "3.38%",
+      "detected_in_space": false,
+      "reason_not_detected": "Amida, se degrada fácilmente"
+    },
+    "S": {
+      "name": "Serine",
+      "luca_frequency": 0.05628200379678864,
+      "luca_percentage": "5.63%",
+      "detected_in_space": false,
+      "reason_not_detected": "Posible contaminante terrestre"
+    },
+    "T": {
+      "name": "Threonine",
+      "luca_frequency": 0.054446727018984564,
+      "luca_percentage": "5.44%",
+      "detected_in_space": false,
+      "reason_not_detected": "Posible contaminante terrestre"
+    }
+  }
+}

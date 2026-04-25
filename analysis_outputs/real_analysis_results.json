@@ -1,0 +1,27 @@
+{
+  "n_obs": 100,
+  "n_proteomes": 5,
+  "r2_loocv": 0.23253127226291592,
+  "mae": 0.016126747219064444,
+  "perm_p": 0.0,
+  "null_mean": -0.10734067924734766,
+  "null_std": 0.04811964472384471,
+  "ridge_feature_names": [
+    "dGf_abs",
+    "mw",
+    "biosyn_cost",
+    "codon_deg",
+    "org_ecoli.fasta",
+    "org_human.fasta",
+    "org_methanococcus.fasta",
+    "org_yeast.fasta"
+  ],
+  "mixed_params": {
+    "Intercept": 0.057559100517232356,
+    "dGf_abs": -0.0010940760966174404,
+    "mw": 9.823603322134175e-05,
+    "biosyn_cost": -0.0015852279243421237,
+    "codon_deg": 0.004118550351528755,
+    "Group Var": 1.3420590885285229e-05
+  }
+}

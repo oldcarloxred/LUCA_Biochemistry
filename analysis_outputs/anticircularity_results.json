@@ -1,0 +1,102 @@
+{
+  "title": "Anti-circularity test: meteorite -> LUCA",
+  "n_meteorite_detected": 14,
+  "detected_AAs": [
+    "L",
+    "A",
+    "G",
+    "V",
+    "E",
+    "I",
+    "S",
+    "D",
+    "T",
+    "K",
+    "P",
+    "F",
+    "Y",
+    "W"
+  ],
+  "undetected_AAs": [
+    "C",
+    "H",
+    "M",
+    "N",
+    "Q",
+    "R"
+  ],
+  "analysis_A_nonparametric": {
+    "x": "meteorite mean log10(ppb)",
+    "y": "LUCA frequency",
+    "spearman_rho": 0.9032967032967033,
+    "bootstrap_95CI": [
+      0.6106970713849909,
+      1.0
+    ],
+    "permutation_p": 0.0001,
+    "n": 14
+  },
+  "sanity_hkf_only": {
+    "x": "HKF dGf",
+    "y": "LUCA frequency (on meteorite-detected subset)",
+    "spearman_rho": -0.3450549450549451,
+    "bootstrap_95CI": [
+      -0.8136574454956809,
+      0.30337580256821817
+    ],
+    "n": 14
+  },
+  "analysis_B_ridge_LOO": {
+    "features": [
+      "meteorite log_ppb",
+      "HKF dGf"
+    ],
+    "n_train": 14,
+    "spearman_rho": 0.8813186813186813,
+    "r2": 0.3629093041916712
+  },
+  "extrapolation_to_undetected": {
+    "n": 6,
+    "predictions": [
+      {
+        "AA": "C",
+        "luca_frequency_observed": 0.009166,
+        "luca_frequency_predicted": 0.007766351909906599,
+        "residual": 0.0013996480900934014
+      },
+      {
+        "AA": "H",
+        "luca_frequency_observed": 0.020301,
+        "luca_frequency_predicted": 0.008393869072146551,
+        "residual": 0.011907130927853449
+      },
+      {
+        "AA": "M",
+        "luca_frequency_observed": 0.025235,
+        "luca_frequency_predicted": 0.0069861160623165205,
+        "residual": 0.01824888393768348
+      },
+      {
+        "AA": "N",
+        "luca_frequency_observed": 0.031921,
+        "luca_frequency_predicted": 0.006819691853922151,
+        "residual": 0.025101308146077847
+      },
+      {
+        "AA": "Q",
+        "luca_frequency_observed": 0.033764,
+        "luca_frequency_predicted": 0.006864724286781802,
+        "residual": 0.0268992757132182
+      },
+      {
+        "AA": "R",
+        "luca_frequency_observed": 0.059226,
+        "luca_frequency_predicted": 0.008214718306639668,
+        "residual": 0.05101128169336033
+      }
+    ],
+    "spearman_rho_pred_vs_obs": -0.2571428571428572
+  },
+  "interpretation": "Meteorite inventories are pre-biological and causally disjoint from any LUCA reconstruction. A strong rho here falsifies the hypothesis that the thermodynamic/LUCA correlation is an artifact of the Weiss et al. (2016) gene-selection procedure.",
+  "seed": 20260421
+}

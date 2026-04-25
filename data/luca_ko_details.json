@@ -1,0 +1,5956 @@
+{
+  "metadata": {
+    "source_file": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\luca_genes_weiss_2016.xlsx",
+    "extraction_date": "2025-11-25T11:11:51.933314",
+    "total_ko_ids": 187,
+    "total_rows_with_ko": 198
+  },
+  "ko_ids": [
+    "K00096",
+    "K00140",
+    "K00194",
+    "K00197",
+    "K00200",
+    "K00202",
+    "K00215",
+    "K00320",
+    "K00338",
+    "K00384",
+    "K00389",
+    "K00451",
+    "K00527",
+    "K00672",
+    "K00694",
+    "K00758",
+    "K00759",
+    "K00762",
+    "K00806",
+    "K00852",
+    "K00928",
+    "K00948",
+    "K00965",
+    "K01008",
+    "K01163",
+    "K01179",
+    "K01191",
+    "K01256",
+    "K01297",
+    "K01322",
+    "K01338",
+    "K01409",
+    "K01482",
+    "K01494",
+    "K01499",
+    "K01572",
+    "K01744",
+    "K01803",
+    "K01814",
+    "K01823",
+    "K01870",
+    "K01872",
+    "K01880",
+    "K01881",
+    "K01886",
+    "K01889",
+    "K01890",
+    "K01895",
+    "K01907",
+    "K01912",
+    "K01915",
+    "K01933",
+    "K01992",
+    "K02004",
+    "K02007",
+    "K02008",
+    "K02009",
+    "K02013",
+    "K02015",
+    "K02016",
+    "K02026",
+    "K02031",
+    "K02032",
+    "K02033",
+    "K02034",
+    "K02123",
+    "K02194",
+    "K02274",
+    "K02283",
+    "K02304",
+    "K02346",
+    "K02355",
+    "K02358",
+    "K02434",
+    "K02492",
+    "K02533",
+    "K02591",
+    "K02863",
+    "K02867",
+    "K02874",
+    "K02886",
+    "K02931",
+    "K02946",
+    "K02948",
+    "K02988",
+    "K02994",
+    "K02996",
+    "K03106",
+    "K03110",
+    "K03118",
+    "K03170",
+    "K03177",
+    "K03215",
+    "K03399",
+    "K03407",
+    "K03500",
+    "K03531",
+    "K03551",
+    "K03592",
+    "K03594",
+    "K03609",
+    "K03637",
+    "K03639",
+    "K03654",
+    "K03665",
+    "K03671",
+    "K03719",
+    "K03724",
+    "K03733",
+    "K03738",
+    "K03789",
+    "K03795",
+    "K04037",
+    "K04565",
+    "K04652",
+    "K04656",
+    "K05521",
+    "K05560",
+    "K05565",
+    "K05566",
+    "K05827",
+    "K05947",
+    "K06147",
+    "K06167",
+    "K06173",
+    "K06282",
+    "K06610",
+    "K06859",
+    "K06873",
+    "K06889",
+    "K06927",
+    "K06942",
+    "K06944",
+    "K06949",
+    "K06969",
+    "K06988",
+    "K07005",
+    "K07013",
+    "K07016",
+    "K07045",
+    "K07068",
+    "K07079",
+    "K07081",
+    "K07083",
+    "K07088",
+    "K07090",
+    "K07107",
+    "K07114",
+    "K07123",
+    "K07241",
+    "K07301",
+    "K07406",
+    "K07468",
+    "K07503",
+    "K07559",
+    "K07577",
+    "K07739",
+    "K07743",
+    "K08177",
+    "K08355",
+    "K08356",
+    "K08357",
+    "K08676",
+    "K09003",
+    "K09118",
+    "K09120",
+    "K09130",
+    "K09136",
+    "K09740",
+    "K10716",
+    "K10843",
+    "K11179",
+    "K11212",
+    "K13275",
+    "K13894",
+    "K13993",
+    "K14170",
+    "K14540",
+    "K15746",
+    "K15770",
+    "K16052",
+    "K16785",
+    "K16877",
+    "K17103",
+    "K17104",
+    "K17218",
+    "K17315"
+  ],
+  "details": [
+    {
+      "row_index": 2,
+      "ko_ids": [
+        "K06942"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06942"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Ribosome biogenesis",
+      "Unnamed: 1": "ychF",
+      "Unnamed: 2": "Ribosome-binding ATPase YchF, GTP1/OBG family",
+      "Unnamed: 3": "(NTP)",
+      "Unnamed: 4": "COG0012",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K06942",
+      "Unnamed: 7": "PF01926.19|MMR_HSR1:PF08438.6|MMR_HSR1_C:PF02824.17|TGS",
+      "Unnamed: 9": "1250",
+      "Unnamed: 10": "25.2751862581464",
+      "Unnamed: 11": "141",
+      "Unnamed: 12": "1109",
+      "Unnamed: 13": "1.75246625304496",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 3,
+      "ko_ids": [
+        "K02931"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02931"
+        ]
+      },
+      "Unnamed: 1": "rplE",
+      "Unnamed: 2": "Ribosomal protein L5",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0094",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02931",
+      "Unnamed: 7": "PF00281.15|Ribosomal_L5:PF00673.17|Ribosomal_L5_C",
+      "Unnamed: 9": "1236",
+      "Unnamed: 10": "25.349072951095",
+      "Unnamed: 11": "118",
+      "Unnamed: 12": "1118",
+      "Unnamed: 13": "1.4547966785037247",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 4,
+      "ko_ids": [
+        "K02867"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02867"
+        ]
+      },
+      "Unnamed: 1": "rplK",
+      "Unnamed: 2": "Ribosomal protein L11",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0080",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02867",
+      "Unnamed: 7": "PF03946.10|Ribosomal_L11_N:PF00298.15|Ribosomal_L11",
+      "Unnamed: 9": "1232",
+      "Unnamed: 10": "28.8058695176192",
+      "Unnamed: 11": "119",
+      "Unnamed: 12": "1113",
+      "Unnamed: 13": "1.4737163240401767",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, AQ, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 5,
+      "ko_ids": [
+        "K02886"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02886"
+        ]
+      },
+      "Unnamed: 1": "rplB",
+      "Unnamed: 2": "Ribosomal protein L2",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0090",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02886",
+      "Unnamed: 7": "PF00181.19|Ribosomal_L2:PF03947.14|Ribosomal_L2_C",
+      "Unnamed: 9": "1204",
+      "Unnamed: 10": "28.844267528444",
+      "Unnamed: 11": "117",
+      "Unnamed: 12": "1087",
+      "Unnamed: 13": "1.4836054319021268",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 6,
+      "ko_ids": [
+        "K02994"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02994"
+        ]
+      },
+      "Unnamed: 1": "rpsH",
+      "Unnamed: 2": "Ribosomal protein S8",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0096",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02994",
+      "Unnamed: 7": "PF00410.15|Ribosomal_S8",
+      "Unnamed: 9": "1223",
+      "Unnamed: 10": "29.0068275606253",
+      "Unnamed: 11": "117",
+      "Unnamed: 12": "1106",
+      "Unnamed: 13": "1.45811853931068",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 7,
+      "ko_ids": [
+        "K02988"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02988"
+        ]
+      },
+      "Unnamed: 1": "rpsE",
+      "Unnamed: 2": "Ribosomal protein S5",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0098",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02988",
+      "Unnamed: 7": "PF00333.16|Ribosomal_S5:PF03719.11|Ribosomal_S5_C",
+      "Unnamed: 9": "1211",
+      "Unnamed: 10": "24.0967046360108",
+      "Unnamed: 11": "117",
+      "Unnamed: 12": "1094",
+      "Unnamed: 13": "1.4741125269448008",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 8,
+      "ko_ids": [
+        "K02863"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02863"
+        ]
+      },
+      "Unnamed: 1": "rplA",
+      "Unnamed: 2": "Ribosomal protein L1",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0081",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02863",
+      "Unnamed: 7": "PF00687.17|Ribosomal_L1",
+      "Unnamed: 9": "1216",
+      "Unnamed: 10": "26.5368551449479",
+      "Unnamed: 11": "118",
+      "Unnamed: 12": "1098",
+      "Unnamed: 13": "1.4812957072560695",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 9,
+      "ko_ids": [
+        "K02874"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02874"
+        ]
+      },
+      "Unnamed: 1": "rplN",
+      "Unnamed: 2": "Ribosomal protein L14",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0093",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02874",
+      "Unnamed: 7": "PF00238.15|Ribosomal_L14",
+      "Unnamed: 9": "1191",
+      "Unnamed: 10": "34.7767050247473",
+      "Unnamed: 11": "117",
+      "Unnamed: 12": "1074",
+      "Unnamed: 13": "1.5015634119903276",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 10,
+      "ko_ids": [
+        "K02946"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02946"
+        ]
+      },
+      "Unnamed: 1": "rpsJ",
+      "Unnamed: 2": "Ribosomal protein S10",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0051",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02946",
+      "Unnamed: 7": "PF00338.18|Ribosomal_S10",
+      "Unnamed: 9": "1193",
+      "Unnamed: 10": "32.3556588186653",
+      "Unnamed: 11": "117",
+      "Unnamed: 12": "1076",
+      "Unnamed: 13": "1.498772401930866",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, PL, GP, AQ, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 11,
+      "ko_ids": [
+        "K02948"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02948"
+        ]
+      },
+      "Unnamed: 1": "rpsK",
+      "Unnamed: 2": "Ribosomal protein S11",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0100",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02948",
+      "Unnamed: 7": "PF00411.15|Ribosomal_S11",
+      "Unnamed: 9": "1211",
+      "Unnamed: 10": "35.3121619087791",
+      "Unnamed: 11": "117",
+      "Unnamed: 12": "1094",
+      "Unnamed: 13": "1.4741125269448008",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 12,
+      "ko_ids": [
+        "K02996"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02996"
+        ]
+      },
+      "Unnamed: 1": "rpsI",
+      "Unnamed: 2": "Ribosomal protein S9",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0103",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02996",
+      "Unnamed: 7": "PF00380.15|Ribosomal_S9",
+      "Unnamed: 9": "1125",
+      "Unnamed: 10": "31.7919879879875",
+      "Unnamed: 11": "15",
+      "Unnamed: 12": "1110",
+      "Unnamed: 13": "0.18626462283178702",
+      "Unnamed: 14": "27",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "4:23",
+      "Unnamed: 18": "DE, TP, MM, MS",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, AQ, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 13,
+      "ko_ids": [
+        "K03665"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03665"
+        ]
+      },
+      "Unnamed: 1": "hflX",
+      "Unnamed: 2": "50S ribosomal subunit-associated GTPase HflX",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG2262",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K03665",
+      "Unnamed: 7": "PF13167.2|GTP-bdg_N:PF16360.1|GTP-bdg_M:PF01926.19|MMR_HSR1",
+      "Unnamed: 9": "1094",
+      "Unnamed: 10": "27.5020797872339",
+      "Unnamed: 11": "94",
+      "Unnamed: 12": "1000",
+      "Unnamed: 13": "1.2956567164179107",
+      "Unnamed: 14": "32",
+      "Unnamed: 15": "10",
+      "Unnamed: 16": "22",
+      "Unnamed: 17": "10:22",
+      "Unnamed: 18": "DE, MO, MS, HA, TL, TC, OA, TP, MC, SU",
+      "Unnamed: 19": "AC, CY, TE, BP, CB, AT, OB, NE, FU, BI, DT, DP, AP, GP, CH, AQ, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 14,
+      "ko_ids": [
+        "K14540"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K14540"
+        ]
+      },
+      "Unnamed: 1": "ylqF",
+      "Unnamed: 2": "Ribosome biogenesis GTPase A",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG1161",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K14540",
+      "Unnamed: 7": "PF01926.19|MMR_HSR1",
+      "Unnamed: 9": "440",
+      "Unnamed: 10": "25.8402823529412",
+      "Unnamed: 11": "15",
+      "Unnamed: 12": "425",
+      "Unnamed: 13": "0.48647936786654955",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "4:14",
+      "Unnamed: 18": "DE, TP, MS, AR",
+      "Unnamed: 19": "CY, DP, BP, TE, OB, AQ, PL, GP, TT, NE, SP, FU, BI, CL"
+    },
+    {
+      "row_index": 15,
+      "ko_ids": [
+        "K06949"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06949"
+        ]
+      },
+      "Unnamed: 1": "rsgA",
+      "Unnamed: 2": "Putative ribosome biogenesis GTPase RsgA",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG1162",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K06949",
+      "Unnamed: 7": "PF03193.12|DUF258",
+      "Unnamed: 9": "223",
+      "Unnamed: 10": "34.2193023255814",
+      "Unnamed: 11": "8",
+      "Unnamed: 12": "215",
+      "Unnamed: 13": "0.5128774730996182",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "3:15",
+      "Unnamed: 18": "MC, MM, MS",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, CB, AT, OB, GP, BA, SP, FU, CL, BI, DT"
+    },
+    {
+      "row_index": 16,
+      "ko_ids": [
+        "K06944"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06944"
+        ]
+      },
+      "Unnamed: 1": "drg",
+      "Unnamed: 2": "Ribosome-interacting GTPase 1",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG1163",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K06944",
+      "Unnamed: 7": "PF01926.19|MMR_HSR1:PF16897.1|MMR_HSR1_Xtn:PF02824.17|TGS",
+      "Unnamed: 9": "132",
+      "Unnamed: 10": "28.1433414043583",
+      "Unnamed: 11": "118",
+      "Unnamed: 12": "14",
+      "Unnamed: 13": "116.17590618336888",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "13:5",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "DP, BP, CL, PL, OB"
+    },
+    {
+      "row_index": 17,
+      "ko_ids": [
+        "K09136"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K09136"
+        ]
+      },
+      "Unnamed: 1": "ycaO",
+      "Unnamed: 2": "Ribosomal protein S12 methylthiotransferase accessory factor YcaO",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1944",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K09136",
+      "Unnamed: 7": "PF02624.12|YcaO",
+      "Unnamed: 9": "81",
+      "Unnamed: 10": "27.2934146341464",
+      "Unnamed: 11": "41",
+      "Unnamed: 12": "40",
+      "Unnamed: 13": "14.128171641791043",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "6",
+      "Unnamed: 16": "7",
+      "Unnamed: 17": "6:7",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, MB",
+      "Unnamed: 19": "CY, DP, AP, AT, CH, OB, GP"
+    },
+    {
+      "row_index": 20,
+      "ko_ids": [
+        "K03789"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03789"
+        ]
+      },
+      "Unnamed: 1": "h16_A2117",
+      "Unnamed: 2": "Ribosomal protein S18 acetylase RimI and related acetyltransferases",
+      "Unnamed: 3": "(CoA)",
+      "Unnamed: 4": "COG0456",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K03789",
+      "Unnamed: 7": "PF00583.20|Acetyltransf_1",
+      "Unnamed: 9": "16",
+      "Unnamed: 10": "26.0512820512821",
+      "Unnamed: 11": "3",
+      "Unnamed: 12": "13",
+      "Unnamed: 13": "3.1808266360505164",
+      "Unnamed: 14": "5",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "2:3",
+      "Unnamed: 18": "MC, TL",
+      "Unnamed: 19": "AP, EP, GP"
+    },
+    {
+      "row_index": 21,
+      "ko_ids": [
+        "K02358"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02358"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Translation",
+      "Unnamed: 1": "tuf",
+      "Unnamed: 2": "Translation elongation factor EF-Tu, a GTPase",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG0050",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02358",
+      "Unnamed: 7": "PF00009.23|GTP_EFTU:PF03144.21|GTP_EFTU_D2:PF03143.13|GTP_EFTU_D3",
+      "Unnamed: 9": "1185",
+      "Unnamed: 10": "33.1607832626474",
+      "Unnamed: 11": "119",
+      "Unnamed: 12": "1066",
+      "Unnamed: 13": "1.5386925597154941",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, AQ, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 22,
+      "ko_ids": [
+        "K02355"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02355"
+        ]
+      },
+      "Unnamed: 1": "fusA",
+      "Unnamed: 2": "Translation elongation factor EF-G, a GTPase",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG0480",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02355",
+      "Unnamed: 7": "PF00009.23|GTP_EFTU:PF03144.21|GTP_EFTU_D2:PF14492.2|EFG_II:PF03764.14|EFG_IV:PF00679.20|EFG_C",
+      "Unnamed: 9": "1326",
+      "Unnamed: 10": "27.5640959946534",
+      "Unnamed: 11": "119",
+      "Unnamed: 12": "1207",
+      "Unnamed: 13": "1.3589447130544463",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, AQ, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 23,
+      "ko_ids": [
+        "K01872"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01872"
+        ]
+      },
+      "Unnamed: 1": "alaS",
+      "Unnamed: 2": "eAlanyl-tRNA synthetase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0013",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K01872",
+      "Unnamed: 7": "PF01411.15|tRNA-synt_2c:PF07973.10|tRNA_SAD:PF02272.15|DHHA1",
+      "Unnamed: 9": "1231",
+      "Unnamed: 10": "24.2301605067997",
+      "Unnamed: 11": "118",
+      "Unnamed: 12": "1113",
+      "Unnamed: 13": "1.461332153249923",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, AQ, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 24,
+      "ko_ids": [
+        "K02434"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02434"
+        ]
+      },
+      "Unnamed: 1": "gatB",
+      "Unnamed: 2": "Asp-tRNAAsn/Glu-tRNAGln amidotransferase B subunit",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0064",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02434",
+      "Unnamed: 7": "PF02934.11|GatB_N:PF02637.14|GatB_Yqey",
+      "Unnamed: 9": "995",
+      "Unnamed: 10": "37.2197219031337",
+      "Unnamed: 11": "82",
+      "Unnamed: 12": "913",
+      "Unnamed: 13": "1.2379558941328408",
+      "Unnamed: 14": "34",
+      "Unnamed: 15": "11",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "11:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, AR, OA, TC, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 25,
+      "ko_ids": [
+        "K01870"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01870"
+        ]
+      },
+      "Unnamed: 1": "ileS",
+      "Unnamed: 2": "eIsoleucyl-tRNA synthetase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0060",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K01870",
+      "Unnamed: 7": "PF00133.18|tRNA-synt_1:PF08264.9|Anticodon_1:PF06827.10|zf-FPG_IleRS",
+      "Unnamed: 9": "777",
+      "Unnamed: 10": "27.6757006112329",
+      "Unnamed: 11": "23",
+      "Unnamed: 12": "754",
+      "Unnamed: 13": "0.4204540955698958",
+      "Unnamed: 14": "25",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "18",
+      "Unnamed: 17": "7:18",
+      "Unnamed: 18": "OA, TC, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "AC, CY, BP, TE, AT, OB, NE, EP, FU, BI, AP, DP, PL, GP, AQ, TT, SP, CL"
+    },
+    {
+      "row_index": 26,
+      "ko_ids": [
+        "K01886"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01886"
+        ]
+      },
+      "Unnamed: 1": "gltX",
+      "Unnamed: 2": "eGlutamyl- or glutaminyl-tRNA synthetase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0008",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K01886",
+      "Unnamed: 7": "PF00749.17|tRNA-synt_1c:PF03950.14|tRNA-synt_1c_C",
+      "Unnamed: 9": "609",
+      "Unnamed: 10": "23.5115280397872",
+      "Unnamed: 11": "119",
+      "Unnamed: 12": "490",
+      "Unnamed: 13": "3.347441364605544",
+      "Unnamed: 14": "30",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "17",
+      "Unnamed: 17": "13:17",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, TE, BP, AT, OB, NE, EP, BI, DT, AP, DP, GP, PL, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 27,
+      "ko_ids": [
+        "K01880"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01880"
+        ]
+      },
+      "Unnamed: 1": "glyS",
+      "Unnamed: 2": "eGlycyl-tRNA synthetase (class II)",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0423",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K01880",
+      "Unnamed: 7": "PF00587.21|tRNA-synt_2b:PF03129.16|HGTP_anticodon",
+      "Unnamed: 9": "505",
+      "Unnamed: 10": "30.8072095154773",
+      "Unnamed: 11": "127",
+      "Unnamed: 12": "378",
+      "Unnamed: 13": "4.630991866066493",
+      "Unnamed: 14": "29",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "16",
+      "Unnamed: 17": "13:16",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, TE, CB, AT, OB, BI, DT, DP, AP, PL, GP, CH, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 28,
+      "ko_ids": [
+        "K01881"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01881"
+        ]
+      },
+      "Unnamed: 1": "proS",
+      "Unnamed: 2": "eProlyl-tRNA synthetase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0442",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K01881",
+      "Unnamed: 7": "PF00587.21|tRNA-synt_2b:PF03129.16|HGTP_anticodon:PF09180.7|ProRS-C_1",
+      "Unnamed: 9": "379",
+      "Unnamed: 10": "35.3250900900897",
+      "Unnamed: 11": "120",
+      "Unnamed: 12": "259",
+      "Unnamed: 13": "6.3862156399469825",
+      "Unnamed: 14": "28",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "13:15",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, AP, DP, TE, CB, AT, OB, CH, PL, CF, BA, SP, CL, BI, DT"
+    },
+    {
+      "row_index": 29,
+      "ko_ids": [
+        "K01890"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01890"
+        ]
+      },
+      "Unnamed: 1": "pheT",
+      "Unnamed: 2": "ePhenylalanyl-tRNA synthetase beta subunit",
+      "Unnamed: 3": "(ATP) -considered as Phenylalanyl-tRNA synthetase complex, counted only once",
+      "Unnamed: 4": "COG0072",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K01890",
+      "Unnamed: 7": "PF01409.16|tRNA-synt_2d",
+      "Unnamed: 9": "145",
+      "Unnamed: 10": "28.4983",
+      "Unnamed: 11": "120",
+      "Unnamed: 12": "25",
+      "Unnamed: 13": "66.16119402985075",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "13:2",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "SP, OB"
+    },
+    {
+      "row_index": 30,
+      "ko_ids": [
+        "K01889"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01889"
+        ]
+      },
+      "Unnamed: 1": "pheS",
+      "Unnamed: 2": "ePhenylalanyl-tRNA synthetase alpha subunit",
+      "Unnamed: 3": "(ATP) -considered as Phenylalanyl-tRNA synthetase complex, counted only once",
+      "Unnamed: 4": "COG0016",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K01889",
+      "Unnamed: 7": "PF01409.16|tRNA-synt_2d",
+      "Unnamed: 9": "145",
+      "Unnamed: 10": "30.7138666666667",
+      "Unnamed: 11": "120",
+      "Unnamed: 12": "25",
+      "Unnamed: 13": "66.16119402985075",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "13:2",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "SP, OB"
+    },
+    {
+      "row_index": 31,
+      "ko_ids": [
+        "K06927"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06927"
+        ]
+      },
+      "Unnamed: 1": "argS",
+      "Unnamed: 2": "eArginyl-tRNA synthetase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0018",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K06927",
+      "Unnamed: 7": "PF01902.13|Diphthami_syn_2",
+      "Unnamed: 9": "124",
+      "Unnamed: 10": "25.8428019323671",
+      "Unnamed: 11": "115",
+      "Unnamed: 12": "9",
+      "Unnamed: 13": "176.1235489220564",
+      "Unnamed: 14": "17",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "13:4",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "CF, BA, AT, GP"
+    },
+    {
+      "row_index": 33,
+      "ko_ids": [
+        "K06173"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06173"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "RNA modification",
+      "Unnamed: 1": "truA1",
+      "Unnamed: 2": "tRNA U38,U39,U40 pseudouridine synthase TruA",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0101",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K06173",
+      "Unnamed: 7": "PF01416.16|PseudoU_synth_1:PF01416.16|PseudoU_synth_1",
+      "Unnamed: 9": "1300",
+      "Unnamed: 10": "24.5761679192691",
+      "Unnamed: 11": "94",
+      "Unnamed: 12": "1206",
+      "Unnamed: 13": "1.074342219251999",
+      "Unnamed: 14": "34",
+      "Unnamed: 15": "11",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "11:23",
+      "Unnamed: 18": "MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 34,
+      "ko_ids": [
+        "K01409"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01409"
+        ]
+      },
+      "Unnamed: 1": "gcp",
+      "Unnamed: 2": "tRNA A37 threonylcarbamoyltransferase TsaD",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0533",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K01409",
+      "Unnamed: 7": "PF00814.21|Peptidase_M22",
+      "Unnamed: 9": "1173",
+      "Unnamed: 10": "29.1723701749514",
+      "Unnamed: 11": "65",
+      "Unnamed: 12": "1108",
+      "Unnamed: 13": "0.8086036424376314",
+      "Unnamed: 14": "31",
+      "Unnamed: 15": "8",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "8:23",
+      "Unnamed: 18": "DE, MS, AR, TC, OA, TP, MC, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, PL, GP, AQ, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 35,
+      "ko_ids": [
+        "K03177"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03177"
+        ]
+      },
+      "Unnamed: 1": "truB",
+      "Unnamed: 2": "tRNA U55 pseudouridine synthase TruB, may also work on U342 of tmRNA",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0130",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K03177",
+      "Unnamed: 7": "PF08068.8|DKCLD:PF01509.14|TruB_N:PF16198.1|TruB_C_2:PF01472.16|PUA",
+      "Unnamed: 9": "1260",
+      "Unnamed: 10": "22.3506028454304",
+      "Unnamed: 11": "116",
+      "Unnamed: 12": "1144",
+      "Unnamed: 13": "1.3976359461434085",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 36,
+      "ko_ids": [
+        "K03215"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03215"
+        ]
+      },
+      "Unnamed: 1": "rumA",
+      "Unnamed: 2": "tRNA/tmRNA/rRNA uracil-C5-methylase, TrmA/RlmC/RlmD family",
+      "Unnamed: 3": "(SAM, FeS)",
+      "Unnamed: 4": "COG2265",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K03215",
+      "Unnamed: 7": "PF02475.12|Met_10:PF05958.7|tRNA_U5-meth_tr",
+      "Unnamed: 9": "1016",
+      "Unnamed: 10": "26.3143523185483",
+      "Unnamed: 11": "24",
+      "Unnamed: 12": "992",
+      "Unnamed: 13": "0.3334737602311025",
+      "Unnamed: 14": "23",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "21",
+      "Unnamed: 17": "2:21",
+      "Unnamed: 18": "OA, TC",
+      "Unnamed: 19": "AC, CY, TE, BP, CB, AT, OB, NE, FU, BI, DT, AP, DP, GP, AQ, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 37,
+      "ko_ids": [
+        "K03500"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03500"
+        ]
+      },
+      "Unnamed: 1": "sun",
+      "Unnamed: 2": "16S rRNA C967 or C1407 C5-methylase, RsmB/RsmF family",
+      "Unnamed: 3": "(SAM)",
+      "Unnamed: 4": "COG0144",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K03500",
+      "Unnamed: 7": "PF01029.14|NusB:PF01189.13|Nol1_Nop2_Fmu",
+      "Unnamed: 9": "904",
+      "Unnamed: 10": "25.0509619450316",
+      "Unnamed: 11": "44",
+      "Unnamed: 12": "860",
+      "Unnamed: 13": "0.705206525511975",
+      "Unnamed: 14": "23",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "20",
+      "Unnamed: 17": "3:20",
+      "Unnamed: 18": "DE, TC, AR",
+      "Unnamed: 19": "AC, CY, TE, BP, CB, AT, OB, NE, FU, BI, DT, AP, DP, AQ, CH, PL, GP, TT, BA, CL"
+    },
+    {
+      "row_index": 38,
+      "ko_ids": [
+        "K06969"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06969"
+        ]
+      },
+      "Unnamed: 1": "yccW",
+      "Unnamed: 2": "23S rRNA G2069 N7-methylase RlmK or C1962 C5-methylase RlmI",
+      "Unnamed: 3": "(SAM)",
+      "Unnamed: 4": "COG1092",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K06969",
+      "Unnamed: 7": "PF01472.16|PUA:PF10672.5|Methyltrans_SAM",
+      "Unnamed: 9": "578",
+      "Unnamed: 10": "29.783794587946",
+      "Unnamed: 11": "36",
+      "Unnamed: 12": "542",
+      "Unnamed: 13": "0.9155146775348351",
+      "Unnamed: 14": "27",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "22",
+      "Unnamed: 17": "5:22",
+      "Unnamed: 18": "OA, DE, TC, MO, SU",
+      "Unnamed: 19": "AC, CY, BP, AT, CB, OB, NE, EP, FU, BI, DT, DP, AP, GP, AQ, PL, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 39,
+      "ko_ids": [
+        "K02533"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02533"
+        ]
+      },
+      "Unnamed: 1": "lasT",
+      "Unnamed: 2": "tRNA C32,U32 (ribose-2'-O)-methylase TrmJ or a related methyltransferase",
+      "Unnamed: 3": "(SAM)",
+      "Unnamed: 4": "COG0565",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K02533",
+      "Unnamed: 7": "PF00588.15|SpoU_methylase",
+      "Unnamed: 9": "634",
+      "Unnamed: 10": "26.575146958305",
+      "Unnamed: 11": "95",
+      "Unnamed: 12": "539",
+      "Unnamed: 13": "2.429388308919226",
+      "Unnamed: 14": "24",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "13:11",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, OB, GP, CF, SP, CL, DT"
+    },
+    {
+      "row_index": 40,
+      "ko_ids": [
+        "K07559"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07559"
+        ]
+      },
+      "Unnamed: 1": "kptA",
+      "Unnamed: 2": "RNA:NAD 2'-phosphotransferase, TPT1/KptA family",
+      "Unnamed: 3": "(NAD)",
+      "Unnamed: 4": "COG1859",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K07559",
+      "Unnamed: 7": "PF01885.12|PTS_2-RNA",
+      "Unnamed: 9": "215",
+      "Unnamed: 10": "27.076989247312",
+      "Unnamed: 11": "60",
+      "Unnamed: 12": "155",
+      "Unnamed: 13": "5.335580163697641",
+      "Unnamed: 14": "23",
+      "Unnamed: 15": "8",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "8:15",
+      "Unnamed: 18": "DE, MS, HA, TL, AR, TC, TP, MC",
+      "Unnamed: 19": "CY, DP, AP, BP, AT, PL, GP, CF, BA, NE, SP, FU, CL, BI, DT"
+    },
+    {
+      "row_index": 41,
+      "ko_ids": [
+        "K03719"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03719"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "DNA binding",
+      "Unnamed: 1": "asnC",
+      "Unnamed: 2": "DNA-binding transcriptional regulator, Lrp family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1522",
+      "Unnamed: 5": "Information (K)",
+      "Unnamed: 6": "K03719",
+      "Unnamed: 7": "PF13412.2|HTH_24:PF01037.17|AsnC_trans_reg",
+      "Unnamed: 9": "617",
+      "Unnamed: 10": "26.0418983700863",
+      "Unnamed: 11": "21",
+      "Unnamed: 12": "596",
+      "Unnamed: 13": "0.48566312731643796",
+      "Unnamed: 14": "20",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "5:15",
+      "Unnamed: 18": "OA, TC, TP, MM, SU",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, CB, AT, OB, GP, BA, NE, SP, CL, BI, DT"
+    },
+    {
+      "row_index": 48,
+      "ko_ids": [
+        "K07743"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07743"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "Predicted transcriptional regulator containing an HTH domain fused to a Zn-ribbon",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG3357",
+      "Unnamed: 5": "Information (K)",
+      "Unnamed: 6": "K07743",
+      "Unnamed: 7": "PF01022.16|HTH_5",
+      "Unnamed: 9": "71",
+      "Unnamed: 10": "30.8533395176252",
+      "Unnamed: 11": "49",
+      "Unnamed: 12": "22",
+      "Unnamed: 13": "30.699796472184534",
+      "Unnamed: 14": "10",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "7:3",
+      "Unnamed: 18": "OA, DE, TC, TP, SU, TL, AR",
+      "Unnamed: 19": "DP, OB, GP"
+    },
+    {
+      "row_index": 56,
+      "ko_ids": [
+        "K03551"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03551"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Nucleic acid handling",
+      "Unnamed: 1": "ruvB",
+      "Unnamed: 2": "Holliday junction resolvasome RuvABC, ATP-dependent DNA helicase subunit",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG2255",
+      "Unnamed: 5": "Information (L)",
+      "Unnamed: 6": "K03551",
+      "Unnamed: 7": "PF05496.8|RuvB_N:PF05491.9|RuvB_C",
+      "Unnamed: 9": "1107",
+      "Unnamed: 10": "50.0060435571689",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "1102",
+      "Unnamed: 13": "0.06253893870032776",
+      "Unnamed: 14": "25",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "2:23",
+      "Unnamed: 18": "MC, MM",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, AQ, PL, GP, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 57,
+      "ko_ids": [
+        "K02346"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02346"
+        ]
+      },
+      "Unnamed: 1": "dinB",
+      "Unnamed: 2": "Nucleotidyltransferase/DNA polymerase involved in DNA repair",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0389",
+      "Unnamed: 5": "Information (L)",
+      "Unnamed: 6": "K02346",
+      "Unnamed: 7": "PF00817.16|IMS:PF11798.4|IMS_HHH:PF11799.4|IMS_C",
+      "Unnamed: 9": "982",
+      "Unnamed: 10": "27.6146680942186",
+      "Unnamed: 11": "48",
+      "Unnamed: 12": "934",
+      "Unnamed: 13": "0.7083639617757038",
+      "Unnamed: 14": "27",
+      "Unnamed: 15": "6",
+      "Unnamed: 16": "21",
+      "Unnamed: 17": "6:21",
+      "Unnamed: 18": "OA, MM, MS, SU, HA, TL",
+      "Unnamed: 19": "CY, AC, BP, TE, AT, OB, NE, EP, FU, BI, DT, AP, DP, GP, PL, CH, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 58,
+      "ko_ids": [
+        "K03654"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03654"
+        ]
+      },
+      "Unnamed: 1": "recQ",
+      "Unnamed: 2": "Superfamily II DNA helicase RecQ",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0514",
+      "Unnamed: 5": "Information (L)",
+      "Unnamed: 6": "K03654",
+      "Unnamed: 7": "PF00270.25|DEAD:PF00271.27|Helicase_C:PF16124.1|RecQ_Zn_bind:PF09382.6|RQC:PF00570.19|HRDC",
+      "Unnamed: 9": "702",
+      "Unnamed: 10": "34.3533325890366",
+      "Unnamed: 11": "13",
+      "Unnamed: 12": "689",
+      "Unnamed: 13": "0.26006758659532525",
+      "Unnamed: 14": "23",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "20",
+      "Unnamed: 17": "3:20",
+      "Unnamed: 18": "MC, MM, MS",
+      "Unnamed: 19": "AC, CY, BP, CB, AT, OB, NE, EP, FU, BI, DT, AP, DP, GP, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 59,
+      "ko_ids": [
+        "K03733"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03733"
+        ]
+      },
+      "Unnamed: 1": "xerD",
+      "Unnamed: 2": "Site-specific recombinase XerD",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG4974",
+      "Unnamed: 5": "Information (L)",
+      "Unnamed: 6": "K03733",
+      "Unnamed: 7": "PF02899.13|Phage_int_SAM_1:PF00589.18|Phage_integrase",
+      "Unnamed: 9": "685",
+      "Unnamed: 10": "27.2754540991654",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "679",
+      "Unnamed: 13": "0.12179895808146306",
+      "Unnamed: 14": "20",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "17",
+      "Unnamed: 17": "3:17",
+      "Unnamed: 18": "TC, MM, MB",
+      "Unnamed: 19": "AC, BP, CB, AT, OB, EP, BI, DT, AP, DP, PL, GP, CH, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 60,
+      "ko_ids": [
+        "K03724"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03724"
+        ]
+      },
+      "Unnamed: 1": "lhr",
+      "Unnamed: 2": "Lhr-like helicase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1201",
+      "Unnamed: 5": "Information (L)",
+      "Unnamed: 6": "K03724",
+      "Unnamed: 7": "PF00270.25|DEAD:PF00271.27|Helicase_C:PF08494.7|DEAD_assoc",
+      "Unnamed: 9": "258",
+      "Unnamed: 10": "25.362105042896",
+      "Unnamed: 11": "81",
+      "Unnamed: 12": "177",
+      "Unnamed: 13": "6.3077409562357705",
+      "Unnamed: 14": "22",
+      "Unnamed: 15": "12",
+      "Unnamed: 16": "10",
+      "Unnamed: 17": "12:10",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, AR, TC, OA, TP, MC, MM, SU",
+      "Unnamed: 19": "CY, DP, AP, BP, OB, CH, PL, GP, CF, BA"
+    },
+    {
+      "row_index": 61,
+      "ko_ids": [
+        "K07503"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07503"
+        ]
+      },
+      "Unnamed: 1": "nucS",
+      "Unnamed: 2": "Endonuclease NucS, RecB family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1637",
+      "Unnamed: 5": "Information (L)",
+      "Unnamed: 6": "K07503",
+      "Unnamed: 7": "PF01939.12|DUF91",
+      "Unnamed: 9": "211",
+      "Unnamed: 10": "24.4732347328245",
+      "Unnamed: 11": "80",
+      "Unnamed: 12": "131",
+      "Unnamed: 13": "8.417454711176939",
+      "Unnamed: 14": "10",
+      "Unnamed: 15": "8",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "8:2",
+      "Unnamed: 18": "DE, MO, MB, HA, TC, TP, MC, SU",
+      "Unnamed: 19": "AT, DT"
+    },
+    {
+      "row_index": 62,
+      "ko_ids": [
+        "K10843"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K10843"
+        ]
+      },
+      "Unnamed: 1": "res",
+      "Unnamed: 2": "Superfamily II DNA or RNA helicase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1061",
+      "Unnamed: 5": "Not declared (KL)",
+      "Unnamed: 6": "K10843",
+      "Unnamed: 7": "PF13625.2|Helicase_C_3:PF04851.11|ResIII:PF16203.1|ERCC3_RAD25_C",
+      "Unnamed: 9": "182",
+      "Unnamed: 10": "26.8088732394367",
+      "Unnamed: 11": "40",
+      "Unnamed: 12": "142",
+      "Unnamed: 13": "3.88269918015556",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "8",
+      "Unnamed: 17": "5:8",
+      "Unnamed: 18": "OA, DE, SU, HA, AR",
+      "Unnamed: 19": "CY, AT, PL, OB, CF, SP, CL, BI"
+    },
+    {
+      "row_index": 64,
+      "ko_ids": [
+        "K07577"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07577"
+        ]
+      },
+      "Unnamed: 1": "YSH1",
+      "Unnamed: 2": "RNA processing exonuclease, beta-lactamase fold, Cft2 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1236",
+      "Unnamed: 5": "Information (J)",
+      "Unnamed: 6": "K07577",
+      "Unnamed: 7": "PF00753.23|Lactamase_B",
+      "Unnamed: 9": "177",
+      "Unnamed: 10": "25.3880952380953",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "168",
+      "Unnamed: 13": "0.73840618336887",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "4:11",
+      "Unnamed: 18": "DE, OA, TP, HA",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, OB, CH, PL, GP, CF, BA"
+    },
+    {
+      "row_index": 65,
+      "ko_ids": [
+        "K03170"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03170"
+        ]
+      },
+      "Unnamed: 1": "top-RG",
+      "Unnamed: 2": "Reverse gyrase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1110",
+      "Unnamed: 5": "Information (L)",
+      "Unnamed: 6": "K03170",
+      "Unnamed: 7": "PF00270.25|DEAD:PF01751.18|Toprim:PF01131.16|Topoisom_bac",
+      "Unnamed: 9": "97",
+      "Unnamed: 10": "35.1166820276499",
+      "Unnamed: 11": "62",
+      "Unnamed: 12": "35",
+      "Unnamed: 13": "24.416631130063962",
+      "Unnamed: 14": "14",
+      "Unnamed: 15": "9",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "9:5",
+      "Unnamed: 18": "DE, MO, MB, TL, AR, TC, OA, TP, SU",
+      "Unnamed: 19": "TT, EP, CL, OB, AQ"
+    },
+    {
+      "row_index": 66,
+      "ko_ids": [
+        "K07468"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07468"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "ATP-dependent RNA circularization protein, DNA/RNA ligase (PAB1020)  family",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1423",
+      "Unnamed: 5": "Information (L)",
+      "Unnamed: 6": "K07468",
+      "Unnamed: 7": "PF09414.6|RNA_ligase",
+      "Unnamed: 9": "72",
+      "Unnamed: 10": "27.9104321907601",
+      "Unnamed: 11": "61",
+      "Unnamed: 12": "11",
+      "Unnamed: 13": "76.43622795115333",
+      "Unnamed: 14": "11",
+      "Unnamed: 15": "8",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "8:3",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, AR, TC, SU",
+      "Unnamed: 19": "OB, GP, AQ"
+    },
+    {
+      "row_index": 67,
+      "ko_ids": [
+        "K09120"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K09120"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "Endonuclease V homolog, UPF0215 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1628",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K09120",
+      "Unnamed: 7": "PF01949.12|DUF99",
+      "Unnamed: 9": "69",
+      "Unnamed: 10": "29.9249350649351",
+      "Unnamed: 11": "55",
+      "Unnamed: 12": "14",
+      "Unnamed: 13": "54.149786780383806",
+      "Unnamed: 14": "14",
+      "Unnamed: 15": "9",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "9:5",
+      "Unnamed: 18": "DE, MO, MS, MB, TL, AR, OA, TC, MC",
+      "Unnamed: 19": "CY, DP, BA, GP, DT"
+    },
+    {
+      "row_index": 73,
+      "ko_ids": [
+        "K02123"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02123"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Energy metabolism",
+      "Unnamed: 1": "atpI-2",
+      "Unnamed: 2": "Archaeal/vacuolar-type H+-ATPase subunit I/STV1",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1269",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K02123",
+      "Unnamed: 7": "PF01496.15|V_ATPase_I:PF01496.15|V_ATPase_I",
+      "Unnamed: 9": "104",
+      "Unnamed: 10": "25.5181419457736",
+      "Unnamed: 11": "38",
+      "Unnamed: 12": "66",
+      "Unnamed: 13": "7.936001809136137",
+      "Unnamed: 14": "14",
+      "Unnamed: 15": "6",
+      "Unnamed: 16": "8",
+      "Unnamed: 17": "6:8",
+      "Unnamed: 18": "TC, MO, MM, MS, MB, TL",
+      "Unnamed: 19": "TE, OB, BA, SP, NE, FU, BI, CL"
+    },
+    {
+      "row_index": 74,
+      "ko_ids": [
+        "K06873"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06873"
+        ]
+      },
+      "Unnamed: 1": "pta",
+      "Unnamed: 2": "BioD-like N-terminal domain of phosphotransacetylase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0857",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K06873",
+      "Unnamed: 7": "PF13500.2|AAA_26:PF07085.8|DRTGG",
+      "Unnamed: 9": "104",
+      "Unnamed: 10": "30.7345710627401",
+      "Unnamed: 11": "33",
+      "Unnamed: 12": "71",
+      "Unnamed: 13": "6.406453647256674",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "4:5",
+      "Unnamed: 18": "MC, MS, HA, AR",
+      "Unnamed: 19": "CY, CF, DP, CL, OB"
+    },
+    {
+      "row_index": 75,
+      "ko_ids": [
+        "K00200"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00200"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Carbon assimilation",
+      "Unnamed: 1": "fhcA",
+      "Unnamed: 2": "fFormylmethanofuran dehydrogenase subunit A",
+      "Unnamed: 3": "(MFR, H4MPT, FeS, MoCo) - considered part of Formylmethanofuran dehydrogenase complex, only accounted for once",
+      "Unnamed: 4": "COG1229",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K00200",
+      "Unnamed: 7": "PF07969.7|Amidohydro_3",
+      "Unnamed: 9": "110",
+      "Unnamed: 10": "34.8985299145299",
+      "Unnamed: 11": "65",
+      "Unnamed: 12": "45",
+      "Unnamed: 13": "19.909618573797676",
+      "Unnamed: 14": "12",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "7:5",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "AP, BP, CL, GP, PL"
+    },
+    {
+      "row_index": 76,
+      "ko_ids": [
+        "K01499"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01499"
+        ]
+      },
+      "Unnamed: 1": "mch",
+      "Unnamed: 2": "fMethenyltetrahydromethanopterin cyclohydrolase",
+      "Unnamed: 3": "(H4MPT)",
+      "Unnamed: 4": "COG3252",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K01499",
+      "Unnamed: 7": "PF02289.12|MCH",
+      "Unnamed: 9": "108",
+      "Unnamed: 10": "34.5799005681819",
+      "Unnamed: 11": "64",
+      "Unnamed: 12": "44",
+      "Unnamed: 13": "20.048846675712344",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "8",
+      "Unnamed: 16": "7",
+      "Unnamed: 17": "8:7",
+      "Unnamed: 18": "MO, MS, MB, HA, AR, TC, MM, MC",
+      "Unnamed: 19": "CF, AP, BP, SP, CL, GP, PL"
+    },
+    {
+      "row_index": 77,
+      "ko_ids": [
+        "K00202"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00202"
+        ]
+      },
+      "Unnamed: 1": "fwdC-2",
+      "Unnamed: 2": "fFormylmethanofuran dehydrogenase subunit C",
+      "Unnamed: 3": "(MFR, H4MPT, FeS, MoCo) - considered part of Formylmethanofuran dehydrogenase complex, only accounted for once",
+      "Unnamed: 4": "COG2218",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K00202",
+      "Unnamed: 7": "PF01493.15|GXGXG",
+      "Unnamed: 9": "92",
+      "Unnamed: 10": "26.545",
+      "Unnamed: 11": "50",
+      "Unnamed: 12": "42",
+      "Unnamed: 13": "16.409026297086",
+      "Unnamed: 14": "14",
+      "Unnamed: 15": "8",
+      "Unnamed: 16": "6",
+      "Unnamed: 17": "8:6",
+      "Unnamed: 18": "DE, MO, MS, MB, AR, TC, MM, MC",
+      "Unnamed: 19": "AP, BP, AT, CL, GP, PL"
+    },
+    {
+      "row_index": 78,
+      "ko_ids": [
+        "K00672"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00672"
+        ]
+      },
+      "Unnamed: 1": "fhcD",
+      "Unnamed: 2": "fFormylmethanofuran:tetrahydromethanopterin formyltransferase",
+      "Unnamed: 3": "(MFR, H4MPT)",
+      "Unnamed: 4": "COG2037",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K00672",
+      "Unnamed: 7": "PF01913.14|FTR:PF02741.11|FTR_C",
+      "Unnamed: 9": "82",
+      "Unnamed: 10": "44.0149999999999",
+      "Unnamed: 11": "42",
+      "Unnamed: 12": "40",
+      "Unnamed: 13": "14.472761194029852",
+      "Unnamed: 14": "12",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "7:5",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "AP, BP, CL, GP, PL"
+    },
+    {
+      "row_index": 79,
+      "ko_ids": [
+        "K00197"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00197"
+        ]
+      },
+      "Unnamed: 1": "cdh",
+      "Unnamed: 2": "fCO dehydrogenase/acetyl-CoA synthase gamma subunit (corrinoid Fe-S protein)",
+      "Unnamed: 3": "(2 FeS, 2 corrinoid cofactor, NiFe bound in subunit cdha/b/acdB) - considered part of acs complex, only accounted for once",
+      "Unnamed: 4": "COG1456",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K00197",
+      "Unnamed: 7": "PF04060.9|FeS:PF03599.12|CdhD",
+      "Unnamed: 9": "71",
+      "Unnamed: 10": "32.2912698412698",
+      "Unnamed: 11": "35",
+      "Unnamed: 12": "36",
+      "Unnamed: 13": "13.400704809286898",
+      "Unnamed: 14": "12",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "7:5",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "CF, DP, SP, CL, OB"
+    },
+    {
+      "row_index": 80,
+      "ko_ids": [
+        "K00194"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00194"
+        ]
+      },
+      "Unnamed: 1": "cdhD",
+      "Unnamed: 2": "fCO dehydrogenase/acetyl-CoA synthase delta subunit (corrinoid Fe-S protein)",
+      "Unnamed: 3": "(2 FeS, 2 corrinoid cofactor, NiFe bound in subunit cdha/b/acdB) - considered part of acs complex, only accounted for once",
+      "Unnamed: 4": "COG2069",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K00194",
+      "Unnamed: 7": "PF03599.12|CdhD",
+      "Unnamed: 9": "68",
+      "Unnamed: 10": "25.3714532871972",
+      "Unnamed: 11": "34",
+      "Unnamed: 12": "34",
+      "Unnamed: 13": "13.783582089552239",
+      "Unnamed: 14": "12",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "7:5",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "CF, DP, SP, CL, OB"
+    },
+    {
+      "row_index": 81,
+      "ko_ids": [
+        "K00320"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00320"
+        ]
+      },
+      "Unnamed: 1": "ssuD",
+      "Unnamed: 2": "fFlavin-dependent oxidoreductase, luciferase family (includes alkanesulfonate monooxygenase SsuD and methylene tetrahydromethanopterin reductase)",
+      "Unnamed: 3": "(F420, H4MPT)",
+      "Unnamed: 4": "COG2141",
+      "Unnamed: 5": "Not declared (HR)",
+      "Unnamed: 6": "K00320",
+      "Unnamed: 7": "PF00296.16|Bac_luciferase",
+      "Unnamed: 9": "72",
+      "Unnamed: 10": "27.4196774193548",
+      "Unnamed: 11": "62",
+      "Unnamed: 12": "10",
+      "Unnamed: 13": "85.45820895522387",
+      "Unnamed: 14": "10",
+      "Unnamed: 15": "8",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "8:2",
+      "Unnamed: 18": "MO, MS, MB, HA, AR, TC, MM, MC",
+      "Unnamed: 19": "AP, AT"
+    },
+    {
+      "row_index": 82,
+      "ko_ids": [
+        "K16877"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K16877"
+        ]
+      },
+      "Unnamed: 1": "iorB1",
+      "Unnamed: 2": "CO or xanthine dehydrogenase, Mo-binding subunit",
+      "Unnamed: 3": "(MoCo)",
+      "Unnamed: 4": "COG1529",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K16877",
+      "Unnamed: 7": "PF01315.18|Ald_Xan_dh_C:PF02738.14|Ald_Xan_dh_C2",
+      "Unnamed: 9": "31",
+      "Unnamed: 10": "29.2361904761905",
+      "Unnamed: 11": "10",
+      "Unnamed: 12": "21",
+      "Unnamed: 13": "6.563610518834399",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "2:4",
+      "Unnamed: 18": "TP, SU",
+      "Unnamed: 19": "AP, BP, AT, BI"
+    },
+    {
+      "row_index": 83,
+      "ko_ids": [
+        "K01895"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01895"
+        ]
+      },
+      "Unnamed: 1": "acs-3",
+      "Unnamed: 2": "acetyl-coenzyme_A_synthetase",
+      "Unnamed: 3": "(ATP, CoA)",
+      "Unnamed: 4": "COG0365",
+      "Unnamed: 5": "Metabolism (I)",
+      "Unnamed: 6": "K01895",
+      "Unnamed: 7": "PF16177.1|ACAS_N:PF00501.24|AMP-binding:PF13193.2|AMP-binding_C",
+      "Unnamed: 9": "11",
+      "Unnamed: 10": "49.2178571428571",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "4",
+      "Unnamed: 13": "24.121268656716417",
+      "Unnamed: 14": "5",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "3:2",
+      "Unnamed: 18": "AR, DE, TP",
+      "Unnamed: 19": "CL, CF"
+    },
+    {
+      "row_index": 84,
+      "ko_ids": [
+        "K01907"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01907"
+        ]
+      },
+      "Unnamed: 1": "acsA",
+      "Unnamed: 2": "Acyl-coenzyme A synthetase/AMP-(fatty) acid ligase",
+      "Unnamed: 3": "(ATP, CoA)",
+      "Unnamed: 4": "COG0365",
+      "Unnamed: 5": "Metabolism (I)",
+      "Unnamed: 6": "K01907",
+      "Unnamed: 7": "PF16177.1|ACAS_N:PF00501.24|AMP-binding:PF13193.2|AMP-binding_C",
+      "Unnamed: 9": "246",
+      "Unnamed: 10": "38.0027892561983",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "242",
+      "Unnamed: 13": "0.2278278031330948",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "13",
+      "Unnamed: 17": "3:13",
+      "Unnamed: 18": "TP, TL, AR",
+      "Unnamed: 19": "CY, DP, AP, BP, AT, OB, GP, CF, BA, SP, CL, BI, DT"
+    },
+    {
+      "row_index": 89,
+      "ko_ids": [
+        "K05521"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K05521"
+        ]
+      },
+      "Unnamed: 1": "draG",
+      "Unnamed: 2": "ADP-ribosylglycohydrolase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1397",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K05521",
+      "Unnamed: 7": "PF03747.10|ADP_ribosyl_GH",
+      "Unnamed: 9": "70",
+      "Unnamed: 10": "26.8927295918367",
+      "Unnamed: 11": "14",
+      "Unnamed: 12": "56",
+      "Unnamed: 13": "3.4458955223880596",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "3:12",
+      "Unnamed: 18": "MO, MS, AR",
+      "Unnamed: 19": "AC, AP, BP, AT, OB, GP, CF, TT, BA, SP, CL, BI"
+    },
+    {
+      "row_index": 90,
+      "ko_ids": [
+        "K04037"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K04037"
+        ]
+      },
+      "Unnamed: 1": "nifH",
+      "Unnamed: 2": "Nitrogenase subunit NifH, an ATPase",
+      "Unnamed: 3": "(FeS, ATP, Fd/flavodoxin)",
+      "Unnamed: 4": "COG1348",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K04037",
+      "Unnamed: 7": "PF00142.14|Fer4_NifH",
+      "Unnamed: 9": "80",
+      "Unnamed: 10": "33.2998974358975",
+      "Unnamed: 11": "15",
+      "Unnamed: 12": "65",
+      "Unnamed: 13": "3.180826636050517",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "8",
+      "Unnamed: 17": "5:8",
+      "Unnamed: 18": "MO, MM, MC, MS, MB",
+      "Unnamed: 19": "AC, CY, AP, BP, CB, GP, CF, CL"
+    },
+    {
+      "row_index": 91,
+      "ko_ids": [
+        "K02591"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02591"
+        ]
+      },
+      "Unnamed: 1": "nifD",
+      "Unnamed: 2": "Nitrogenase molybdenum-iron protein, alpha and beta chains",
+      "Unnamed: 3": "(FeS, FeMoCo, ATP, Fd)",
+      "Unnamed: 4": "COG2710",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K02591",
+      "Unnamed: 7": "PF00148.15|Oxidored_nitro",
+      "Unnamed: 9": "30",
+      "Unnamed: 10": "35.1848",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "25",
+      "Unnamed: 13": "2.7567164179104475",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "2:5",
+      "Unnamed: 18": "MM, MB",
+      "Unnamed: 19": "DP, AP, SP, CL, OB"
+    },
+    {
+      "row_index": 92,
+      "ko_ids": [
+        "K01915"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01915"
+        ]
+      },
+      "Unnamed: 1": "glnA",
+      "Unnamed: 2": "Glutamine synthetase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0174",
+      "Unnamed: 5": "Metabolism (E)",
+      "Unnamed: 6": "K01915",
+      "Unnamed: 7": "PF03951.15|Gln-synt_N:PF00120.20|Gln-synt_C",
+      "Unnamed: 9": "18",
+      "Unnamed: 10": "49.8323076923077",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "13",
+      "Unnamed: 13": "5.301377726750861",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "2:4",
+      "Unnamed: 18": "MM, MS",
+      "Unnamed: 19": "AC, CF, BA, OB"
+    },
+    {
+      "row_index": 95,
+      "ko_ids": [
+        "K03639"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03639"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Cofactor biosynthesis",
+      "Unnamed: 1": "moaA",
+      "Unnamed: 2": "Molybdenum cofactor biosynthesis enzyme MoaA",
+      "Unnamed: 3": "(rSAM, FeS [x2])",
+      "Unnamed: 4": "COG2896",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K03639",
+      "Unnamed: 7": "PF04055.17|Radical_SAM:PF13353.2|Fer4_12:PF06463.9|Mob_synth_C",
+      "Unnamed: 9": "1104",
+      "Unnamed: 10": "28.1510549001818",
+      "Unnamed: 11": "116",
+      "Unnamed: 12": "988",
+      "Unnamed: 13": "1.6183153060607889",
+      "Unnamed: 14": "34",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "21",
+      "Unnamed: 17": "13:21",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, CB, AT, OB, NE, FU, EP, BI, DT, AP, DP, GP, AQ, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 96,
+      "ko_ids": [
+        "K03637"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03637"
+        ]
+      },
+      "Unnamed: 1": "moaC",
+      "Unnamed: 2": "Molybdenum cofactor biosynthesis enzyme",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0315",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K03637",
+      "Unnamed: 7": "PF01967.17|MoaC",
+      "Unnamed: 9": "854",
+      "Unnamed: 10": "35.1717680717151",
+      "Unnamed: 11": "105",
+      "Unnamed: 12": "749",
+      "Unnamed: 13": "1.9322778630213422",
+      "Unnamed: 14": "33",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "20",
+      "Unnamed: 17": "13:20",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, AT, OB, NE, FU, EP, BI, DT, AP, DP, AQ, GP, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 97,
+      "ko_ids": [
+        "K02492"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02492"
+        ]
+      },
+      "Unnamed: 1": "hemA",
+      "Unnamed: 2": "Glutamyl-tRNA reductase",
+      "Unnamed: 3": "(NADP)",
+      "Unnamed: 4": "COG0373",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K02492",
+      "Unnamed: 7": "PF05201.11|GlutR_N:PF01488.16|Shikimate_DH:PF00745.16|GlutR_dimer",
+      "Unnamed: 9": "833",
+      "Unnamed: 10": "26.6372271154449",
+      "Unnamed: 11": "85",
+      "Unnamed: 12": "748",
+      "Unnamed: 13": "1.5663161465400273",
+      "Unnamed: 14": "34",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "21",
+      "Unnamed: 17": "13:21",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, GP, AQ, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 98,
+      "ko_ids": [
+        "K07114"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07114"
+        ]
+      },
+      "Unnamed: 1": "batA",
+      "Unnamed: 2": "Mg-chelatase subunit ChlD",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1240",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K07114",
+      "Unnamed: 7": "PF13519.2|VWA_2",
+      "Unnamed: 9": "296",
+      "Unnamed: 10": "27.364409293129",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "289",
+      "Unnamed: 13": "0.33385838971233794",
+      "Unnamed: 14": "19",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "16",
+      "Unnamed: 17": "3:16",
+      "Unnamed: 18": "OA, MM, MS",
+      "Unnamed: 19": "BP, AT, CB, OB, EP, DT, DP, AP, GP, PL, CH, AQ, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 100,
+      "ko_ids": [
+        "K02304"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02304"
+        ]
+      },
+      "Unnamed: 1": "cysG",
+      "Unnamed: 2": "Siroheme synthase (precorrin-2 oxidase/ferrochelatase domain)",
+      "Unnamed: 3": "(NAD, SAM)",
+      "Unnamed: 4": "COG1648",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K02304",
+      "Unnamed: 7": "PF13241.2|NAD_binding_7:PF14824.2|Sirohm_synth_M",
+      "Unnamed: 9": "223",
+      "Unnamed: 10": "24.9101834862385",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "218",
+      "Unnamed: 13": "0.31613720388881283",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "3:15",
+      "Unnamed: 18": "OA, MC, MS",
+      "Unnamed: 19": "AC, AP, DP, AT, OB, GP, AQ, CF, BA, NE, SP, EP, BI, CL, DT"
+    },
+    {
+      "row_index": 102,
+      "ko_ids": [
+        "K11212"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K11212"
+        ]
+      },
+      "Unnamed: 1": "ybhK",
+      "Unnamed: 2": "Archaeal 2-phospho-L-lactate transferase/Bacterial gluconeogenesis factor, CofD/UPF0052 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0391",
+      "Unnamed: 5": "Not declared (HG)",
+      "Unnamed: 6": "K11212",
+      "Unnamed: 7": "PF01933.14|UPF0052",
+      "Unnamed: 9": "173",
+      "Unnamed: 10": "30.2752886510841",
+      "Unnamed: 11": "67",
+      "Unnamed: 12": "106",
+      "Unnamed: 13": "8.712264150943396",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "9",
+      "Unnamed: 16": "7",
+      "Unnamed: 17": "9:7",
+      "Unnamed: 18": "MO, MS, MB, HA, AR, TC, OA, MC, MM",
+      "Unnamed: 19": "CF, DP, AP, BP, AT, OB, GP"
+    },
+    {
+      "row_index": 105,
+      "ko_ids": [
+        "K03795"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03795"
+        ]
+      },
+      "Unnamed: 1": "cbiX",
+      "Unnamed: 2": "Sirohydrochlorin ferrochelatase",
+      "Unnamed: 3": "(FeS)",
+      "Unnamed: 4": "COG2138",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K03795",
+      "Unnamed: 7": "PF01903.13|CbiX",
+      "Unnamed: 9": "107",
+      "Unnamed: 10": "25.8407092198582",
+      "Unnamed: 11": "47",
+      "Unnamed: 12": "60",
+      "Unnamed: 13": "10.797139303482588",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "7:11",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, SU, MB",
+      "Unnamed: 19": "AC, DP, PL, OB, GP, TT, BA, EP, FU, BI, CL"
+    },
+    {
+      "row_index": 108,
+      "ko_ids": [
+        "K05827"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K05827"
+        ]
+      },
+      "Unnamed: 1": "gshB",
+      "Unnamed: 2": "Glutathione synthase/RimK-type ligase, ATP-grasp superfamily",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0189",
+      "Unnamed: 5": "Not declared (HJ)",
+      "Unnamed: 6": "K05827",
+      "Unnamed: 7": "PF08443.7|RimK",
+      "Unnamed: 9": "45",
+      "Unnamed: 10": "31.5978632478633",
+      "Unnamed: 11": "39",
+      "Unnamed: 12": "6",
+      "Unnamed: 13": "89.59328358208955",
+      "Unnamed: 14": "11",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "7:4",
+      "Unnamed: 18": "DE, OA, TC, TP, SU, HA, TL",
+      "Unnamed: 19": "CF, DP, BI, OB"
+    },
+    {
+      "row_index": 111,
+      "ko_ids": [
+        "K03399"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03399"
+        ]
+      },
+      "Unnamed: 1": "cbiE",
+      "Unnamed: 2": "Precorrin-6B methylase 1",
+      "Unnamed: 3": "(SAM)",
+      "Unnamed: 4": "COG2241",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K03399",
+      "Unnamed: 7": "PF00590.16|TP_methylase",
+      "Unnamed: 9": "35",
+      "Unnamed: 10": "29.932",
+      "Unnamed: 11": "30",
+      "Unnamed: 12": "5",
+      "Unnamed: 13": "82.70149253731343",
+      "Unnamed: 14": "8",
+      "Unnamed: 15": "6",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "6:2",
+      "Unnamed: 18": "DE, OA, TP, SU, MB, HA",
+      "Unnamed: 19": "BP, DT"
+    },
+    {
+      "row_index": 114,
+      "ko_ids": [
+        "K00948"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00948"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Nucleotide metabolism",
+      "Unnamed: 1": "prsA",
+      "Unnamed: 2": "Phosphoribosylpyrophosphate synthetase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0462",
+      "Unnamed: 5": "Not declared (FE)",
+      "Unnamed: 6": "K00948",
+      "Unnamed: 7": "PF13793.2|Pribosyltran_N:PF00156.23|Pribosyltran",
+      "Unnamed: 9": "1203",
+      "Unnamed: 10": "27.6396979784037",
+      "Unnamed: 11": "113",
+      "Unnamed: 12": "1090",
+      "Unnamed: 13": "1.428940161577434",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, CH, GP, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 115,
+      "ko_ids": [
+        "K01933"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01933"
+        ]
+      },
+      "Unnamed: 1": "purM",
+      "Unnamed: 2": "Phosphoribosylaminoimidazole (AIR) synthetase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0150",
+      "Unnamed: 5": "Metabolism (F)",
+      "Unnamed: 6": "K01933",
+      "Unnamed: 7": "PF00586.20|AIRS:PF02769.18|AIRS_C",
+      "Unnamed: 9": "1063",
+      "Unnamed: 10": "33.4504653345327",
+      "Unnamed: 11": "107",
+      "Unnamed: 12": "956",
+      "Unnamed: 13": "1.542723099981265",
+      "Unnamed: 14": "34",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "21",
+      "Unnamed: 17": "13:21",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, CB, AT, OB, NE, EP, FU, BI, DT, AP, DP, GP, AQ, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 116,
+      "ko_ids": [
+        "K01494"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01494"
+        ]
+      },
+      "Unnamed: 1": "dcd",
+      "Unnamed: 2": "Deoxycytidine triphosphate deaminase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0717",
+      "Unnamed: 5": "Metabolism (F)",
+      "Unnamed: 6": "K01494",
+      "Unnamed: 7": "PF00692.15|dUTPase",
+      "Unnamed: 9": "316",
+      "Unnamed: 10": "26.9651006711411",
+      "Unnamed: 11": "18",
+      "Unnamed: 12": "298",
+      "Unnamed: 13": "0.8325653611138936",
+      "Unnamed: 14": "19",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "5:14",
+      "Unnamed: 18": "TC, OA, TP, SU, TL",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, PL, OB, CH, GP, CF, BA, NE, EP, DT"
+    },
+    {
+      "row_index": 117,
+      "ko_ids": [
+        "K00762"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00762"
+        ]
+      },
+      "Unnamed: 1": "pyrE",
+      "Unnamed: 2": "Orotate phosphoribosyltransferase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0461",
+      "Unnamed: 5": "Metabolism (F)",
+      "Unnamed: 6": "K00762",
+      "Unnamed: 7": "PF00156.23|Pribosyltran",
+      "Unnamed: 9": "287",
+      "Unnamed: 10": "27.1892130857647",
+      "Unnamed: 11": "26",
+      "Unnamed: 12": "261",
+      "Unnamed: 13": "1.3730771430205295",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "4:14",
+      "Unnamed: 18": "OA, DE, TP, SU",
+      "Unnamed: 19": "AC, DP, AP, BP, TE, AT, OB, GP, CF, BA, SP, FU, CL, BI"
+    },
+    {
+      "row_index": 119,
+      "ko_ids": [
+        "K00758"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00758"
+        ]
+      },
+      "Unnamed: 1": "deoA",
+      "Unnamed: 2": "Thymidine phosphorylase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0213",
+      "Unnamed: 5": "Metabolism (F)",
+      "Unnamed: 6": "K00758",
+      "Unnamed: 7": "PF02885.13|Glycos_trans_3N:PF00591.17|Glycos_transf_3:PF07831.9|PYNP_C",
+      "Unnamed: 9": "115",
+      "Unnamed: 10": "33.9993333333334",
+      "Unnamed: 11": "60",
+      "Unnamed: 12": "55",
+      "Unnamed: 13": "15.03663500678426",
+      "Unnamed: 14": "14",
+      "Unnamed: 15": "10",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "10:4",
+      "Unnamed: 18": "DE, MO, MS, HA, TL, AR, TC, TP, MC, MM",
+      "Unnamed: 19": "AP, BA, BP, GP"
+    },
+    {
+      "row_index": 120,
+      "ko_ids": [
+        "K00759"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00759"
+        ]
+      },
+      "Unnamed: 1": "purR",
+      "Unnamed: 2": "Adenine/guanine phosphoribosyltransferase or related PRPP-binding protein",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0503",
+      "Unnamed: 5": "Metabolism (F)",
+      "Unnamed: 6": "K00759",
+      "Unnamed: 7": "PF00156.23|Pribosyltran",
+      "Unnamed: 9": "69",
+      "Unnamed: 10": "33.2515873015873",
+      "Unnamed: 11": "63",
+      "Unnamed: 12": "6",
+      "Unnamed: 13": "144.72761194029852",
+      "Unnamed: 14": "11",
+      "Unnamed: 15": "9",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "9:2",
+      "Unnamed: 18": "MO, MS, MB, HA, TL, AR, TC, MM, MC",
+      "Unnamed: 19": "CL, GP"
+    },
+    {
+      "row_index": 123,
+      "ko_ids": [
+        "K00759"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00759"
+        ]
+      },
+      "Unnamed: 1": "purR",
+      "Unnamed: 2": "Adenine/guanine phosphoribosyltransferase or related PRPP-binding protein",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0503",
+      "Unnamed: 5": "Metabolism (F)",
+      "Unnamed: 6": "K00759",
+      "Unnamed: 7": "PF00156.23|Pribosyltran",
+      "Unnamed: 9": "45",
+      "Unnamed: 10": "32.759756097561",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "41",
+      "Unnamed: 13": "1.3447397160538768",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "2:11",
+      "Unnamed: 18": "OA, TP",
+      "Unnamed: 19": "AP, DP, AT, OB, GP, CF, NE, FU, CL, BI, DT"
+    },
+    {
+      "row_index": 124,
+      "ko_ids": [
+        "K00527"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00527"
+        ]
+      },
+      "Unnamed: 1": "nrdD",
+      "Unnamed: 2": "Anaerobic ribonucleoside-triphosphate reductase",
+      "Unnamed: 3": "(rSAM, FeS)",
+      "Unnamed: 4": "COG1328",
+      "Unnamed: 5": "Metabolism (F)",
+      "Unnamed: 6": "K00527",
+      "Unnamed: 7": "PF03477.12|ATP-cone:PF03477.12|ATP-cone:PF13597.2|NRDD",
+      "Unnamed: 9": "44",
+      "Unnamed: 10": "28.5282051282051",
+      "Unnamed: 11": "39",
+      "Unnamed: 12": "5",
+      "Unnamed: 13": "107.51194029850747",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "6",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "6:3",
+      "Unnamed: 18": "MO, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "AC, DP, OB"
+    },
+    {
+      "row_index": 125,
+      "ko_ids": [
+        "K01744"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01744"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Amino acid metabolism",
+      "Unnamed: 1": "aspA",
+      "Unnamed: 2": "gAspartate ammonia-lyase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1027",
+      "Unnamed: 5": "Metabolism (E)",
+      "Unnamed: 6": "K01744",
+      "Unnamed: 7": "PF00206.16|Lyase_1:PF10415.5|FumaraseC_C",
+      "Unnamed: 9": "462",
+      "Unnamed: 10": "39.3824926900584",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "456",
+      "Unnamed: 13": "0.1813629222309505",
+      "Unnamed: 14": "22",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "19",
+      "Unnamed: 17": "3:19",
+      "Unnamed: 18": "OA, MB, TL",
+      "Unnamed: 19": "AC, CY, BP, AT, OB, NE, FU, EP, BI, AP, DP, AQ, PL, GP, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 126,
+      "ko_ids": [
+        "K14170"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K14170"
+        ]
+      },
+      "Unnamed: 1": "pheA",
+      "Unnamed: 2": "gPrephenate dehydratase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0077",
+      "Unnamed: 5": "Metabolism (E)",
+      "Unnamed: 6": "K14170",
+      "Unnamed: 7": "PF01817.17|CM_2:PF00800.14|PDT:PF01842.21|ACT",
+      "Unnamed: 9": "404",
+      "Unnamed: 10": "26.6365413533834",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "399",
+      "Unnamed: 13": "0.17272659260090523",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "16",
+      "Unnamed: 17": "2:16",
+      "Unnamed: 18": "DE, TP",
+      "Unnamed: 19": "BP, AT, OB, NE, FU, EP, DT, DP, AP, GP, AQ, PL, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 127,
+      "ko_ids": [
+        "K00928"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00928"
+        ]
+      },
+      "Unnamed: 1": "lysC",
+      "Unnamed: 2": "gAspartokinase",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0527",
+      "Unnamed: 5": "Metabolism (E)",
+      "Unnamed: 6": "K00928",
+      "Unnamed: 7": "PF00696.24|AA_kinase",
+      "Unnamed: 9": "191",
+      "Unnamed: 10": "25.4432234432235",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "182",
+      "Unnamed: 13": "0.6816057077251108",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "10",
+      "Unnamed: 17": "3:10",
+      "Unnamed: 18": "DE, TC, SU",
+      "Unnamed: 19": "AC, AP, DP, AT, CB, OB, CH, GP, BA, SP"
+    },
+    {
+      "row_index": 128,
+      "ko_ids": [
+        "K00215"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00215"
+        ]
+      },
+      "Unnamed: 1": "dapB",
+      "Unnamed: 2": "Uncharacterized protein",
+      "Unnamed: 3": "(NAD(P))",
+      "Unnamed: 4": "COG3804",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K00215",
+      "Unnamed: 7": "PF01113.16|DapB_N",
+      "Unnamed: 9": "71",
+      "Unnamed: 10": "29.1828787878787",
+      "Unnamed: 11": "11",
+      "Unnamed: 12": "60",
+      "Unnamed: 13": "2.5269900497512436",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "4:11",
+      "Unnamed: 18": "DE, TP, SU, AR",
+      "Unnamed: 19": "DP, AP, BP, AT, OB, CF, TT, BA, SP, CL, BI"
+    },
+    {
+      "row_index": 129,
+      "ko_ids": [
+        "K01814"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01814"
+        ]
+      },
+      "Unnamed: 1": "hisA",
+      "Unnamed: 2": "gUncharacterized protein related to proFAR isomerase (HisA)",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1411",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K01814",
+      "Unnamed: 7": "PF00977.17|His_biosynth",
+      "Unnamed: 9": "81",
+      "Unnamed: 10": "26.6635365853659",
+      "Unnamed: 11": "41",
+      "Unnamed: 12": "40",
+      "Unnamed: 13": "14.128171641791043",
+      "Unnamed: 14": "10",
+      "Unnamed: 15": "6",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "6:4",
+      "Unnamed: 18": "MO, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "AP, BP, GP, PL"
+    },
+    {
+      "row_index": 130,
+      "ko_ids": [
+        "K01482"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01482"
+        ]
+      },
+      "Unnamed: 1": "hsvA",
+      "Unnamed: 2": "N-Dimethylarginine dimethylaminohydrolase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1834",
+      "Unnamed: 5": "Metabolism (E)",
+      "Unnamed: 6": "K01482",
+      "Unnamed: 7": "PF02274.13|Amidinotransf",
+      "Unnamed: 9": "56",
+      "Unnamed: 10": "30.4375",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "52",
+      "Unnamed: 13": "1.0602755453501722",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "4:11",
+      "Unnamed: 18": "TC, OA, DE, TL",
+      "Unnamed: 19": "AC, DP, AP, BP, TE, AT, OB, GP, CF, CL, BI"
+    },
+    {
+      "row_index": 132,
+      "ko_ids": [
+        "K01912"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01912"
+        ]
+      },
+      "Unnamed: 1": "paaK",
+      "Unnamed: 2": "gPhenylacetate-coenzyme A ligase PaaK, adenylate-forming domain family",
+      "Unnamed: 3": "(ATP, CoA)",
+      "Unnamed: 4": "COG1541",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K01912",
+      "Unnamed: 7": "PF00501.24|AMP-binding:PF14535.2|AMP-binding_C_2",
+      "Unnamed: 9": "58",
+      "Unnamed: 10": "53.57375",
+      "Unnamed: 11": "10",
+      "Unnamed: 12": "48",
+      "Unnamed: 13": "2.8715796019900495",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "2:5",
+      "Unnamed: 18": "MO, MS",
+      "Unnamed: 19": "DP, BA, SP, AT, CL"
+    },
+    {
+      "row_index": 136,
+      "ko_ids": [
+        "K01823"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01823"
+        ]
+      },
+      "Unnamed: 1": "fni",
+      "Unnamed: 2": "FMN-dependent dehydrogenase, includes L-lactate dehydrogenase and type II isopentenyl diphosphate isomerase",
+      "Unnamed: 3": "(FMN, NADP)",
+      "Unnamed: 4": "COG1304",
+      "Unnamed: 5": "Not declared (CIR)",
+      "Unnamed: 6": "K01823",
+      "Unnamed: 7": "PF01070.14|FMN_dh",
+      "Unnamed: 9": "352",
+      "Unnamed: 10": "33.2271356377601",
+      "Unnamed: 11": "97",
+      "Unnamed: 12": "255",
+      "Unnamed: 13": "5.2431665203394795",
+      "Unnamed: 14": "30",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "17",
+      "Unnamed: 17": "13:17",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "CY, TE, AT, CB, OB, NE, FU, BI, DT, AP, DP, GP, CH, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 137,
+      "ko_ids": [
+        "K00384"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00384"
+        ]
+      },
+      "Unnamed: 1": "trxB",
+      "Unnamed: 2": "Thioredoxin reductase",
+      "Unnamed: 3": "(FAD, NADP)",
+      "Unnamed: 4": "COG0492",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K00384",
+      "Unnamed: 7": "PF07992.10|Pyr_redox_2",
+      "Unnamed: 9": "329",
+      "Unnamed: 10": "34.5914106583072",
+      "Unnamed: 11": "10",
+      "Unnamed: 12": "319",
+      "Unnamed: 13": "0.4320872128386281",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "3:12",
+      "Unnamed: 18": "DE, SU, TL",
+      "Unnamed: 19": "AP, TE, BP, AT, CB, OB, GP, CF, BA, BI, CL, DT"
+    },
+    {
+      "row_index": 138,
+      "ko_ids": [
+        "K11179"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K11179"
+        ]
+      },
+      "Unnamed: 1": "yccK",
+      "Unnamed: 2": "Sulfur relay (sulfurtransferase) protein, DsrC/TusE family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2920",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K11179",
+      "Unnamed: 7": "PF04358.9|DsrC",
+      "Unnamed: 9": "262",
+      "Unnamed: 10": "34.5956681828027",
+      "Unnamed: 11": "19",
+      "Unnamed: 12": "243",
+      "Unnamed: 13": "1.0777286407468827",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "2:11",
+      "Unnamed: 18": "TP, AR",
+      "Unnamed: 19": "AC, AP, DP, BP, AT, CB, OB, GP, CF, BA, CL"
+    },
+    {
+      "row_index": 139,
+      "ko_ids": [
+        "K06282"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06282"
+        ]
+      },
+      "Unnamed: 1": "hysB",
+      "Unnamed: 2": "Ni,Fe-hydrogenase I small subunit",
+      "Unnamed: 3": "(FeS, NiFe, NAD, FMN)",
+      "Unnamed: 4": "COG1740",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K06282",
+      "Unnamed: 7": "PF01058.18|Oxidored_q6:PF14720.2|NiFe_hyd_SSU_C",
+      "Unnamed: 9": "209",
+      "Unnamed: 10": "29.659763681592",
+      "Unnamed: 11": "8",
+      "Unnamed: 12": "201",
+      "Unnamed: 13": "0.5486002821712332",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "3:15",
+      "Unnamed: 18": "MC, MS, AR",
+      "Unnamed: 19": "AC, DP, AP, BP, AT, CB, OB, GP, AQ, CF, BA, NE, EP, BI, CL"
+    },
+    {
+      "row_index": 140,
+      "ko_ids": [
+        "K00096"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00096"
+        ]
+      },
+      "Unnamed: 1": "gldA",
+      "Unnamed: 2": "Glycerol dehydrogenase or related enzyme, iron-containing ADH family",
+      "Unnamed: 3": "(NAD(P))",
+      "Unnamed: 4": "COG0371",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K00096",
+      "Unnamed: 7": "PF13685.2|Fe-ADH_2",
+      "Unnamed: 9": "189",
+      "Unnamed: 10": "27.9349579831933",
+      "Unnamed: 11": "119",
+      "Unnamed: 12": "70",
+      "Unnamed: 13": "23.432089552238807",
+      "Unnamed: 14": "22",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "9",
+      "Unnamed: 17": "13:9",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "DP, AT, PL, OB, GP, TT, SP, BI, CL"
+    },
+    {
+      "row_index": 141,
+      "ko_ids": [
+        "K07005"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07005"
+        ]
+      },
+      "Unnamed: 1": "NIMA",
+      "Unnamed: 2": "Nitroimidazol reductase NimA or a related FMN-containing flavoprotein, pyridoxamine 5'-phosphate oxidase superfamily",
+      "Unnamed: 3": "(FMN)",
+      "Unnamed: 4": "COG3467",
+      "Unnamed: 5": "Cellular (V)",
+      "Unnamed: 6": "K07005",
+      "Unnamed: 7": "PF12900.3|Pyridox_ox_2",
+      "Unnamed: 9": "131",
+      "Unnamed: 10": "25.22109375",
+      "Unnamed: 11": "3",
+      "Unnamed: 12": "128",
+      "Unnamed: 13": "0.3230527052238806",
+      "Unnamed: 14": "11",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "9",
+      "Unnamed: 17": "2:9",
+      "Unnamed: 18": "TP, TL",
+      "Unnamed: 19": "AC, CY, AP, BP, AT, OB, GP, BA, CL"
+    },
+    {
+      "row_index": 142,
+      "ko_ids": [
+        "K06988"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06988"
+        ]
+      },
+      "Unnamed: 1": "npdG1",
+      "Unnamed: 2": "Predicted dinucleotide-binding enzyme",
+      "Unnamed: 3": "(F420, NADP)",
+      "Unnamed: 4": "COG2085",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K06988",
+      "Unnamed: 7": "PF03807.13|F420_oxidored",
+      "Unnamed: 9": "132",
+      "Unnamed: 10": "32.4014482431149",
+      "Unnamed: 11": "78",
+      "Unnamed: 12": "54",
+      "Unnamed: 13": "19.90961857379768",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "9",
+      "Unnamed: 16": "6",
+      "Unnamed: 17": "9:6",
+      "Unnamed: 18": "MO, MS, MB, HA, AR, TC, OA, MC, MM",
+      "Unnamed: 19": "CF, DP, AP, BP, AT, GP"
+    },
+    {
+      "row_index": 147,
+      "ko_ids": [
+        "K17218"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K17218"
+        ]
+      },
+      "Unnamed: 1": "ndbA",
+      "Unnamed: 2": "NADH dehydrogenase, FAD-containing subunit",
+      "Unnamed: 3": "(FAD)",
+      "Unnamed: 4": "COG1252",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K17218",
+      "Unnamed: 7": "PF07992.10|Pyr_redox_2",
+      "Unnamed: 9": "21",
+      "Unnamed: 10": "28.48",
+      "Unnamed: 11": "11",
+      "Unnamed: 12": "10",
+      "Unnamed: 13": "15.161940298507462",
+      "Unnamed: 14": "8",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "6",
+      "Unnamed: 17": "2:6",
+      "Unnamed: 18": "SU, TL",
+      "Unnamed: 19": "BP, CB, EP, CL, OB, GP"
+    },
+    {
+      "row_index": 148,
+      "ko_ids": [
+        "K08355"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K08355"
+        ]
+      },
+      "Unnamed: 1": "petA",
+      "Unnamed: 2": "Rieske Fe-S protein",
+      "Unnamed: 3": "(FeS)",
+      "Unnamed: 4": "COG0723",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K08355",
+      "Unnamed: 7": "PF00355.22|Rieske",
+      "Unnamed: 9": "30",
+      "Unnamed: 10": "29.1801242236025",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "23",
+      "Unnamed: 13": "4.195003244646333",
+      "Unnamed: 14": "11",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "8",
+      "Unnamed: 17": "3:8",
+      "Unnamed: 18": "DE, TP, SU",
+      "Unnamed: 19": "AP, BP, CB, OB, GP, CF, EP, DT"
+    },
+    {
+      "row_index": 149,
+      "ko_ids": [
+        "K08356"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K08356"
+        ]
+      },
+      "Unnamed: 1": "fdhA2",
+      "Unnamed: 2": "Anaerobic selenocysteine-containing dehydrogenase",
+      "Unnamed: 3": "(MoCo)",
+      "Unnamed: 4": "COG0243",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K08356",
+      "Unnamed: 7": "PF01568.17|Molydop_binding",
+      "Unnamed: 9": "27",
+      "Unnamed: 10": "27.6628571428571",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "20",
+      "Unnamed: 13": "4.8242537313432825",
+      "Unnamed: 14": "11",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "8",
+      "Unnamed: 17": "3:8",
+      "Unnamed: 18": "DE, TP, SU",
+      "Unnamed: 19": "AP, BP, CB, OB, GP, CF, EP, DT"
+    },
+    {
+      "row_index": 152,
+      "ko_ids": [
+        "K08357"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K08357"
+        ]
+      },
+      "Unnamed: 1": "BisC",
+      "Unnamed: 2": "tetrathionate_reductase_subunit_A",
+      "Unnamed: 3": "(FeS, MoCo, Sec)",
+      "Unnamed: 4": "COG0243",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K08357",
+      "Unnamed: 7": "PF00384.18|Molybdopterin:PF01568.17|Molydop_binding - some also with ISC",
+      "Unnamed: 9": "97",
+      "Unnamed: 10": "27.0641025641026",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "91",
+      "Unnamed: 13": "0.9088076103001476",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "3:12",
+      "Unnamed: 18": "AR, DE, TP",
+      "Unnamed: 19": "GP, BP, DP, CL, CF, OB, AT, EP, AQ, AP, DT, BI"
+    },
+    {
+      "row_index": 154,
+      "ko_ids": [
+        "K00338"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00338"
+        ]
+      },
+      "Unnamed: 1": "nuoI",
+      "Unnamed: 2": "4Fe-4S_ferredoxin",
+      "Unnamed: 3": "(FeS)",
+      "Unnamed: 4": "COG1143",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K00338",
+      "Unnamed: 7": "PF00037.23|Fer4",
+      "Unnamed: 9": "43",
+      "Unnamed: 10": "21.6903571428571",
+      "Unnamed: 11": "8",
+      "Unnamed: 12": "35",
+      "Unnamed: 13": "3.1505330490405115",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "2:4",
+      "Unnamed: 18": "AR, TP",
+      "Unnamed: 19": "AT, DP, CL, DT"
+    },
+    {
+      "row_index": 155,
+      "ko_ids": [
+        "K03738"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03738"
+        ]
+      },
+      "Unnamed: 1": "aor_2",
+      "Unnamed: 2": "aldehyde_ferredoxin_oxidoreductase",
+      "Unnamed: 3": "(FeS, MoCo, Fd)",
+      "Unnamed: 4": "COG2414",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K03738",
+      "Unnamed: 7": "PF02730.11|AFOR_N:PF01314.14|AFOR_C",
+      "Unnamed: 9": "15",
+      "Unnamed: 10": "33.672",
+      "Unnamed: 11": "10",
+      "Unnamed: 12": "5",
+      "Unnamed: 13": "27.567164179104473",
+      "Unnamed: 14": "4",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "2:2",
+      "Unnamed: 18": "AR, HA",
+      "Unnamed: 19": "DP, CL"
+    },
+    {
+      "row_index": 157,
+      "ko_ids": [
+        "K03594"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03594"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "Protein distantly related to bacterial ferritins",
+      "Unnamed: 3": "(heme b)",
+      "Unnamed: 4": "COG2406",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K03594",
+      "Unnamed: 7": "PF00210.20|Ferritin",
+      "Unnamed: 9": "22",
+      "Unnamed: 10": "37.3517647058823",
+      "Unnamed: 11": "17",
+      "Unnamed: 12": "5",
+      "Unnamed: 13": "46.86417910447761",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "3:3",
+      "Unnamed: 18": "DE, TP, HA",
+      "Unnamed: 19": "DP, AT, OB"
+    },
+    {
+      "row_index": 158,
+      "ko_ids": [
+        "K03738"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03738"
+        ]
+      },
+      "Unnamed: 1": "aor-3",
+      "Unnamed: 2": "Aldehyde:ferredoxin oxidoreductase",
+      "Unnamed: 3": "(FeS, MoCo, Fd)",
+      "Unnamed: 4": "COG2414",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K03738",
+      "Unnamed: 7": "PF02730.11|AFOR_N:PF01314.14|AFOR_C",
+      "Unnamed: 9": "17",
+      "Unnamed: 10": "38.4066666666667",
+      "Unnamed: 11": "12",
+      "Unnamed: 12": "5",
+      "Unnamed: 13": "33.08059701492537",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "4:2",
+      "Unnamed: 18": "OA, DE, TP, TL",
+      "Unnamed: 19": "DP, CL"
+    },
+    {
+      "row_index": 160,
+      "ko_ids": [
+        "K07079"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07079"
+        ]
+      },
+      "Unnamed: 1": "mocA",
+      "Unnamed: 2": "Predicted oxidoreductase of the aldo/keto reductase family",
+      "Unnamed: 3": "(FeS, NADP)",
+      "Unnamed: 4": "COG1453",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K07079",
+      "Unnamed: 7": "PF00248.17|Aldo_ket_red:PF13534.2|Fer4_17",
+      "Unnamed: 9": "13",
+      "Unnamed: 10": "38.9444444444444",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "9",
+      "Unnamed: 13": "6.126036484245439",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "2:4",
+      "Unnamed: 18": "MO, MS",
+      "Unnamed: 19": "BA, SP, AT, CL"
+    },
+    {
+      "row_index": 161,
+      "ko_ids": [
+        "K04652"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K04652"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Protein modification",
+      "Unnamed: 1": "hypB",
+      "Unnamed: 2": "Ni2+-binding GTPase involved in regulation of expression and maturation of urease and hydrogenase",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG0378",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K04652",
+      "Unnamed: 7": "PF02492.15|cobW",
+      "Unnamed: 9": "446",
+      "Unnamed: 10": "30.6164468533573",
+      "Unnamed: 11": "41",
+      "Unnamed: 12": "405",
+      "Unnamed: 13": "1.3953749769670167",
+      "Unnamed: 14": "28",
+      "Unnamed: 15": "9",
+      "Unnamed: 16": "19",
+      "Unnamed: 17": "9:19",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, AR, TC, MM, MC",
+      "Unnamed: 19": "AC, CY, BP, AT, CB, OB, NE, EP, BI, DT, AP, DP, PL, AQ, GP, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 162,
+      "ko_ids": [
+        "K04656"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K04656"
+        ]
+      },
+      "Unnamed: 1": "hypF",
+      "Unnamed: 2": "Hydrogenase maturation factor HypF (carbamoyltransferase)",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0068",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K04656",
+      "Unnamed: 7": "PF00708.14|Acylphosphatase:PF07503.8|zf-HYPF:PF07503.8|zf-HYPF:PF01300.14|Sua5_yciO_yrdC",
+      "Unnamed: 9": "443",
+      "Unnamed: 10": "34.0784855072464",
+      "Unnamed: 11": "75",
+      "Unnamed: 12": "368",
+      "Unnamed: 13": "2.809153958468526",
+      "Unnamed: 14": "30",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "17",
+      "Unnamed: 17": "13:17",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, AT, CB, OB, NE, EP, BI, AP, DP, AQ, GP, CF, TT, BA, CL"
+    },
+    {
+      "row_index": 163,
+      "ko_ids": [
+        "K17103"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K17103"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Lipid metabolism",
+      "Unnamed: 1": "pssA-2",
+      "Unnamed: 2": "Phosphatidylserine synthase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1183",
+      "Unnamed: 5": "Metabolism (I)",
+      "Unnamed: 6": "K17103",
+      "Unnamed: 7": "PF01066.17|CDP-OH_P_transf",
+      "Unnamed: 9": "640",
+      "Unnamed: 10": "25.7083139196272",
+      "Unnamed: 11": "34",
+      "Unnamed: 12": "606",
+      "Unnamed: 13": "0.773336288852766",
+      "Unnamed: 14": "23",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "18",
+      "Unnamed: 17": "5:18",
+      "Unnamed: 18": "TC, MO, MS, MB, AR",
+      "Unnamed: 19": "AC, BP, CB, AT, OB, NE, EP, FU, BI, AP, DP, GP, CH, PL, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 164,
+      "ko_ids": [
+        "K00140"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00140"
+        ]
+      },
+      "Unnamed: 1": "paaZ",
+      "Unnamed: 2": "Acyl-CoA reductase or other NAD-dependent aldehyde dehydrogenase",
+      "Unnamed: 3": "(NAD(P), CoA)",
+      "Unnamed: 4": "COG1012",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K00140",
+      "Unnamed: 7": "PF00171.18|Aldedh",
+      "Unnamed: 9": "595",
+      "Unnamed: 10": "34.998341880342",
+      "Unnamed: 11": "10",
+      "Unnamed: 12": "585",
+      "Unnamed: 13": "0.23561678785559378",
+      "Unnamed: 14": "20",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "16",
+      "Unnamed: 17": "4:16",
+      "Unnamed: 18": "OA, TP, SU, HA",
+      "Unnamed: 19": "AC, TE, BP, AT, OB, FU, BI, DT, AP, DP, GP, CH, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 165,
+      "ko_ids": [
+        "K01823"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01823"
+        ]
+      },
+      "Unnamed: 1": "idi",
+      "Unnamed: 2": "Isopentenyldiphosphate isomerase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1443",
+      "Unnamed: 5": "Metabolism (I)",
+      "Unnamed: 6": "K01823",
+      "Unnamed: 7": "PF00293.24|NUDIX",
+      "Unnamed: 9": "219",
+      "Unnamed: 10": "25.3226923076922",
+      "Unnamed: 11": "24",
+      "Unnamed: 12": "195",
+      "Unnamed: 13": "1.6964408725602753",
+      "Unnamed: 14": "8",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "6",
+      "Unnamed: 17": "2:6",
+      "Unnamed: 18": "OA, HA",
+      "Unnamed: 19": "AP, BA, BP, AT, CL, GP"
+    },
+    {
+      "row_index": 170,
+      "ko_ids": [
+        "K17104"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K17104"
+        ]
+      },
+      "Unnamed: 1": "pcrB",
+      "Unnamed: 2": "Heptaprenylglyceryl phosphate synthase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1646",
+      "Unnamed: 5": "Metabolism (I)",
+      "Unnamed: 6": "K17104",
+      "Unnamed: 7": "PF01884.13|PcrB",
+      "Unnamed: 9": "114",
+      "Unnamed: 10": "32.9301014198783",
+      "Unnamed: 11": "85",
+      "Unnamed: 12": "29",
+      "Unnamed: 13": "40.40015440041173",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "10",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "10:3",
+      "Unnamed: 18": "DE, MO, MS, MB, TL, AR, OA, TC, TP, SU",
+      "Unnamed: 19": "BA, CB, OB"
+    },
+    {
+      "row_index": 172,
+      "ko_ids": [
+        "K07107"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07107"
+        ]
+      },
+      "Unnamed: 1": "ybaW",
+      "Unnamed: 2": "Acyl-CoA thioesterase FadM",
+      "Unnamed: 3": "(CoA)",
+      "Unnamed: 4": "COG0824",
+      "Unnamed: 5": "Metabolism (I)",
+      "Unnamed: 6": "K07107",
+      "Unnamed: 7": "PF13279.2|4HBT_2",
+      "Unnamed: 9": "19",
+      "Unnamed: 10": "26.4809523809524",
+      "Unnamed: 11": "12",
+      "Unnamed: 12": "7",
+      "Unnamed: 13": "23.628997867803836",
+      "Unnamed: 14": "5",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "2:3",
+      "Unnamed: 18": "DE, TP",
+      "Unnamed: 19": "CY, PL, OB"
+    },
+    {
+      "row_index": 173,
+      "ko_ids": [
+        "K15770"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K15770"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Sugar-related",
+      "Unnamed: 1": "malE",
+      "Unnamed: 2": "Maltose-binding periplasmic protein MalE",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2182",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K15770",
+      "Unnamed: 7": "PF13416.2|SBP_bac_8",
+      "Unnamed: 9": "355",
+      "Unnamed: 10": "24.384588533954",
+      "Unnamed: 11": "29",
+      "Unnamed: 12": "326",
+      "Unnamed: 13": "1.2261468729969782",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "13",
+      "Unnamed: 17": "3:13",
+      "Unnamed: 18": "TC, TP, HA",
+      "Unnamed: 19": "AP, DP, BP, TE, AT, OB, GP, CF, TT, SP, BI, CL, DT"
+    },
+    {
+      "row_index": 174,
+      "ko_ids": [
+        "K00965"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00965"
+        ]
+      },
+      "Unnamed: 1": "galT",
+      "Unnamed: 2": "Galactose-1-phosphate uridylyltransferase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1085",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K00965",
+      "Unnamed: 7": "PF01087.18|GalP_UDP_transf:PF02744.13|GalP_UDP_tr_C",
+      "Unnamed: 9": "311",
+      "Unnamed: 10": "28.8134004403901",
+      "Unnamed: 11": "22",
+      "Unnamed: 12": "289",
+      "Unnamed: 13": "1.0492692248102051",
+      "Unnamed: 14": "21",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "18",
+      "Unnamed: 17": "3:18",
+      "Unnamed: 18": "DE, TC, TP",
+      "Unnamed: 19": "CY, AC, BP, AT, OB, EP, BI, DT, DP, AP, PL, GP, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 176,
+      "ko_ids": [
+        "K01191"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01191"
+        ]
+      },
+      "Unnamed: 1": "ybgG",
+      "Unnamed: 2": "Alpha-mannosidase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0383",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K01191",
+      "Unnamed: 7": "PF01074.18|Glyco_hydro_38:PF09261.7|Alpha-mann_mid:PF07748.9|Glyco_hydro_38C",
+      "Unnamed: 9": "166",
+      "Unnamed: 10": "27.1125",
+      "Unnamed: 11": "16",
+      "Unnamed: 12": "150",
+      "Unnamed: 13": "1.4702487562189055",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "13",
+      "Unnamed: 17": "5:13",
+      "Unnamed: 18": "TC, DE, TP, SU, TL",
+      "Unnamed: 19": "AC, CY, AP, AT, PL, OB, GP, CF, TT, SP, BI, CL, DT"
+    },
+    {
+      "row_index": 178,
+      "ko_ids": [
+        "K01803"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01803"
+        ]
+      },
+      "Unnamed: 1": "tpiA",
+      "Unnamed: 2": "Triosephosphate isomerase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0149",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K01803",
+      "Unnamed: 7": "PF00121.14|TIM:PF05690.10|ThiG",
+      "Unnamed: 9": "127",
+      "Unnamed: 10": "29.7290966386554",
+      "Unnamed: 11": "119",
+      "Unnamed: 12": "8",
+      "Unnamed: 13": "205.03078358208955",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "13:3",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AT, CL, BI"
+    },
+    {
+      "row_index": 181,
+      "ko_ids": [
+        "K01179"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01179"
+        ]
+      },
+      "Unnamed: 1": "engD",
+      "Unnamed: 2": "Aryl-phospho-beta-D-glucosidase BglC, GH1 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2730",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K01179",
+      "Unnamed: 7": "PF00150.14|Cellulase:PF00553.15|CBM_2",
+      "Unnamed: 9": "63",
+      "Unnamed: 10": "25.9931034482759",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "58",
+      "Unnamed: 13": "1.1882398353062271",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "7",
+      "Unnamed: 17": "2:7",
+      "Unnamed: 18": "DE, TC",
+      "Unnamed: 19": "BP, SP, AT, BI, CL, DT, GP"
+    },
+    {
+      "row_index": 184,
+      "ko_ids": [
+        "K06859"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06859"
+        ]
+      },
+      "Unnamed: 1": "oxdC",
+      "Unnamed: 2": "Oxalate decarboxylase/archaeal phosphoglucose isomerase, cupin superfamily",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2140",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K06859",
+      "Unnamed: 7": "PF06560.7|GPI",
+      "Unnamed: 9": "37",
+      "Unnamed: 10": "36.9319875776397",
+      "Unnamed: 11": "14",
+      "Unnamed: 12": "23",
+      "Unnamed: 13": "8.390006489292666",
+      "Unnamed: 14": "14",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "2:12",
+      "Unnamed: 18": "TC, TL",
+      "Unnamed: 19": "AC, AP, BP, AT, GP, CF, TT, BA, SP, FU, BI, CL"
+    },
+    {
+      "row_index": 186,
+      "ko_ids": [
+        "K07406"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07406"
+        ]
+      },
+      "Unnamed: 1": "chbF",
+      "Unnamed: 2": "Alpha-galactosidase/6-phospho-beta-glucosidase, family 4 of glycosyl hydrolase",
+      "Unnamed: 3": "(NAD)",
+      "Unnamed: 4": "COG1486",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K07406",
+      "Unnamed: 7": "PF02056.12|Glyco_hydro_4:PF11975.4|Glyco_hydro_4C",
+      "Unnamed: 9": "28",
+      "Unnamed: 10": "38.6484848484848",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "22",
+      "Unnamed: 13": "3.7591587516960647",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "2:5",
+      "Unnamed: 18": "DE, TP",
+      "Unnamed: 19": "CF, TT, SP, CL, OB"
+    },
+    {
+      "row_index": 187,
+      "ko_ids": [
+        "K05947"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K05947"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "hypothetical protein ",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "-",
+      "Unnamed: 5": "Not declared",
+      "Unnamed: 6": "K05947",
+      "Unnamed: 7": "PF09488.6|Osmo_MPGsynth",
+      "Unnamed: 9": "23",
+      "Unnamed: 10": "34.0303921568628",
+      "Unnamed: 11": "17",
+      "Unnamed: 12": "6",
+      "Unnamed: 13": "39.05348258706468",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "4:3",
+      "Unnamed: 18": "DE, TC, MB, AR",
+      "Unnamed: 19": "CF, BA, DT"
+    },
+    {
+      "row_index": 189,
+      "ko_ids": [
+        "K00852"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00852"
+        ]
+      },
+      "Unnamed: 1": "ehaT",
+      "Unnamed: 2": "PfkB_domain-containing_protein",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0524",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K00852",
+      "Unnamed: 7": "PF00294.20|PfkB",
+      "Unnamed: 9": "12",
+      "Unnamed: 10": "27.7972222222222",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "6",
+      "Unnamed: 13": "13.783582089552239",
+      "Unnamed: 14": "5",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "2:3",
+      "Unnamed: 18": "AR, MB",
+      "Unnamed: 19": "CF, OB, CL"
+    },
+    {
+      "row_index": 191,
+      "ko_ids": [
+        "K03110"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03110"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Cellular",
+      "Unnamed: 1": "ftsY",
+      "Unnamed: 2": "Signal recognition particle GTPase",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG0552",
+      "Unnamed: 5": "Cellular (U)",
+      "Unnamed: 6": "K03110",
+      "Unnamed: 7": "PF02881.15|SRP54_N:PF00448.18|SRP54",
+      "Unnamed: 9": "1290",
+      "Unnamed: 10": "27.4782461802575",
+      "Unnamed: 11": "125",
+      "Unnamed: 12": "1165",
+      "Unnamed: 13": "1.4789251169047466",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 192,
+      "ko_ids": [
+        "K03106"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03106"
+        ]
+      },
+      "Unnamed: 1": "ffh",
+      "Unnamed: 2": "Signal recognition particle GTPase",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG0541",
+      "Unnamed: 5": "Cellular (U)",
+      "Unnamed: 6": "K03106",
+      "Unnamed: 7": "PF02881.15|SRP54_N:PF00448.18|SRP54:PF02978.15|SRP_SPB",
+      "Unnamed: 9": "1214",
+      "Unnamed: 10": "33.3244579673378",
+      "Unnamed: 11": "118",
+      "Unnamed: 12": "1096",
+      "Unnamed: 13": "1.483998801612376",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 193,
+      "ko_ids": [
+        "K03531"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03531"
+        ]
+      },
+      "Unnamed: 1": "ftsZ",
+      "Unnamed: 2": "Cell division GTPase FtsZ",
+      "Unnamed: 3": "(GTP)",
+      "Unnamed: 4": "COG0206",
+      "Unnamed: 5": "Cellular (D)",
+      "Unnamed: 6": "K03531",
+      "Unnamed: 7": "PF00091.21|Tubulin:PF12327.4|FtsZ_C",
+      "Unnamed: 9": "1184",
+      "Unnamed: 10": "32.3835697844273",
+      "Unnamed: 11": "82",
+      "Unnamed: 12": "1102",
+      "Unnamed: 13": "1.0256385946853754",
+      "Unnamed: 14": "31",
+      "Unnamed: 15": "10",
+      "Unnamed: 16": "21",
+      "Unnamed: 17": "10:21",
+      "Unnamed: 18": "MO, MS, MB, HA, TL, AR, TC, OA, MC, MM",
+      "Unnamed: 19": "AC, CY, TE, BP, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, GP, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 194,
+      "ko_ids": [
+        "K01338"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01338"
+        ]
+      },
+      "Unnamed: 1": "lon",
+      "Unnamed: 2": "ATP-dependent Lon protease, bacterial type",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0466",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K01338",
+      "Unnamed: 7": "PF02190.12|LON_substr_bdg:PF00004.25|AAA:PF05362.9|Lon_C",
+      "Unnamed: 9": "1047",
+      "Unnamed: 10": "39.5303182256509",
+      "Unnamed: 11": "10",
+      "Unnamed: 12": "1037",
+      "Unnamed: 13": "0.13291786007282774",
+      "Unnamed: 14": "25",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "22",
+      "Unnamed: 17": "3:22",
+      "Unnamed: 18": "MM, MS, MB",
+      "Unnamed: 19": "AC, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, AP, DP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 195,
+      "ko_ids": [
+        "K03407"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03407"
+        ]
+      },
+      "Unnamed: 1": "cheA",
+      "Unnamed: 2": "Chemotaxis protein histidine kinase CheA",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0643",
+      "Unnamed: 5": "Not declared (NT)",
+      "Unnamed: 6": "K03407",
+      "Unnamed: 7": "PF01627.19|Hpt:PF07194.7|P2:PF02895.10|H-kinase_dim:PF02518.22|HATPase_c:PF01584.15|CheW",
+      "Unnamed: 9": "948",
+      "Unnamed: 10": "27.6791840166558",
+      "Unnamed: 11": "56",
+      "Unnamed: 12": "892",
+      "Unnamed: 13": "0.8653369921691987",
+      "Unnamed: 14": "25",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "18",
+      "Unnamed: 17": "7:18",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, HA, AR",
+      "Unnamed: 19": "CY, AC, BP, AT, OB, NE, EP, BI, AP, DP, GP, AQ, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 196,
+      "ko_ids": [
+        "K03609"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03609"
+        ]
+      },
+      "Unnamed: 1": "minD",
+      "Unnamed: 2": "Septum formation inhibitor-activating ATPase MinD",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG2894",
+      "Unnamed: 5": "Cellular (D)",
+      "Unnamed: 6": "K03609",
+      "Unnamed: 7": "PF01656.19|CbiA",
+      "Unnamed: 9": "600",
+      "Unnamed: 10": "30.0384931218416",
+      "Unnamed: 11": "52",
+      "Unnamed: 12": "548",
+      "Unnamed: 13": "1.3079311471837891",
+      "Unnamed: 14": "23",
+      "Unnamed: 15": "8",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "8:15",
+      "Unnamed: 18": "MO, MB, HA, AR, TC, OA, MM, MC",
+      "Unnamed: 19": "CY, DP, AP, BP, OB, AQ, GP, CF, TT, NE, FU, EP, CL, BI, DT"
+    },
+    {
+      "row_index": 199,
+      "ko_ids": [
+        "K01322"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01322"
+        ]
+      },
+      "Unnamed: 1": "pep",
+      "Unnamed: 2": "Prolyl oligopeptidase PreP, S9A serine peptidase family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1505",
+      "Unnamed: 5": "Metabolism (E)",
+      "Unnamed: 6": "K01322",
+      "Unnamed: 7": "PF02897.11|Peptidase_S9_N:PF00326.17|Peptidase_S9",
+      "Unnamed: 9": "129",
+      "Unnamed: 10": "24.5322",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "125",
+      "Unnamed: 13": "0.4410746268656716",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "2:14",
+      "Unnamed: 18": "SU, TL",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, AT, CB, OB, PL, GP, BA, SP, CL, DT"
+    },
+    {
+      "row_index": 202,
+      "ko_ids": [
+        "K07739"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07739"
+        ]
+      },
+      "Unnamed: 1": "yhcC",
+      "Unnamed: 2": "Histone acetyltransferase, component of the RNA polymerase elongator complex",
+      "Unnamed: 3": "(rSAM, FeS, CoA)",
+      "Unnamed: 4": "COG1243",
+      "Unnamed: 5": "Not declared (KB)",
+      "Unnamed: 6": "K07739",
+      "Unnamed: 7": "PF04055.17|Radical_SAM:PF16199.1|Radical_SAM_C:PF00583.20|Acetyltransf_1",
+      "Unnamed: 9": "116",
+      "Unnamed: 10": "32.2038961038961",
+      "Unnamed: 11": "105",
+      "Unnamed: 12": "11",
+      "Unnamed: 13": "131.5705563093623",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "13:2",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "CF, AT"
+    },
+    {
+      "row_index": 205,
+      "ko_ids": [
+        "K13275"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K13275"
+        ]
+      },
+      "Unnamed: 1": "aprM",
+      "Unnamed: 2": "Serine protease, subtilisin family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1404",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K13275",
+      "Unnamed: 7": "PF00082.18|Peptidase_S8",
+      "Unnamed: 9": "54",
+      "Unnamed: 10": "27.560597826087",
+      "Unnamed: 11": "8",
+      "Unnamed: 12": "46",
+      "Unnamed: 13": "2.397144711226476",
+      "Unnamed: 14": "8",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "3:5",
+      "Unnamed: 18": "DE, TP, AR",
+      "Unnamed: 19": "AT, CL, BI, CH, GP"
+    },
+    {
+      "row_index": 206,
+      "ko_ids": [
+        "K03671"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03671"
+        ]
+      },
+      "Unnamed: 1": "trx-1",
+      "Unnamed: 2": "Negative regulator of GroEL, contains thioredoxin-like and TPR-like domains",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG3118",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K03671",
+      "Unnamed: 7": "PF00085.16|Thioredoxin",
+      "Unnamed: 9": "78",
+      "Unnamed: 10": "34.8286634460548",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "69",
+      "Unnamed: 13": "1.7978585334198574",
+      "Unnamed: 14": "11",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "9",
+      "Unnamed: 17": "2:9",
+      "Unnamed: 18": "MM, MS",
+      "Unnamed: 19": "CY, TE, AT, CB, OB, GP, BA, SP, BI"
+    },
+    {
+      "row_index": 207,
+      "ko_ids": [
+        "K01256"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01256"
+        ]
+      },
+      "Unnamed: 1": "pepN",
+      "Unnamed: 2": "Aminopeptidase N",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0308",
+      "Unnamed: 5": "Metabolism (E)",
+      "Unnamed: 6": "K01256",
+      "Unnamed: 7": "PF01433.16|Peptidase_M1:PF13646.2|HEAT_2",
+      "Unnamed: 9": "61",
+      "Unnamed: 10": "28.6031944444444",
+      "Unnamed: 11": "16",
+      "Unnamed: 12": "45",
+      "Unnamed: 13": "4.900829187396351",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "2:4",
+      "Unnamed: 18": "TP, SU",
+      "Unnamed: 19": "CY, DP, BA, PL"
+    },
+    {
+      "row_index": 208,
+      "ko_ids": [
+        "K07016"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07016"
+        ]
+      },
+      "Unnamed: 1": "crm2-2",
+      "Unnamed: 2": "CRISPR/Cas system-associated protein Cas10, large subunit of type III CRISPR-Cas systems, contains HD superfamily nuclease domain",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1353",
+      "Unnamed: 5": "Cellular (V)",
+      "Unnamed: 6": "K07016",
+      "Unnamed: 7": "PF01966.18|HD",
+      "Unnamed: 9": "35",
+      "Unnamed: 10": "24.4234693877551",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "28",
+      "Unnamed: 13": "3.4458955223880596",
+      "Unnamed: 14": "11",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "8",
+      "Unnamed: 17": "3:8",
+      "Unnamed: 18": "TC, MO, MS",
+      "Unnamed: 19": "AT, OB, TT, BA, NE, BI, CL, DT"
+    },
+    {
+      "row_index": 215,
+      "ko_ids": [
+        "K01338"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01338"
+        ]
+      },
+      "Unnamed: 1": "lonC",
+      "Unnamed: 2": "Predicted ATP-dependent Lon-type protease",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG4930",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K01338",
+      "Unnamed: 7": "PF13337.2|Lon_2",
+      "Unnamed: 9": "15",
+      "Unnamed: 10": "28.9839285714286",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "8",
+      "Unnamed: 13": "12.060634328358208",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "6",
+      "Unnamed: 17": "3:6",
+      "Unnamed: 18": "DE, OA, TP",
+      "Unnamed: 19": "DP, TT, BA, CL, DT, OB"
+    },
+    {
+      "row_index": 219,
+      "ko_ids": [
+        "K00694"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00694"
+        ]
+      },
+      "Unnamed: 1": "alg8",
+      "Unnamed: 2": "Glycosyltransferase, catalytic subunit of cellulose synthase and poly-beta-1,6-N-acetylglucosamine synthase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1215",
+      "Unnamed: 5": "Cellular (N)",
+      "Unnamed: 6": "K00694",
+      "Unnamed: 7": "PF13632.2|Glyco_trans_2_3",
+      "Unnamed: 9": "12",
+      "Unnamed: 10": "25.96",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "5",
+      "Unnamed: 13": "19.29701492537313",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "4:3",
+      "Unnamed: 18": "MM, MB, SU, TL",
+      "Unnamed: 19": "DP, CB, GP"
+    },
+    {
+      "row_index": 221,
+      "ko_ids": [
+        "K03118"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03118"
+        ]
+      },
+      "Unnamed: 1": "tatC",
+      "Unnamed: 2": "Sec-independent protein secretion pathway component TatC",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0805",
+      "Unnamed: 5": "Cellular (U)",
+      "Unnamed: 6": "K03118",
+      "Unnamed: 7": "PF00902.14|TatC",
+      "Unnamed: 9": "10",
+      "Unnamed: 10": "22.1833333333333",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "6",
+      "Unnamed: 13": "9.189054726368159",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "3:3",
+      "Unnamed: 18": "MC, MS, AR",
+      "Unnamed: 19": "DP, CL, OB"
+    },
+    {
+      "row_index": 222,
+      "ko_ids": [
+        "K00806"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00806"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Cell wall related",
+      "Unnamed: 1": "uppS1",
+      "Unnamed: 2": "Undecaprenyl pyrophosphate synthase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0020",
+      "Unnamed: 5": "Metabolism (I)",
+      "Unnamed: 6": "K00806",
+      "Unnamed: 7": "PF01255.15|Prenyltransf",
+      "Unnamed: 9": "1403",
+      "Unnamed: 10": "32.1807340059285",
+      "Unnamed: 11": "117",
+      "Unnamed: 12": "1286",
+      "Unnamed: 13": "1.2540272974164945",
+      "Unnamed: 14": "36",
+      "Unnamed: 15": "13",
+      "Unnamed: 16": "23",
+      "Unnamed: 17": "13:23",
+      "Unnamed: 18": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU",
+      "Unnamed: 19": "AC, CY, BP, TE, CB, AT, OB, NE, EP, FU, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 223,
+      "ko_ids": [
+        "K01297"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01297"
+        ]
+      },
+      "Unnamed: 1": "ldcA",
+      "Unnamed: 2": "Muramoyltetrapeptide carboxypeptidase LdcA (peptidoglycan recycling)",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1619",
+      "Unnamed: 5": "Cellular (M)",
+      "Unnamed: 6": "K01297",
+      "Unnamed: 7": "PF02016.11|Peptidase_S66",
+      "Unnamed: 9": "386",
+      "Unnamed: 10": "27.3501837270341",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "381",
+      "Unnamed: 13": "0.1808869040623653",
+      "Unnamed: 14": "20",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "18",
+      "Unnamed: 17": "2:18",
+      "Unnamed: 18": "TP, TL",
+      "Unnamed: 19": "AC, CY, BP, CB, AT, OB, NE, FU, BI, DT, DP, AP, CH, GP, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 230,
+      "ko_ids": [
+        "K02009"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02009"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "hypothetical protein ",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "-",
+      "Unnamed: 5": "Not declared",
+      "Unnamed: 6": "K02009",
+      "Unnamed: 7": "PF13190.2|PDGLE",
+      "Unnamed: 9": "34",
+      "Unnamed: 10": "32.6288537549407",
+      "Unnamed: 11": "11",
+      "Unnamed: 12": "23",
+      "Unnamed: 13": "6.592147955872809",
+      "Unnamed: 14": "10",
+      "Unnamed: 15": "6",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "6:4",
+      "Unnamed: 18": "TC, MO, MM, MC, MS, TL",
+      "Unnamed: 19": "CB, EP, CL, OB"
+    },
+    {
+      "row_index": 231,
+      "ko_ids": [
+        "K01992"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01992"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "hypothetical_protein",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0842",
+      "Unnamed: 5": "Cellular (V)",
+      "Unnamed: 6": "K01992",
+      "Unnamed: 7": "PF01061.20|ABC2_membrane",
+      "Unnamed: 9": "36",
+      "Unnamed: 10": "23.6375",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "32",
+      "Unnamed: 13": "1.7229477611940298",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "2:4",
+      "Unnamed: 18": "AR, MS",
+      "Unnamed: 19": "AP, DP, OB, BP"
+    },
+    {
+      "row_index": 232,
+      "ko_ids": [
+        "K02033"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02033"
+        ]
+      },
+      "Unnamed: 1": "appB",
+      "Unnamed: 2": "ABC-type dipeptide/oligopeptide/nickel transport system, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0601",
+      "Unnamed: 5": "Not declared (EP)",
+      "Unnamed: 6": "K02033",
+      "Unnamed: 7": "PF00528.18|BPD_transp_1",
+      "Unnamed: 9": "58",
+      "Unnamed: 10": "43.7131652661064",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "51",
+      "Unnamed: 13": "1.8918642083699149",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "10",
+      "Unnamed: 17": "3:10",
+      "Unnamed: 18": "MO, MS, MB",
+      "Unnamed: 19": "CY, DP, AP, AT, GP, SP, NE, FU, BI, CL"
+    },
+    {
+      "row_index": 233,
+      "ko_ids": [
+        "K02033"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02033"
+        ]
+      },
+      "Unnamed: 1": "appB",
+      "Unnamed: 2": "ABC-type dipeptide/oligopeptide/nickel transport system, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0601",
+      "Unnamed: 5": "Not declared (EP)",
+      "Unnamed: 6": "K02033",
+      "Unnamed: 7": "PF00528.18|BPD_transp_1",
+      "Unnamed: 9": "19",
+      "Unnamed: 10": "33.1216666666667",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "15",
+      "Unnamed: 13": "3.675621890547263",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "2:4",
+      "Unnamed: 18": "TP, SU",
+      "Unnamed: 19": "CF, AT, CL, OB"
+    },
+    {
+      "row_index": 235,
+      "ko_ids": [
+        "K02007"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02007"
+        ]
+      },
+      "Unnamed: 1": "cbiM",
+      "Unnamed: 2": "cobalt_transport_protein_CbiM",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0310",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K02007",
+      "Unnamed: 7": "PF01891.12|CbiM",
+      "Unnamed: 9": "93",
+      "Unnamed: 10": "36.1780882352942",
+      "Unnamed: 11": "8",
+      "Unnamed: 12": "85",
+      "Unnamed: 13": "1.297278314310799",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "2:11",
+      "Unnamed: 18": "AR, MS",
+      "Unnamed: 19": "AP, DP, GP, EP, CL, CY, OB, AQ, CB, SP, CF"
+    },
+    {
+      "row_index": 236,
+      "ko_ids": [
+        "K02009"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02009"
+        ]
+      },
+      "Unnamed: 1": "cbiN",
+      "Unnamed: 2": "ABC-type cobalt transport system, periplasmic component",
+      "Unnamed: 3": "(ATP) ",
+      "Unnamed: 4": "COG1930",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K02009",
+      "Unnamed: 7": "PF02553.11|CbiN",
+      "Unnamed: 9": "104",
+      "Unnamed: 10": "38.0705255681818",
+      "Unnamed: 11": "16",
+      "Unnamed: 12": "88",
+      "Unnamed: 13": "2.506105834464043",
+      "Unnamed: 14": "19",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "7:12",
+      "Unnamed: 18": "MO, MC, MM, MS, MB, HA, AR",
+      "Unnamed: 19": "CY, AP, DP, CB, AT, GP, CF, TT, BA, FU, BI, CL"
+    },
+    {
+      "row_index": 237,
+      "ko_ids": [
+        "K16785"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K16785"
+        ]
+      },
+      "Unnamed: 1": "cbiQ",
+      "Unnamed: 2": "Energy-coupling factor transporter transmembrane protein EcfT",
+      "Unnamed: 3": "(ATP) ",
+      "Unnamed: 4": "COG0619",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K16785",
+      "Unnamed: 7": "PF02361.12|CbiQ",
+      "Unnamed: 9": "28",
+      "Unnamed: 10": "27.013125",
+      "Unnamed: 11": "8",
+      "Unnamed: 12": "20",
+      "Unnamed: 13": "5.513432835820895",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "3:4",
+      "Unnamed: 18": "MC, MM, MS",
+      "Unnamed: 19": "SP, NE, AT, CL"
+    },
+    {
+      "row_index": 238,
+      "ko_ids": [
+        "K02008"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02008"
+        ]
+      },
+      "Unnamed: 1": "cbiQ",
+      "Unnamed: 2": "cobalt_ABC_transporter_permease",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0619",
+      "Unnamed: 5": "Metabolism (H)",
+      "Unnamed: 6": "K02008",
+      "Unnamed: 7": "PF02361.12|CbiQ",
+      "Unnamed: 9": "62",
+      "Unnamed: 10": "24.8604519774011",
+      "Unnamed: 11": "3",
+      "Unnamed: 12": "59",
+      "Unnamed: 13": "0.7008601062484189",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "7",
+      "Unnamed: 17": "2:7",
+      "Unnamed: 18": "AR, MS",
+      "Unnamed: 19": "AP, DP, CL, OB, GP, AQ, CB"
+    },
+    {
+      "row_index": 239,
+      "ko_ids": [
+        "K02194"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02194"
+        ]
+      },
+      "Unnamed: 1": "ccmB",
+      "Unnamed: 2": "ABC-type transport system involved in cytochrome c biogenesis, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG2386",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K02194",
+      "Unnamed: 7": "PF03379.9|CcmB",
+      "Unnamed: 9": "53",
+      "Unnamed: 10": "31.0580586080586",
+      "Unnamed: 11": "14",
+      "Unnamed: 12": "39",
+      "Unnamed: 13": "4.94795254496747",
+      "Unnamed: 14": "12",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "9",
+      "Unnamed: 17": "3:9",
+      "Unnamed: 18": "MS, HA, AR",
+      "Unnamed: 19": "AC, AP, DP, AT, OB, CF, BI, CL, DT"
+    },
+    {
+      "row_index": 243,
+      "ko_ids": [
+        "K02032"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02032"
+        ]
+      },
+      "Unnamed: 1": "dppE",
+      "Unnamed: 2": "ABC-type dipeptide/oligopeptide/nickel transport system, ATPase component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1124",
+      "Unnamed: 5": "Not declared (EP)",
+      "Unnamed: 6": "K02032",
+      "Unnamed: 7": "PF00005.23|ABC_tran",
+      "Unnamed: 9": "62",
+      "Unnamed: 10": "40.4507337526205",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "53",
+      "Unnamed: 13": "2.3406082793579275",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "10",
+      "Unnamed: 17": "3:10",
+      "Unnamed: 18": "MO, MS, MB",
+      "Unnamed: 19": "CY, AP, DP, AT, GP, SP, NE, FU, BI, CL"
+    },
+    {
+      "row_index": 244,
+      "ko_ids": [
+        "K05566"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K05566"
+        ]
+      },
+      "Unnamed: 1": "ehbI",
+      "Unnamed: 2": "Multisubunit Na+/H+ antiporter, MnhB subunit",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2111",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K05566",
+      "Unnamed: 7": "PF04039.9|MnhB",
+      "Unnamed: 9": "40",
+      "Unnamed: 10": "35.8302197802198",
+      "Unnamed: 11": "14",
+      "Unnamed: 12": "26",
+      "Unnamed: 13": "7.421928817451205",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "7",
+      "Unnamed: 17": "2:7",
+      "Unnamed: 18": "TC, TL",
+      "Unnamed: 19": "AP, TT, BP, SP, CL, GP, OB"
+    },
+    {
+      "row_index": 245,
+      "ko_ids": [
+        "K08177"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K08177"
+        ]
+      },
+      "Unnamed: 1": "entS",
+      "Unnamed: 2": "Sugar phosphate permease",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2271",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K08177",
+      "Unnamed: 7": "PF07690.12|MFS_1",
+      "Unnamed: 9": "38",
+      "Unnamed: 10": "27.6098958333333",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "32",
+      "Unnamed: 13": "2.5844216417910446",
+      "Unnamed: 14": "5",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "2:3",
+      "Unnamed: 18": "SU, HA",
+      "Unnamed: 19": "AP, BP, CL"
+    },
+    {
+      "row_index": 246,
+      "ko_ids": [
+        "K02016"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02016"
+        ]
+      },
+      "Unnamed: 1": "fhuD",
+      "Unnamed: 2": "ABC-type Fe3+-hydroxamate transport system, periplasmic component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0614",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K02016",
+      "Unnamed: 7": "PF01497.14|Peripla_BP_2",
+      "Unnamed: 9": "20",
+      "Unnamed: 10": "23.2274725274725",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "13",
+      "Unnamed: 13": "7.421928817451205",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "3:3",
+      "Unnamed: 18": "MO, MM, MS",
+      "Unnamed: 19": "BA, CL, GP"
+    },
+    {
+      "row_index": 247,
+      "ko_ids": [
+        "K02015"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02015"
+        ]
+      },
+      "Unnamed: 1": "hmuU",
+      "Unnamed: 2": "ABC-type Fe3+-siderophore transport system, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0609",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K02015",
+      "Unnamed: 7": "PF01032.14|FecCD",
+      "Unnamed: 9": "123",
+      "Unnamed: 10": "29.5948275862069",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "116",
+      "Unnamed: 13": "0.831767884714359",
+      "Unnamed: 14": "8",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "3:5",
+      "Unnamed: 18": "MM, MS, HA",
+      "Unnamed: 19": "AT, CL, BI, DT, GP"
+    },
+    {
+      "row_index": 250,
+      "ko_ids": [
+        "K07088"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07088"
+        ]
+      },
+      "Unnamed: 1": "mdcM",
+      "Unnamed: 2": "Predicted permease",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0679",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K07088",
+      "Unnamed: 7": "PF03547.14|Mem_trans:PF03547.14|Mem_trans",
+      "Unnamed: 9": "98",
+      "Unnamed: 10": "25.3078651685393",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "89",
+      "Unnamed: 13": "1.3938453798423611",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "3:12",
+      "Unnamed: 18": "TC, MO, MB",
+      "Unnamed: 19": "AP, DP, BP, AT, CB, OB, GP, AQ, BA, SP, EP, CL"
+    },
+    {
+      "row_index": 251,
+      "ko_ids": [
+        "K01572"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01572"
+        ]
+      },
+      "Unnamed: 1": "mmdB",
+      "Unnamed: 2": "Na+-transporting methylmalonyl-CoA/oxaloacetate decarboxylase, beta subunit",
+      "Unnamed: 3": "(biotin)",
+      "Unnamed: 4": "COG1883",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K01572",
+      "Unnamed: 7": "PF03977.9|OAD_beta",
+      "Unnamed: 9": "304",
+      "Unnamed: 10": "51.0532335069445",
+      "Unnamed: 11": "16",
+      "Unnamed: 12": "288",
+      "Unnamed: 13": "0.7657545605306799",
+      "Unnamed: 14": "20",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "16",
+      "Unnamed: 17": "4:16",
+      "Unnamed: 18": "DE, TC, TL, AR",
+      "Unnamed: 19": "BP, CB, OB, NE, EP, FU, BI, DP, AP, GP, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 252,
+      "ko_ids": [
+        "K05560"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K05560"
+        ]
+      },
+      "Unnamed: 1": "mnhC",
+      "Unnamed: 2": "Multisubunit Na+/H+ antiporter, MnhC subunit",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1006",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K05560",
+      "Unnamed: 7": "PF00420.20|Oxidored_q2",
+      "Unnamed: 9": "278",
+      "Unnamed: 10": "34.1768811712635",
+      "Unnamed: 11": "11",
+      "Unnamed: 12": "267",
+      "Unnamed: 13": "0.5678629325283694",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "2:14",
+      "Unnamed: 18": "MS, HA",
+      "Unnamed: 19": "DP, AP, BP, CB, AT, PL, CH, OB, GP, CF, BA, BI, CL, DT"
+    },
+    {
+      "row_index": 253,
+      "ko_ids": [
+        "K02013"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02013"
+        ]
+      },
+      "Unnamed: 1": "modF",
+      "Unnamed: 2": "ABC-type molybdenum transport system, ATPase component/photorepair protein PhrA",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1119",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K02013",
+      "Unnamed: 7": "PF00005.23|ABC_tran",
+      "Unnamed: 9": "279",
+      "Unnamed: 10": "30.975390946502",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "270",
+      "Unnamed: 13": "0.459452736318408",
+      "Unnamed: 14": "17",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "2:15",
+      "Unnamed: 18": "MM, MS",
+      "Unnamed: 19": "AC, CY, DP, CB, AT, PL, OB, GP, CF, NE, SP, FU, EP, BI, CL"
+    },
+    {
+      "row_index": 254,
+      "ko_ids": [
+        "K06147"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06147"
+        ]
+      },
+      "Unnamed: 1": "msbA",
+      "Unnamed: 2": "ABC-type multidrug transport system, ATPase and permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1132",
+      "Unnamed: 5": "Cellular (V)",
+      "Unnamed: 6": "K06147",
+      "Unnamed: 7": "PF00664.19|ABC_membrane:PF00005.23|ABC_tran",
+      "Unnamed: 9": "418",
+      "Unnamed: 10": "29.0390372168284",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "412",
+      "Unnamed: 13": "0.20073177800318792",
+      "Unnamed: 14": "22",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "20",
+      "Unnamed: 17": "2:20",
+      "Unnamed: 18": "TC, TL",
+      "Unnamed: 19": "AC, CY, TE, BP, AT, CB, OB, NE, FU, BI, DT, DP, AP, CH, GP, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 255,
+      "ko_ids": [
+        "K02026"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02026"
+        ]
+      },
+      "Unnamed: 1": "mtlG",
+      "Unnamed: 2": "ABC-type glycerol-3-phosphate transport system, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0395",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K02026",
+      "Unnamed: 7": "PF00528.18|BPD_transp_1",
+      "Unnamed: 9": "27",
+      "Unnamed: 10": "46.4126373626374",
+      "Unnamed: 11": "13",
+      "Unnamed: 12": "14",
+      "Unnamed: 13": "12.79904051172708",
+      "Unnamed: 14": "8",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "3:5",
+      "Unnamed: 18": "DE, TC, TP",
+      "Unnamed: 19": "CF, AP, TT, AT, DT"
+    },
+    {
+      "row_index": 256,
+      "ko_ids": [
+        "K07241"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07241"
+        ]
+      },
+      "Unnamed: 1": "nixA",
+      "Unnamed: 2": "High-affinity nickel permease",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG3376",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K07241",
+      "Unnamed: 7": "PF03824.12|NicO",
+      "Unnamed: 9": "172",
+      "Unnamed: 10": "35.1768746976294",
+      "Unnamed: 11": "13",
+      "Unnamed: 12": "159",
+      "Unnamed: 13": "1.126959541913076",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "4:11",
+      "Unnamed: 18": "TP, MM, SU, TL",
+      "Unnamed: 19": "AC, DP, AP, BP, AT, AQ, GP, EP, CL, BI, DT"
+    },
+    {
+      "row_index": 257,
+      "ko_ids": [
+        "K01992"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01992"
+        ]
+      },
+      "Unnamed: 1": "nodJ",
+      "Unnamed: 2": "ABC-type multidrug transport system, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0842",
+      "Unnamed: 5": "Cellular (V)",
+      "Unnamed: 6": "K01992",
+      "Unnamed: 7": "PF12698.3|ABC2_membrane_3",
+      "Unnamed: 9": "344",
+      "Unnamed: 10": "26.4620588235294",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "340",
+      "Unnamed: 13": "0.16215978928884986",
+      "Unnamed: 14": "22",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "20",
+      "Unnamed: 17": "2:20",
+      "Unnamed: 18": "OA, AR",
+      "Unnamed: 19": "AC, CY, BP, AT, CB, OB, NE, FU, EP, BI, DT, AP, DP, GP, CH, AQ, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 258,
+      "ko_ids": [
+        "K05565"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K05565"
+        ]
+      },
+      "Unnamed: 1": "nuoL",
+      "Unnamed: 2": "NADH:ubiquinone oxidoreductase subunit 5 (chain L)/Multisubunit Na+/H+ antiporter, MnhA subunit",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1009",
+      "Unnamed: 5": "Not declared (CP)",
+      "Unnamed: 6": "K05565",
+      "Unnamed: 7": "PF00662.16|Proton_antipo_N:PF00361.16|Proton_antipo_M:PF13244.2|DUF4040:PF04039.9|MnhB",
+      "Unnamed: 9": "365",
+      "Unnamed: 10": "30.9859061604585",
+      "Unnamed: 11": "16",
+      "Unnamed: 12": "349",
+      "Unnamed: 13": "0.6319120728734551",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "2:14",
+      "Unnamed: 18": "MS, HA",
+      "Unnamed: 19": "DP, AP, BP, CB, AT, PL, CH, OB, GP, CF, BA, CL, BI, DT"
+    },
+    {
+      "row_index": 259,
+      "ko_ids": [
+        "K02034"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02034"
+        ]
+      },
+      "Unnamed: 1": "oppC",
+      "Unnamed: 2": "ABC-type dipeptide/oligopeptide/nickel transport system, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1173",
+      "Unnamed: 5": "Not declared (EP)",
+      "Unnamed: 6": "K02034",
+      "Unnamed: 7": "PF00528.18|BPD_transp_1",
+      "Unnamed: 9": "80",
+      "Unnamed: 10": "38.3971830985916",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "71",
+      "Unnamed: 13": "1.747214631070002",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "3:12",
+      "Unnamed: 18": "MO, MS, MB",
+      "Unnamed: 19": "CY, AP, DP, BP, AT, GP, SP, NE, EP, FU, BI, CL"
+    },
+    {
+      "row_index": 260,
+      "ko_ids": [
+        "K02034"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02034"
+        ]
+      },
+      "Unnamed: 1": "oppC",
+      "Unnamed: 2": "ABC-type dipeptide/oligopeptide/nickel transport system, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1173",
+      "Unnamed: 5": "Not declared (EP)",
+      "Unnamed: 6": "K02034",
+      "Unnamed: 7": "PF12911.3|OppC_N:PF00528.18|BPD_transp_1",
+      "Unnamed: 9": "31",
+      "Unnamed: 10": "31.3828571428571",
+      "Unnamed: 11": "10",
+      "Unnamed: 12": "21",
+      "Unnamed: 13": "6.563610518834399",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "3:4",
+      "Unnamed: 18": "TP, SU, HA",
+      "Unnamed: 19": "CF, AT, CL, OB"
+    },
+    {
+      "row_index": 261,
+      "ko_ids": [
+        "K02031"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02031"
+        ]
+      },
+      "Unnamed: 1": "oppF",
+      "Unnamed: 2": "ABC-type dipeptide/oligopeptide/nickel transport system, ATPase component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0444",
+      "Unnamed: 5": "Not declared (EP)",
+      "Unnamed: 6": "K02031",
+      "Unnamed: 7": "PF00005.23|ABC_tran",
+      "Unnamed: 9": "54",
+      "Unnamed: 10": "35.3686930091185",
+      "Unnamed: 11": "7",
+      "Unnamed: 12": "47",
+      "Unnamed: 13": "2.0528739282311843",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "10",
+      "Unnamed: 17": "3:10",
+      "Unnamed: 18": "MO, MS, MB",
+      "Unnamed: 19": "CY, AP, DP, AT, GP, SP, NE, FU, BI, CL"
+    },
+    {
+      "row_index": 262,
+      "ko_ids": [
+        "K02031"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02031"
+        ]
+      },
+      "Unnamed: 1": "oppF",
+      "Unnamed: 2": "ABC-type dipeptide/oligopeptide/nickel transport system, ATPase component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0444",
+      "Unnamed: 5": "Not declared (EP)",
+      "Unnamed: 6": "K02031",
+      "Unnamed: 7": "PF00005.23|ABC_tran:PF08352.8|oligo_HPY",
+      "Unnamed: 9": "17",
+      "Unnamed: 10": "43.5038461538462",
+      "Unnamed: 11": "4",
+      "Unnamed: 12": "13",
+      "Unnamed: 13": "4.241102181400689",
+      "Unnamed: 14": "4",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "2:2",
+      "Unnamed: 18": "OA, DE",
+      "Unnamed: 19": "TT, AT"
+    },
+    {
+      "row_index": 269,
+      "ko_ids": [
+        "K10716"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K10716"
+        ]
+      },
+      "Unnamed: 1": "trkA",
+      "Unnamed: 2": "Trk K+ transport system, NAD-binding component",
+      "Unnamed: 3": "(NAD)",
+      "Unnamed: 4": "COG0569",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K10716",
+      "Unnamed: 7": "PF07885.12|Ion_trans_2:PF02254.14|TrkA_N",
+      "Unnamed: 9": "44",
+      "Unnamed: 10": "23.7478070175439",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "38",
+      "Unnamed: 13": "2.176355066771406",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "3:3",
+      "Unnamed: 18": "DE, TP, TL",
+      "Unnamed: 19": "DP, CL, BI"
+    },
+    {
+      "row_index": 270,
+      "ko_ids": [
+        "K17315"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K17315"
+        ]
+      },
+      "Unnamed: 1": "ugpB",
+      "Unnamed: 2": "ABC-type glycerol-3-phosphate transport system, periplasmic component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG1653",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K17315",
+      "Unnamed: 7": "PF01547.21|SBP_bac_1",
+      "Unnamed: 9": "184",
+      "Unnamed: 10": "25.720847362514",
+      "Unnamed: 11": "22",
+      "Unnamed: 12": "162",
+      "Unnamed: 13": "1.8718444812972177",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "3:12",
+      "Unnamed: 18": "DE, TC, HA",
+      "Unnamed: 19": "DP, AP, BP, AT, OB, GP, CF, TT, SP, CL, BI, DT"
+    },
+    {
+      "row_index": 271,
+      "ko_ids": [
+        "K02283"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02283"
+        ]
+      },
+      "Unnamed: 1": "VirB11",
+      "Unnamed: 2": "Pilus assembly protein, ATPase of CpaF family",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG4962",
+      "Unnamed: 5": "Not declared (UW)",
+      "Unnamed: 6": "K02283",
+      "Unnamed: 7": "PF00437.16|T2SSE",
+      "Unnamed: 9": "645",
+      "Unnamed: 10": "24.8304271061038",
+      "Unnamed: 11": "19",
+      "Unnamed: 12": "626",
+      "Unnamed: 13": "0.4183515330694769",
+      "Unnamed: 14": "20",
+      "Unnamed: 15": "6",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "6:14",
+      "Unnamed: 18": "DE, TC, MO, MM, MB, AR",
+      "Unnamed: 19": "AC, DP, AP, BP, CB, AT, OB, PL, GP, CF, NE, EP, BI, CL"
+    },
+    {
+      "row_index": 272,
+      "ko_ids": [
+        "K16052"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K16052"
+        ]
+      },
+      "Unnamed: 1": "ybdG",
+      "Unnamed: 2": "Small-conductance mechanosensitive channel",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0668",
+      "Unnamed: 5": "Cellular (M)",
+      "Unnamed: 6": "K16052",
+      "Unnamed: 7": "PF00924.14|MS_channel",
+      "Unnamed: 9": "130",
+      "Unnamed: 10": "26.9552955665025",
+      "Unnamed: 11": "14",
+      "Unnamed: 12": "116",
+      "Unnamed: 13": "1.663535769428718",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "2:14",
+      "Unnamed: 18": "OA, MO",
+      "Unnamed: 19": "CY, AP, DP, BP, OB, CH, GP, AQ, BA, SP, NE, EP, BI, CL"
+    },
+    {
+      "row_index": 275,
+      "ko_ids": [
+        "K02004"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02004"
+        ]
+      },
+      "Unnamed: 1": "ybjZ",
+      "Unnamed: 2": "ABC-type antimicrobial peptide transport system, permease component",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG0577",
+      "Unnamed: 5": "Cellular (V)",
+      "Unnamed: 6": "K02004",
+      "Unnamed: 7": "PF12704.3|MacB_PCD:PF02687.17|FtsX",
+      "Unnamed: 9": "865",
+      "Unnamed: 10": "26.7086791165469",
+      "Unnamed: 11": "104",
+      "Unnamed: 12": "761",
+      "Unnamed: 13": "1.8836958440386764",
+      "Unnamed: 14": "33",
+      "Unnamed: 15": "11",
+      "Unnamed: 16": "22",
+      "Unnamed: 17": "11:22",
+      "Unnamed: 18": "MO, MS, MB, HA, AR, TC, OA, TP, MM, MC, SU",
+      "Unnamed: 19": "AC, CY, BP, CB, AT, OB, NE, EP, FU, BI, DT, AP, DP, CH, AQ, GP, PL, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 276,
+      "ko_ids": [
+        "K06610"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06610"
+        ]
+      },
+      "Unnamed: 1": "yceE",
+      "Unnamed: 2": "Predicted arabinose efflux permease, MFS family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2814",
+      "Unnamed: 5": "Metabolism (G)",
+      "Unnamed: 6": "K06610",
+      "Unnamed: 7": "PF07690.12|MFS_1",
+      "Unnamed: 9": "37",
+      "Unnamed: 10": "29.0456989247312",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "31",
+      "Unnamed: 13": "2.66779008184882",
+      "Unnamed: 14": "8",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "3:5",
+      "Unnamed: 18": "TP, SU, TL",
+      "Unnamed: 19": "BA, AT, CL, BI, GP"
+    },
+    {
+      "row_index": 279,
+      "ko_ids": [
+        "K13894"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K13894"
+        ]
+      },
+      "Unnamed: 1": "yejB",
+      "Unnamed: 2": "ABC-type microcin C transport system, permease component YejB",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG4174",
+      "Unnamed: 5": "Metabolism (Q)",
+      "Unnamed: 6": "K13894",
+      "Unnamed: 7": "PF00528.18|BPD_transp_1",
+      "Unnamed: 9": "278",
+      "Unnamed: 10": "26.2388480392157",
+      "Unnamed: 11": "6",
+      "Unnamed: 12": "272",
+      "Unnamed: 13": "0.3040496049165935",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "4:11",
+      "Unnamed: 18": "MC, SU, HA, TL",
+      "Unnamed: 19": "CY, DP, AP, BP, PL, OB, GP, TT, SP, EP, CL"
+    },
+    {
+      "row_index": 280,
+      "ko_ids": [
+        "K07301"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07301"
+        ]
+      },
+      "Unnamed: 1": "yrbG",
+      "Unnamed: 2": "Ca2+/Na+ antiporter",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0530",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K07301",
+      "Unnamed: 7": "PF01699.20|Na_Ca_ex:PF01699.20|Na_Ca_ex",
+      "Unnamed: 9": "42",
+      "Unnamed: 10": "34.3916099773243",
+      "Unnamed: 11": "21",
+      "Unnamed: 12": "21",
+      "Unnamed: 13": "13.78358208955224",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "7",
+      "Unnamed: 17": "2:7",
+      "Unnamed: 18": "HA, AR",
+      "Unnamed: 19": "CF, AP, DP, BP, AT, GP, OB"
+    },
+    {
+      "row_index": 281,
+      "ko_ids": [
+        "K01008"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01008"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Others",
+      "Unnamed: 1": "selD",
+      "Unnamed: 2": "Selenophosphate synthase",
+      "Unnamed: 3": "(ATP, Sec)",
+      "Unnamed: 4": "COG0709",
+      "Unnamed: 5": "Metabolism (E)",
+      "Unnamed: 6": "K01008",
+      "Unnamed: 7": "PF00586.20|AIRS:PF02769.18|AIRS_C",
+      "Unnamed: 9": "415",
+      "Unnamed: 10": "29.1961936747831",
+      "Unnamed: 11": "18",
+      "Unnamed: 12": "397",
+      "Unnamed: 13": "0.6249483063273056",
+      "Unnamed: 14": "22",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "18",
+      "Unnamed: 17": "4:18",
+      "Unnamed: 18": "TC, MO, MM, HA",
+      "Unnamed: 19": "AC, CY, BP, AT, OB, NE, FU, EP, BI, DP, AP, PL, GP, AQ, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 282,
+      "ko_ids": [
+        "K06167"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06167"
+        ]
+      },
+      "Unnamed: 1": "phnP",
+      "Unnamed: 2": "Phosphoribosyl 1,2-cyclic phosphodiesterase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1235",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K06167",
+      "Unnamed: 7": "PF12706.3|Lactamase_B_2",
+      "Unnamed: 9": "320",
+      "Unnamed: 10": "25.5950915254238",
+      "Unnamed: 11": "25",
+      "Unnamed: 12": "295",
+      "Unnamed: 13": "1.1681001770806982",
+      "Unnamed: 14": "20",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "5:15",
+      "Unnamed: 18": "TC, MC, MM, MS, HA",
+      "Unnamed: 19": "AC, DP, AP, BP, CB, OB, GP, PL, CH, CF, BA, SP, BI, CL, DT"
+    },
+    {
+      "row_index": 283,
+      "ko_ids": [
+        "K13993"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K13993"
+        ]
+      },
+      "Unnamed: 1": "cotM",
+      "Unnamed: 2": "Molecular chaperone IbpA, HSP20 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0071",
+      "Unnamed: 5": "Cellular (O)",
+      "Unnamed: 6": "K13993",
+      "Unnamed: 7": "PF00011.17|HSP20",
+      "Unnamed: 9": "91",
+      "Unnamed: 10": "24.1151761517615",
+      "Unnamed: 11": "82",
+      "Unnamed: 12": "9",
+      "Unnamed: 13": "125.58374792703151",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "10",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "10:5",
+      "Unnamed: 18": "DE, MS, HA, TL, AR, OA, TP, MC, MM, SU",
+      "Unnamed: 19": "AP, DP, CB, CL, GP"
+    },
+    {
+      "row_index": 284,
+      "ko_ids": [
+        "K07123"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07123"
+        ]
+      },
+      "Unnamed: 1": "h16_A1953",
+      "Unnamed: 2": "Selenophosphate synthetase-related protein",
+      "Unnamed: 3": "(ATP)",
+      "Unnamed: 4": "COG2144",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K07123",
+      "Unnamed: 7": "PF00586.20|AIRS:PF02769.18|AIRS_C",
+      "Unnamed: 9": "80",
+      "Unnamed: 10": "31.3096875",
+      "Unnamed: 11": "40",
+      "Unnamed: 12": "40",
+      "Unnamed: 13": "13.783582089552237",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "6",
+      "Unnamed: 17": "7:6",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "CY, DP, AP, BP, AT, GP"
+    },
+    {
+      "row_index": 293,
+      "ko_ids": [
+        "K01163"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K01163"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "Uncharacterized protein",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG4866",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K01163",
+      "Unnamed: 7": "PF09924.5|DUF2156",
+      "Unnamed: 9": "134",
+      "Unnamed: 10": "26.2140428677015",
+      "Unnamed: 11": "11",
+      "Unnamed: 12": "123",
+      "Unnamed: 13": "1.2326780730493871",
+      "Unnamed: 14": "14",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "3:11",
+      "Unnamed: 18": "MC, MM, MS",
+      "Unnamed: 19": "DP, BP, AT, OB, CH, BA, NE, SP, EP, FU, CL"
+    },
+    {
+      "row_index": 296,
+      "ko_ids": [
+        "K09003"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K09003"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "Uncharacterized protein",
+      "Unnamed: 4": "COG1415",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K09003",
+      "Unnamed: 7": "PF05559.7|DUF763",
+      "Unnamed: 9": "107",
+      "Unnamed: 10": "33.3281746031747",
+      "Unnamed: 11": "63",
+      "Unnamed: 12": "44",
+      "Unnamed: 13": "19.735583446404345",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "9",
+      "Unnamed: 16": "9",
+      "Unnamed: 17": "9:9",
+      "Unnamed: 18": "DE, MS, MB, TL, AR, OA, TC, TP, SU",
+      "Unnamed: 19": "AC, DP, AP, BP, OB, GP, BA, SP, CL"
+    },
+    {
+      "row_index": 297,
+      "ko_ids": [
+        "K09740"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K09740"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "Uncharacterized protein, UPF0280 family, ApbE superfamily",
+      "Unnamed: 3": "(FAD/FMN)",
+      "Unnamed: 4": "COG2122",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K09740",
+      "Unnamed: 7": "PF02424.11|ApbE",
+      "Unnamed: 9": "96",
+      "Unnamed: 10": "30.4869047619048",
+      "Unnamed: 11": "42",
+      "Unnamed: 12": "54",
+      "Unnamed: 13": "10.72056384742952",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "7",
+      "Unnamed: 16": "8",
+      "Unnamed: 17": "7:8",
+      "Unnamed: 18": "TC, MO, MC, MM, MS, MB, AR",
+      "Unnamed: 19": "DP, AQ, OB, CF, TT, BA, SP, CL"
+    },
+    {
+      "row_index": 313,
+      "ko_ids": [
+        "K09130"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K09130"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "Uncharacterized protein, UPF0128 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1851",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K09130",
+      "Unnamed: 7": "PF03673.9|UPF0128",
+      "Unnamed: 9": "19",
+      "Unnamed: 10": "38.895",
+      "Unnamed: 11": "15",
+      "Unnamed: 12": "4",
+      "Unnamed: 13": "51.68843283582089",
+      "Unnamed: 14": "4",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "2:2",
+      "Unnamed: 18": "TC, MO",
+      "Unnamed: 19": "EP, AQ"
+    },
+    {
+      "row_index": 320,
+      "ko_ids": [
+        "K07068"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07068"
+        ]
+      },
+      "Unnamed: 1": "bbsA",
+      "Unnamed: 2": "Uncharacterized OB-fold protein, contains Zn-ribbon domain",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1545",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K07068",
+      "Unnamed: 7": "PF12172.4|DUF35_N:PF01796.13|OB_aCoA_assoc",
+      "Unnamed: 9": "22",
+      "Unnamed: 10": "25.1470588235294",
+      "Unnamed: 11": "17",
+      "Unnamed: 12": "5",
+      "Unnamed: 13": "46.86417910447761",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "3",
+      "Unnamed: 17": "4:3",
+      "Unnamed: 18": "DE, TP, SU, AR",
+      "Unnamed: 19": "DP, BP, AT"
+    },
+    {
+      "row_index": 321,
+      "ko_ids": [
+        "K07013"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07013"
+        ]
+      },
+      "Unnamed: 1": "bchJ",
+      "Unnamed: 2": "Predicted hydrocarbon binding protein, contains 4VR domain",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1719",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K07013",
+      "Unnamed: 7": "PF10702.5|DUF2507:PF02830.14|V4R",
+      "Unnamed: 9": "18",
+      "Unnamed: 10": "27.1321428571429",
+      "Unnamed: 11": "14",
+      "Unnamed: 12": "4",
+      "Unnamed: 13": "48.242537313432834",
+      "Unnamed: 14": "5",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "2",
+      "Unnamed: 17": "3:2",
+      "Unnamed: 18": "TC, MO, MB",
+      "Unnamed: 19": "GP, AQ"
+    },
+    {
+      "row_index": 325,
+      "ko_ids": [
+        "K07081"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07081"
+        ]
+      },
+      "Unnamed: 1": "mqnA",
+      "Unnamed: 2": "Predicted periplasmic solute-binding protein",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1427",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K07081",
+      "Unnamed: 7": "PF02621.10|VitK2_biosynth",
+      "Unnamed: 9": "147",
+      "Unnamed: 10": "25.4242253521127",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "142",
+      "Unnamed: 13": "0.485337397519445",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "13",
+      "Unnamed: 17": "2:13",
+      "Unnamed: 18": "OA, AR",
+      "Unnamed: 19": "AC, DP, BP, AT, OB, PL, AQ, CF, BA, NE, BI, CL, DT"
+    },
+    {
+      "row_index": 326,
+      "ko_ids": [
+        "K07083"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07083"
+        ]
+      },
+      "Unnamed: 1": "mqnD",
+      "Unnamed: 2": "Predicted periplasmic solute-binding protein",
+      "Unnamed: 4": "COG2107",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K07083",
+      "Unnamed: 7": "PF02621.10|VitK2_biosynth",
+      "Unnamed: 9": "195",
+      "Unnamed: 10": "33.7965621840242",
+      "Unnamed: 11": "23",
+      "Unnamed: 12": "172",
+      "Unnamed: 13": "1.843153418951753",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "5",
+      "Unnamed: 16": "13",
+      "Unnamed: 17": "5:13",
+      "Unnamed: 18": "OA, DE, TP, TL, AR",
+      "Unnamed: 19": "AC, DP, AT, OB, PL, AQ, CH, BA, SP, EP, CL, BI, DT"
+    },
+    {
+      "row_index": 327,
+      "ko_ids": [
+        "K09118"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K09118"
+        ]
+      },
+      "Unnamed: 1": "norM2",
+      "Unnamed: 2": "Uncharacterized membrane protein, UPF0182 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1615",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K09118",
+      "Unnamed: 7": "PF03699.9|UPF0182",
+      "Unnamed: 9": "263",
+      "Unnamed: 10": "31.3403557312254",
+      "Unnamed: 11": "10",
+      "Unnamed: 12": "253",
+      "Unnamed: 13": "0.5448056161878354",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "13",
+      "Unnamed: 17": "3:13",
+      "Unnamed: 18": "MM, MS, AR",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, AT, OB, GP, CF, BA, EP, BI, CL"
+    },
+    {
+      "row_index": 328,
+      "ko_ids": [
+        "K07045"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07045"
+        ]
+      },
+      "Unnamed: 1": "Os10g0456500",
+      "Unnamed: 2": "Predicted metal-dependent hydrolase, TIM-barrel fold",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2159",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K07045",
+      "Unnamed: 7": "PF04909.10|Amidohydro_2",
+      "Unnamed: 9": "51",
+      "Unnamed: 10": "39.2724867724868",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "42",
+      "Unnamed: 13": "2.95362473347548",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "6",
+      "Unnamed: 17": "3:6",
+      "Unnamed: 18": "DE, SU, HA",
+      "Unnamed: 19": "CF, DP, AP, BP, AT, CL"
+    },
+    {
+      "row_index": 330,
+      "ko_ids": [
+        "K03592"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K03592"
+        ]
+      },
+      "Unnamed: 1": "pmbA",
+      "Unnamed: 2": "Predicted Zn-dependent protease or its inactivated homolog",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0312",
+      "Unnamed: 5": "Poorly characterised (R)",
+      "Unnamed: 6": "K03592",
+      "Unnamed: 7": "PF01523.12|PmbA_TldD",
+      "Unnamed: 9": "442",
+      "Unnamed: 10": "24.5464203233256",
+      "Unnamed: 11": "9",
+      "Unnamed: 12": "433",
+      "Unnamed: 13": "0.2864947778428872",
+      "Unnamed: 14": "18",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "3:15",
+      "Unnamed: 18": "DE, MC, MM",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, AT, AQ, OB, GP, TT, BA, SP, BI, CL, DT"
+    },
+    {
+      "row_index": 338,
+      "ko_ids": [
+        "K07090"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07090"
+        ]
+      },
+      "Unnamed: 1": "yfcA",
+      "Unnamed: 2": "Uncharacterized membrane protein YfcA",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0730",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K07090",
+      "Unnamed: 7": "PF01925.15|TauE",
+      "Unnamed: 9": "160",
+      "Unnamed: 10": "30.3045149481391",
+      "Unnamed: 11": "11",
+      "Unnamed: 12": "149",
+      "Unnamed: 13": "1.01757988580587",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "10",
+      "Unnamed: 17": "3:10",
+      "Unnamed: 18": "TC, MO, AR",
+      "Unnamed: 19": "CY, AP, BP, AT, OB, AQ, GP, BA, BI, CL"
+    },
+    {
+      "row_index": 339,
+      "ko_ids": [
+        "K07090"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K07090"
+        ]
+      },
+      "Unnamed: 1": "yfcA",
+      "Unnamed: 2": "Uncharacterized membrane protein YfcA",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG0730",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K07090",
+      "Unnamed: 7": "PF01925.15|TauE",
+      "Unnamed: 9": "37",
+      "Unnamed: 10": "35.655625",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "32",
+      "Unnamed: 13": "2.153684701492537",
+      "Unnamed: 14": "6",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "4",
+      "Unnamed: 17": "2:4",
+      "Unnamed: 18": "TP, AR",
+      "Unnamed: 19": "DP, AT, CL, OB"
+    },
+    {
+      "row_index": 340,
+      "ko_ids": [
+        "K06889"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06889"
+        ]
+      },
+      "Unnamed: 1": "yfhR",
+      "Unnamed: 2": "Fermentation-respiration switch protein FrsA, has esterase activity, DUF1100 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1073",
+      "Unnamed: 5": "Cellular (T)",
+      "Unnamed: 6": "K06889",
+      "Unnamed: 7": "PF12695.3|Abhydrolase_5",
+      "Unnamed: 9": "236",
+      "Unnamed: 10": "24.190088638195",
+      "Unnamed: 11": "17",
+      "Unnamed: 12": "219",
+      "Unnamed: 13": "1.069958427042868",
+      "Unnamed: 14": "19",
+      "Unnamed: 15": "4",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "4:15",
+      "Unnamed: 18": "DE, TC, TP, TL",
+      "Unnamed: 19": "CY, AC, DP, TE, AT, GP, OB, CF, TT, BA, NE, SP, BI, CL, DT"
+    },
+    {
+      "row_index": 341,
+      "ko_ids": [
+        "K06889"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K06889"
+        ]
+      },
+      "Unnamed: 1": "yfhR",
+      "Unnamed: 2": "Fermentation-respiration switch protein FrsA, has esterase activity, DUF1100 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG1073",
+      "Unnamed: 5": "Cellular (T)",
+      "Unnamed: 6": "K06889",
+      "Unnamed: 7": "PF12695.3|Abhydrolase_5",
+      "Unnamed: 9": "274",
+      "Unnamed: 10": "37.3856505576208",
+      "Unnamed: 11": "5",
+      "Unnamed: 12": "269",
+      "Unnamed: 13": "0.2562004105864728",
+      "Unnamed: 14": "17",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "15",
+      "Unnamed: 17": "2:15",
+      "Unnamed: 18": "MO, MS",
+      "Unnamed: 19": "CY, AC, AP, DP, BP, AT, OB, GP, BA, NE, SP, FU, EP, CL, BI"
+    },
+    {
+      "row_index": 344,
+      "ko_ids": [
+        "K00389"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00389"
+        ]
+      },
+      "Unnamed: 1": "yidH",
+      "Unnamed: 2": "Uncharacterized membrane protein YidH, DUF202 family",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG2149",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K00389",
+      "Unnamed: 7": "PF02656.11|DUF202",
+      "Unnamed: 9": "23",
+      "Unnamed: 10": "28.7108333333333",
+      "Unnamed: 11": "8",
+      "Unnamed: 12": "15",
+      "Unnamed: 13": "7.351243781094526",
+      "Unnamed: 14": "7",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "5",
+      "Unnamed: 17": "2:5",
+      "Unnamed: 18": "SU, TL",
+      "Unnamed: 19": "AC, BA, CL, CH, OB"
+    },
+    {
+      "row_index": 345,
+      "ko_ids": [
+        "K08676"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K08676"
+        ]
+      },
+      "Unnamed: 1": "yidR",
+      "Unnamed: 2": "Uncharacterized N-terminal domain of tricorn protease",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG4946",
+      "Unnamed: 5": "Poorly characterised (S)",
+      "Unnamed: 6": "K08676",
+      "Unnamed: 7": "PF07676.8|PD40:PF14684.2|Tricorn_C1:PF14685.2|Tricorn_PDZ:PF03572.14|Peptidase_S41",
+      "Unnamed: 9": "97",
+      "Unnamed: 10": "28.7636274509804",
+      "Unnamed: 11": "12",
+      "Unnamed: 12": "85",
+      "Unnamed: 13": "1.9459174714661982",
+      "Unnamed: 14": "15",
+      "Unnamed: 15": "3",
+      "Unnamed: 16": "12",
+      "Unnamed: 17": "3:12",
+      "Unnamed: 18": "TP, SU, TL",
+      "Unnamed: 19": "AC, DP, AP, CB, AT, PL, OB, GP, CF, TT, BA, CL"
+    },
+    {
+      "row_index": 349,
+      "ko_ids": [
+        "K02274"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K02274"
+        ]
+      },
+      "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": "Oxygen",
+      "Unnamed: 1": "ctaD",
+      "Unnamed: 2": "Heme/copper-type cytochrome/quinol oxidase, subunit 1",
+      "Unnamed: 3": "(Cu, heme [x2])",
+      "Unnamed: 4": "COG0843",
+      "Unnamed: 5": "Metabolism (C)",
+      "Unnamed: 6": "K02274",
+      "Unnamed: 7": "PF00115.16|COX1",
+      "Unnamed: 9": "1144",
+      "Unnamed: 10": "33.233087797619",
+      "Unnamed: 11": "24",
+      "Unnamed: 12": "1120",
+      "Unnamed: 13": "0.29536247334754795",
+      "Unnamed: 14": "20",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "18",
+      "Unnamed: 17": "2:18",
+      "Unnamed: 18": "OA, HA",
+      "Unnamed: 19": "AC, CY, BP, CB, AT, OB, BI, DT, AP, DP, GP, AQ, PL, CH, CF, BA, SP, CL"
+    },
+    {
+      "row_index": 350,
+      "ko_ids": [
+        "K04565"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K04565"
+        ]
+      },
+      "Unnamed: 1": "sodC",
+      "Unnamed: 2": "Cu/Zn superoxide dismutase",
+      "Unnamed: 3": "(Cu)",
+      "Unnamed: 4": "COG2032",
+      "Unnamed: 5": "Metabolism (P)",
+      "Unnamed: 6": "K04565",
+      "Unnamed: 7": "PF00080.16|Sod_Cu",
+      "Unnamed: 9": "421",
+      "Unnamed: 10": "32.2028708133971",
+      "Unnamed: 11": "3",
+      "Unnamed: 12": "418",
+      "Unnamed: 13": "0.09892523030779118",
+      "Unnamed: 14": "16",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "14",
+      "Unnamed: 17": "2:14",
+      "Unnamed: 18": "MC, MS",
+      "Unnamed: 19": "AC, CY, DP, AP, BP, AT, CH, AQ, GP, BA, EP, CL, BI, DT"
+    },
+    {
+      "row_index": 352,
+      "ko_ids": [
+        "K00451"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K00451"
+        ]
+      },
+      "Unnamed: 1": "hmgA",
+      "Unnamed: 2": "Homogentisate 1,2-dioxygenase",
+      "Unnamed: 3": "-",
+      "Unnamed: 4": "COG3508",
+      "Unnamed: 5": "Metabolism (Q)",
+      "Unnamed: 6": "K00451",
+      "Unnamed: 7": "PF04209.9|HgmA",
+      "Unnamed: 9": "156",
+      "Unnamed: 10": "35.0904139433551",
+      "Unnamed: 11": "3",
+      "Unnamed: 12": "153",
+      "Unnamed: 13": "0.27026631548141644",
+      "Unnamed: 14": "13",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "11",
+      "Unnamed: 17": "2:11",
+      "Unnamed: 18": "SU, TL",
+      "Unnamed: 19": "AC, CY, AP, DP, BP, AT, OB, GP, CF, BA, BI"
+    },
+    {
+      "row_index": 353,
+      "ko_ids": [
+        "K15746"
+      ],
+      "sources": {
+        "Unnamed: 6": [
+          "K15746"
+        ]
+      },
+      "Unnamed: 1": "-",
+      "Unnamed: 2": "hypothetical protein ",
+      "Unnamed: 3": "(NAD)",
+      "Unnamed: 4": "-",
+      "Unnamed: 5": "Not declared",
+      "Unnamed: 6": "K15746",
+      "Unnamed: 7": "PF04116.9|FA_hydroxylase",
+      "Unnamed: 9": "65",
+      "Unnamed: 10": "31.6070175438597",
+      "Unnamed: 11": "8",
+      "Unnamed: 12": "57",
+      "Unnamed: 13": "1.9345378371301385",
+      "Unnamed: 14": "9",
+      "Unnamed: 15": "2",
+      "Unnamed: 16": "7",
+      "Unnamed: 17": "2:7",
+      "Unnamed: 18": "SU, TL",
+      "Unnamed: 19": "DP, AP, BP, BA, SP, AT, GP"
+    }
+  ]
+}

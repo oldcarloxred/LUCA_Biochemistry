@@ -1,0 +1,1507 @@
+{
+  "started": "2025-11-25T11:16:03.761594",
+  "last_updated": "2025-11-26T20:05:47.737286",
+  "completed_kos": [
+    "K00096",
+    "K00140",
+    "K00194",
+    "K00197",
+    "K00200",
+    "K00202",
+    "K00215",
+    "K00320",
+    "K00338",
+    "K00384",
+    "K00389",
+    "K00451",
+    "K00527",
+    "K00672",
+    "K00694",
+    "K00758",
+    "K00759",
+    "K00762",
+    "K00806",
+    "K00852",
+    "K00928",
+    "K00948",
+    "K00965",
+    "K01008",
+    "K01163",
+    "K01179",
+    "K01191",
+    "K01256",
+    "K01297",
+    "K01322",
+    "K01338",
+    "K01409",
+    "K01482",
+    "K01494",
+    "K01499",
+    "K01572",
+    "K01744",
+    "K01803",
+    "K01814",
+    "K01823",
+    "K01870",
+    "K01872",
+    "K01880",
+    "K01881",
+    "K01886",
+    "K01889",
+    "K01890",
+    "K01895",
+    "K01907",
+    "K01912",
+    "K01915",
+    "K01933",
+    "K01992",
+    "K02004",
+    "K02007",
+    "K02008",
+    "K02009",
+    "K02013",
+    "K02015",
+    "K02016",
+    "K02026",
+    "K02031",
+    "K02032",
+    "K02033",
+    "K02034",
+    "K02123",
+    "K02194",
+    "K02274",
+    "K02283",
+    "K02304",
+    "K02346",
+    "K02355",
+    "K02358",
+    "K02434",
+    "K02492",
+    "K02533",
+    "K02591",
+    "K02863",
+    "K02867",
+    "K02874",
+    "K02886",
+    "K02931",
+    "K02946",
+    "K02948",
+    "K02988",
+    "K02994",
+    "K02996",
+    "K03106",
+    "K03110",
+    "K03118",
+    "K03170",
+    "K03177",
+    "K03215",
+    "K03399",
+    "K03407",
+    "K03500",
+    "K03531",
+    "K03551",
+    "K03592",
+    "K03594",
+    "K03609",
+    "K03637",
+    "K03639",
+    "K03654",
+    "K03665",
+    "K03671",
+    "K03719",
+    "K03724",
+    "K03733",
+    "K03738",
+    "K03789",
+    "K03795",
+    "K04037",
+    "K04565",
+    "K04652",
+    "K04656",
+    "K05521",
+    "K05560",
+    "K05565",
+    "K05566",
+    "K05827",
+    "K05947",
+    "K06147",
+    "K06167",
+    "K06173",
+    "K06282",
+    "K06610",
+    "K06859",
+    "K06873",
+    "K06889",
+    "K06927",
+    "K06942",
+    "K06944",
+    "K06949",
+    "K06969",
+    "K06988",
+    "K07005",
+    "K07013",
+    "K07016",
+    "K07045",
+    "K07068",
+    "K07079",
+    "K07081",
+    "K07083",
+    "K07088",
+    "K07090",
+    "K07107",
+    "K07114",
+    "K07123",
+    "K07241",
+    "K07301",
+    "K07406",
+    "K07468",
+    "K07503",
+    "K07559",
+    "K07577",
+    "K07739",
+    "K07743",
+    "K08177",
+    "K08355",
+    "K08356",
+    "K08357",
+    "K08676",
+    "K09003",
+    "K09118",
+    "K09120",
+    "K09130",
+    "K09136",
+    "K09740",
+    "K10716",
+    "K10843",
+    "K11179",
+    "K11212",
+    "K13275",
+    "K13894",
+    "K13993",
+    "K14170",
+    "K14540",
+    "K15746",
+    "K15770",
+    "K16052",
+    "K16785",
+    "K16877",
+    "K17103",
+    "K17104",
+    "K17218",
+    "K17315"
+  ],
+  "failed_kos": [],
+  "total_sequences": 1302200,
+  "total_genes": 1302200,
+  "stats": {
+    "K00096": {
+      "ko_id": "K00096",
+      "genes_found": 1479,
+      "sequences_downloaded": 1479,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00096.fasta"
+    },
+    "K00140": {
+      "ko_id": "K00140",
+      "genes_found": 8785,
+      "sequences_downloaded": 8785,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00140.fasta"
+    },
+    "K00194": {
+      "ko_id": "K00194",
+      "genes_found": 285,
+      "sequences_downloaded": 285,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00194.fasta"
+    },
+    "K00197": {
+      "ko_id": "K00197",
+      "genes_found": 306,
+      "sequences_downloaded": 306,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00197.fasta"
+    },
+    "K00200": {
+      "ko_id": "K00200",
+      "genes_found": 528,
+      "sequences_downloaded": 528,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00200.fasta"
+    },
+    "K00202": {
+      "ko_id": "K00202",
+      "genes_found": 509,
+      "sequences_downloaded": 509,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00202.fasta"
+    },
+    "K00215": {
+      "ko_id": "K00215",
+      "genes_found": 9968,
+      "sequences_downloaded": 9968,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00215.fasta"
+    },
+    "K00320": {
+      "ko_id": "K00320",
+      "genes_found": 732,
+      "sequences_downloaded": 732,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00320.fasta"
+    },
+    "K00338": {
+      "ko_id": "K00338",
+      "genes_found": 6769,
+      "sequences_downloaded": 6769,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00338.fasta"
+    },
+    "K00384": {
+      "ko_id": "K00384",
+      "genes_found": 16758,
+      "sequences_downloaded": 16758,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00384.fasta"
+    },
+    "K00389": {
+      "ko_id": "K00389",
+      "genes_found": 2669,
+      "sequences_downloaded": 2669,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00389.fasta"
+    },
+    "K00451": {
+      "ko_id": "K00451",
+      "genes_found": 4625,
+      "sequences_downloaded": 4625,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00451.fasta"
+    },
+    "K00527": {
+      "ko_id": "K00527",
+      "genes_found": 122,
+      "sequences_downloaded": 122,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00527.fasta"
+    },
+    "K00672": {
+      "ko_id": "K00672",
+      "genes_found": 505,
+      "sequences_downloaded": 505,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00672.fasta"
+    },
+    "K00694": {
+      "ko_id": "K00694",
+      "genes_found": 1425,
+      "sequences_downloaded": 1425,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00694.fasta"
+    },
+    "K00758": {
+      "ko_id": "K00758",
+      "genes_found": 3891,
+      "sequences_downloaded": 3891,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00758.fasta"
+    },
+    "K00759": {
+      "ko_id": "K00759",
+      "genes_found": 10333,
+      "sequences_downloaded": 10333,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00759.fasta"
+    },
+    "K00762": {
+      "ko_id": "K00762",
+      "genes_found": 9757,
+      "sequences_downloaded": 9757,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00762.fasta"
+    },
+    "K00806": {
+      "ko_id": "K00806",
+      "genes_found": 9483,
+      "sequences_downloaded": 9483,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00806.fasta"
+    },
+    "K00852": {
+      "ko_id": "K00852",
+      "genes_found": 9399,
+      "sequences_downloaded": 9399,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00852.fasta"
+    },
+    "K00928": {
+      "ko_id": "K00928",
+      "genes_found": 12338,
+      "sequences_downloaded": 12338,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00928.fasta"
+    },
+    "K00948": {
+      "ko_id": "K00948",
+      "genes_found": 14953,
+      "sequences_downloaded": 14953,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00948.fasta"
+    },
+    "K00965": {
+      "ko_id": "K00965",
+      "genes_found": 5596,
+      "sequences_downloaded": 5596,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K00965.fasta"
+    },
+    "K01008": {
+      "ko_id": "K01008",
+      "genes_found": 4877,
+      "sequences_downloaded": 4877,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01008.fasta"
+    },
+    "K01163": {
+      "ko_id": "K01163",
+      "genes_found": 764,
+      "sequences_downloaded": 764,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01163.fasta"
+    },
+    "K01179": {
+      "ko_id": "K01179",
+      "genes_found": 10656,
+      "sequences_downloaded": 10656,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01179.fasta"
+    },
+    "K01191": {
+      "ko_id": "K01191",
+      "genes_found": 4121,
+      "sequences_downloaded": 4121,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01191.fasta"
+    },
+    "K01256": {
+      "ko_id": "K01256",
+      "genes_found": 7986,
+      "sequences_downloaded": 7986,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01256.fasta"
+    },
+    "K01297": {
+      "ko_id": "K01297",
+      "genes_found": 3906,
+      "sequences_downloaded": 3906,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01297.fasta"
+    },
+    "K01322": {
+      "ko_id": "K01322",
+      "genes_found": 5157,
+      "sequences_downloaded": 5157,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01322.fasta"
+    },
+    "K01338": {
+      "ko_id": "K01338",
+      "genes_found": 10682,
+      "sequences_downloaded": 10682,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01338.fasta"
+    },
+    "K01409": {
+      "ko_id": "K01409",
+      "genes_found": 2708,
+      "sequences_downloaded": 2708,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01409.fasta"
+    },
+    "K01482": {
+      "ko_id": "K01482",
+      "genes_found": 2062,
+      "sequences_downloaded": 2062,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01482.fasta"
+    },
+    "K01494": {
+      "ko_id": "K01494",
+      "genes_found": 7058,
+      "sequences_downloaded": 7058,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01494.fasta"
+    },
+    "K01499": {
+      "ko_id": "K01499",
+      "genes_found": 558,
+      "sequences_downloaded": 558,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01499.fasta"
+    },
+    "K01572": {
+      "ko_id": "K01572",
+      "genes_found": 0,
+      "sequences_downloaded": 0,
+      "errors": 0,
+      "file_path": null
+    },
+    "K01744": {
+      "ko_id": "K01744",
+      "genes_found": 4592,
+      "sequences_downloaded": 4592,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01744.fasta"
+    },
+    "K01803": {
+      "ko_id": "K01803",
+      "genes_found": 12610,
+      "sequences_downloaded": 12610,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01803.fasta"
+    },
+    "K01814": {
+      "ko_id": "K01814",
+      "genes_found": 7727,
+      "sequences_downloaded": 7727,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01814.fasta"
+    },
+    "K01823": {
+      "ko_id": "K01823",
+      "genes_found": 6563,
+      "sequences_downloaded": 6563,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01823.fasta"
+    },
+    "K01870": {
+      "ko_id": "K01870",
+      "genes_found": 12701,
+      "sequences_downloaded": 12701,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01870.fasta"
+    },
+    "K01872": {
+      "ko_id": "K01872",
+      "genes_found": 13642,
+      "sequences_downloaded": 13642,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01872.fasta"
+    },
+    "K01880": {
+      "ko_id": "K01880",
+      "genes_found": 5520,
+      "sequences_downloaded": 5520,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01880.fasta"
+    },
+    "K01881": {
+      "ko_id": "K01881",
+      "genes_found": 12326,
+      "sequences_downloaded": 12326,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01881.fasta"
+    },
+    "K01886": {
+      "ko_id": "K01886",
+      "genes_found": 5834,
+      "sequences_downloaded": 5834,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01886.fasta"
+    },
+    "K01889": {
+      "ko_id": "K01889",
+      "genes_found": 12676,
+      "sequences_downloaded": 12676,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01889.fasta"
+    },
+    "K01890": {
+      "ko_id": "K01890",
+      "genes_found": 11228,
+      "sequences_downloaded": 11228,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01890.fasta"
+    },
+    "K01895": {
+      "ko_id": "K01895",
+      "genes_found": 15827,
+      "sequences_downloaded": 15827,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01895.fasta"
+    },
+    "K01907": {
+      "ko_id": "K01907",
+      "genes_found": 3244,
+      "sequences_downloaded": 3244,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01907.fasta"
+    },
+    "K01912": {
+      "ko_id": "K01912",
+      "genes_found": 4006,
+      "sequences_downloaded": 4006,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01912.fasta"
+    },
+    "K01915": {
+      "ko_id": "K01915",
+      "genes_found": 23555,
+      "sequences_downloaded": 23555,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01915.fasta"
+    },
+    "K01933": {
+      "ko_id": "K01933",
+      "genes_found": 9383,
+      "sequences_downloaded": 9383,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01933.fasta"
+    },
+    "K01992": {
+      "ko_id": "K01992",
+      "genes_found": 46738,
+      "sequences_downloaded": 46738,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K01992.fasta"
+    },
+    "K02004": {
+      "ko_id": "K02004",
+      "genes_found": 36844,
+      "sequences_downloaded": 36844,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02004.fasta"
+    },
+    "K02007": {
+      "ko_id": "K02007",
+      "genes_found": 2882,
+      "sequences_downloaded": 2882,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02007.fasta"
+    },
+    "K02008": {
+      "ko_id": "K02008",
+      "genes_found": 2753,
+      "sequences_downloaded": 2753,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02008.fasta"
+    },
+    "K02009": {
+      "ko_id": "K02009",
+      "genes_found": 1622,
+      "sequences_downloaded": 1622,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02009.fasta"
+    },
+    "K02013": {
+      "ko_id": "K02013",
+      "genes_found": 12113,
+      "sequences_downloaded": 12113,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02013.fasta"
+    },
+    "K02015": {
+      "ko_id": "K02015",
+      "genes_found": 10304,
+      "sequences_downloaded": 10304,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02015.fasta"
+    },
+    "K02016": {
+      "ko_id": "K02016",
+      "genes_found": 13702,
+      "sequences_downloaded": 13702,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02016.fasta"
+    },
+    "K02026": {
+      "ko_id": "K02026",
+      "genes_found": 19043,
+      "sequences_downloaded": 19043,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02026.fasta"
+    },
+    "K02031": {
+      "ko_id": "K02031",
+      "genes_found": 27473,
+      "sequences_downloaded": 27473,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02031.fasta"
+    },
+    "K02032": {
+      "ko_id": "K02032",
+      "genes_found": 24224,
+      "sequences_downloaded": 24224,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02032.fasta"
+    },
+    "K02033": {
+      "ko_id": "K02033",
+      "genes_found": 29378,
+      "sequences_downloaded": 29378,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02033.fasta"
+    },
+    "K02034": {
+      "ko_id": "K02034",
+      "genes_found": 29442,
+      "sequences_downloaded": 29442,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02034.fasta"
+    },
+    "K02123": {
+      "ko_id": "K02123",
+      "genes_found": 1583,
+      "sequences_downloaded": 1583,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02123.fasta"
+    },
+    "K02194": {
+      "ko_id": "K02194",
+      "genes_found": 3693,
+      "sequences_downloaded": 3693,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02194.fasta"
+    },
+    "K02274": {
+      "ko_id": "K02274",
+      "genes_found": 8638,
+      "sequences_downloaded": 8638,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02274.fasta"
+    },
+    "K02283": {
+      "ko_id": "K02283",
+      "genes_found": 6677,
+      "sequences_downloaded": 6677,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02283.fasta"
+    },
+    "K02304": {
+      "ko_id": "K02304",
+      "genes_found": 187,
+      "sequences_downloaded": 187,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02304.fasta"
+    },
+    "K02346": {
+      "ko_id": "K02346",
+      "genes_found": 10157,
+      "sequences_downloaded": 10157,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02346.fasta"
+    },
+    "K02355": {
+      "ko_id": "K02355",
+      "genes_found": 16545,
+      "sequences_downloaded": 16545,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02355.fasta"
+    },
+    "K02358": {
+      "ko_id": "K02358",
+      "genes_found": 15559,
+      "sequences_downloaded": 15559,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02358.fasta"
+    },
+    "K02434": {
+      "ko_id": "K02434",
+      "genes_found": 9226,
+      "sequences_downloaded": 9226,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02434.fasta"
+    },
+    "K02492": {
+      "ko_id": "K02492",
+      "genes_found": 7763,
+      "sequences_downloaded": 7763,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02492.fasta"
+    },
+    "K02533": {
+      "ko_id": "K02533",
+      "genes_found": 2974,
+      "sequences_downloaded": 2974,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02533.fasta"
+    },
+    "K02591": {
+      "ko_id": "K02591",
+      "genes_found": 1302,
+      "sequences_downloaded": 1302,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02591.fasta"
+    },
+    "K02863": {
+      "ko_id": "K02863",
+      "genes_found": 11233,
+      "sequences_downloaded": 11233,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02863.fasta"
+    },
+    "K02867": {
+      "ko_id": "K02867",
+      "genes_found": 11500,
+      "sequences_downloaded": 11500,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02867.fasta"
+    },
+    "K02874": {
+      "ko_id": "K02874",
+      "genes_found": 11356,
+      "sequences_downloaded": 11356,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02874.fasta"
+    },
+    "K02886": {
+      "ko_id": "K02886",
+      "genes_found": 11369,
+      "sequences_downloaded": 11369,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02886.fasta"
+    },
+    "K02931": {
+      "ko_id": "K02931",
+      "genes_found": 10411,
+      "sequences_downloaded": 10411,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02931.fasta"
+    },
+    "K02946": {
+      "ko_id": "K02946",
+      "genes_found": 11408,
+      "sequences_downloaded": 11408,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02946.fasta"
+    },
+    "K02948": {
+      "ko_id": "K02948",
+      "genes_found": 11395,
+      "sequences_downloaded": 11395,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02948.fasta"
+    },
+    "K02988": {
+      "ko_id": "K02988",
+      "genes_found": 11441,
+      "sequences_downloaded": 11441,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02988.fasta"
+    },
+    "K02994": {
+      "ko_id": "K02994",
+      "genes_found": 10335,
+      "sequences_downloaded": 10335,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02994.fasta"
+    },
+    "K02996": {
+      "ko_id": "K02996",
+      "genes_found": 11492,
+      "sequences_downloaded": 11492,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K02996.fasta"
+    },
+    "K03106": {
+      "ko_id": "K03106",
+      "genes_found": 11571,
+      "sequences_downloaded": 11571,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03106.fasta"
+    },
+    "K03110": {
+      "ko_id": "K03110",
+      "genes_found": 9971,
+      "sequences_downloaded": 9971,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03110.fasta"
+    },
+    "K03118": {
+      "ko_id": "K03118",
+      "genes_found": 8982,
+      "sequences_downloaded": 8982,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03118.fasta"
+    },
+    "K03170": {
+      "ko_id": "K03170",
+      "genes_found": 304,
+      "sequences_downloaded": 304,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03170.fasta"
+    },
+    "K03177": {
+      "ko_id": "K03177",
+      "genes_found": 10720,
+      "sequences_downloaded": 10720,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03177.fasta"
+    },
+    "K03215": {
+      "ko_id": "K03215",
+      "genes_found": 7567,
+      "sequences_downloaded": 7567,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03215.fasta"
+    },
+    "K03399": {
+      "ko_id": "K03399",
+      "genes_found": 884,
+      "sequences_downloaded": 884,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03399.fasta"
+    },
+    "K03407": {
+      "ko_id": "K03407",
+      "genes_found": 8099,
+      "sequences_downloaded": 8099,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03407.fasta"
+    },
+    "K03500": {
+      "ko_id": "K03500",
+      "genes_found": 10494,
+      "sequences_downloaded": 10494,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03500.fasta"
+    },
+    "K03531": {
+      "ko_id": "K03531",
+      "genes_found": 10952,
+      "sequences_downloaded": 10952,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03531.fasta"
+    },
+    "K03551": {
+      "ko_id": "K03551",
+      "genes_found": 9394,
+      "sequences_downloaded": 9394,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03551.fasta"
+    },
+    "K03592": {
+      "ko_id": "K03592",
+      "genes_found": 4964,
+      "sequences_downloaded": 4964,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03592.fasta"
+    },
+    "K03594": {
+      "ko_id": "K03594",
+      "genes_found": 7089,
+      "sequences_downloaded": 7089,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03594.fasta"
+    },
+    "K03609": {
+      "ko_id": "K03609",
+      "genes_found": 5532,
+      "sequences_downloaded": 5532,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03609.fasta"
+    },
+    "K03637": {
+      "ko_id": "K03637",
+      "genes_found": 7670,
+      "sequences_downloaded": 7670,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03637.fasta"
+    },
+    "K03639": {
+      "ko_id": "K03639",
+      "genes_found": 8861,
+      "sequences_downloaded": 8861,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03639.fasta"
+    },
+    "K03654": {
+      "ko_id": "K03654",
+      "genes_found": 11592,
+      "sequences_downloaded": 11592,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03654.fasta"
+    },
+    "K03665": {
+      "ko_id": "K03665",
+      "genes_found": 9475,
+      "sequences_downloaded": 9475,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03665.fasta"
+    },
+    "K03671": {
+      "ko_id": "K03671",
+      "genes_found": 24983,
+      "sequences_downloaded": 24983,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03671.fasta"
+    },
+    "K03719": {
+      "ko_id": "K03719",
+      "genes_found": 18174,
+      "sequences_downloaded": 18174,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03719.fasta"
+    },
+    "K03724": {
+      "ko_id": "K03724",
+      "genes_found": 5330,
+      "sequences_downloaded": 5330,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03724.fasta"
+    },
+    "K03733": {
+      "ko_id": "K03733",
+      "genes_found": 8505,
+      "sequences_downloaded": 8505,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03733.fasta"
+    },
+    "K03738": {
+      "ko_id": "K03738",
+      "genes_found": 1796,
+      "sequences_downloaded": 1796,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03738.fasta"
+    },
+    "K03789": {
+      "ko_id": "K03789",
+      "genes_found": 9412,
+      "sequences_downloaded": 9412,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03789.fasta"
+    },
+    "K03795": {
+      "ko_id": "K03795",
+      "genes_found": 1907,
+      "sequences_downloaded": 1907,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K03795.fasta"
+    },
+    "K04037": {
+      "ko_id": "K04037",
+      "genes_found": 474,
+      "sequences_downloaded": 474,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K04037.fasta"
+    },
+    "K04565": {
+      "ko_id": "K04565",
+      "genes_found": 6918,
+      "sequences_downloaded": 6918,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K04565.fasta"
+    },
+    "K04652": {
+      "ko_id": "K04652",
+      "genes_found": 2817,
+      "sequences_downloaded": 2817,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K04652.fasta"
+    },
+    "K04656": {
+      "ko_id": "K04656",
+      "genes_found": 2767,
+      "sequences_downloaded": 2767,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K04656.fasta"
+    },
+    "K05521": {
+      "ko_id": "K05521",
+      "genes_found": 175,
+      "sequences_downloaded": 175,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K05521.fasta"
+    },
+    "K05560": {
+      "ko_id": "K05560",
+      "genes_found": 1422,
+      "sequences_downloaded": 1422,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K05560.fasta"
+    },
+    "K05565": {
+      "ko_id": "K05565",
+      "genes_found": 2494,
+      "sequences_downloaded": 2494,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K05565.fasta"
+    },
+    "K05566": {
+      "ko_id": "K05566",
+      "genes_found": 2589,
+      "sequences_downloaded": 2589,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K05566.fasta"
+    },
+    "K05827": {
+      "ko_id": "K05827",
+      "genes_found": 304,
+      "sequences_downloaded": 304,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K05827.fasta"
+    },
+    "K05947": {
+      "ko_id": "K05947",
+      "genes_found": 113,
+      "sequences_downloaded": 113,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K05947.fasta"
+    },
+    "K06147": {
+      "ko_id": "K06147",
+      "genes_found": 18087,
+      "sequences_downloaded": 18087,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06147.fasta"
+    },
+    "K06167": {
+      "ko_id": "K06167",
+      "genes_found": 3359,
+      "sequences_downloaded": 3359,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06167.fasta"
+    },
+    "K06173": {
+      "ko_id": "K06173",
+      "genes_found": 12251,
+      "sequences_downloaded": 12251,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06173.fasta"
+    },
+    "K06282": {
+      "ko_id": "K06282",
+      "genes_found": 1823,
+      "sequences_downloaded": 1823,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06282.fasta"
+    },
+    "K06610": {
+      "ko_id": "K06610",
+      "genes_found": 459,
+      "sequences_downloaded": 459,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06610.fasta"
+    },
+    "K06859": {
+      "ko_id": "K06859",
+      "genes_found": 509,
+      "sequences_downloaded": 509,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06859.fasta"
+    },
+    "K06873": {
+      "ko_id": "K06873",
+      "genes_found": 503,
+      "sequences_downloaded": 503,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06873.fasta"
+    },
+    "K06889": {
+      "ko_id": "K06889",
+      "genes_found": 15448,
+      "sequences_downloaded": 15448,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06889.fasta"
+    },
+    "K06927": {
+      "ko_id": "K06927",
+      "genes_found": 1700,
+      "sequences_downloaded": 1700,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06927.fasta"
+    },
+    "K06942": {
+      "ko_id": "K06942",
+      "genes_found": 10248,
+      "sequences_downloaded": 10248,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06942.fasta"
+    },
+    "K06944": {
+      "ko_id": "K06944",
+      "genes_found": 1372,
+      "sequences_downloaded": 1372,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06944.fasta"
+    },
+    "K06949": {
+      "ko_id": "K06949",
+      "genes_found": 9440,
+      "sequences_downloaded": 9440,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06949.fasta"
+    },
+    "K06969": {
+      "ko_id": "K06969",
+      "genes_found": 6803,
+      "sequences_downloaded": 6803,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06969.fasta"
+    },
+    "K06988": {
+      "ko_id": "K06988",
+      "genes_found": 4723,
+      "sequences_downloaded": 4723,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K06988.fasta"
+    },
+    "K07005": {
+      "ko_id": "K07005",
+      "genes_found": 4631,
+      "sequences_downloaded": 4631,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07005.fasta"
+    },
+    "K07013": {
+      "ko_id": "K07013",
+      "genes_found": 586,
+      "sequences_downloaded": 586,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07013.fasta"
+    },
+    "K07016": {
+      "ko_id": "K07016",
+      "genes_found": 362,
+      "sequences_downloaded": 362,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07016.fasta"
+    },
+    "K07045": {
+      "ko_id": "K07045",
+      "genes_found": 6628,
+      "sequences_downloaded": 6628,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07045.fasta"
+    },
+    "K07068": {
+      "ko_id": "K07068",
+      "genes_found": 316,
+      "sequences_downloaded": 316,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07068.fasta"
+    },
+    "K07079": {
+      "ko_id": "K07079",
+      "genes_found": 1817,
+      "sequences_downloaded": 1817,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07079.fasta"
+    },
+    "K07081": {
+      "ko_id": "K07081",
+      "genes_found": 120,
+      "sequences_downloaded": 120,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07081.fasta"
+    },
+    "K07083": {
+      "ko_id": "K07083",
+      "genes_found": 114,
+      "sequences_downloaded": 114,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07083.fasta"
+    },
+    "K07088": {
+      "ko_id": "K07088",
+      "genes_found": 0,
+      "sequences_downloaded": 0,
+      "errors": 0,
+      "file_path": null
+    },
+    "K07090": {
+      "ko_id": "K07090",
+      "genes_found": 31172,
+      "sequences_downloaded": 31172,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07090.fasta"
+    },
+    "K07107": {
+      "ko_id": "K07107",
+      "genes_found": 17818,
+      "sequences_downloaded": 17818,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07107.fasta"
+    },
+    "K07114": {
+      "ko_id": "K07114",
+      "genes_found": 12992,
+      "sequences_downloaded": 12992,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07114.fasta"
+    },
+    "K07123": {
+      "ko_id": "K07123",
+      "genes_found": 466,
+      "sequences_downloaded": 466,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07123.fasta"
+    },
+    "K07241": {
+      "ko_id": "K07241",
+      "genes_found": 1878,
+      "sequences_downloaded": 1878,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07241.fasta"
+    },
+    "K07301": {
+      "ko_id": "K07301",
+      "genes_found": 5984,
+      "sequences_downloaded": 5984,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07301.fasta"
+    },
+    "K07406": {
+      "ko_id": "K07406",
+      "genes_found": 1215,
+      "sequences_downloaded": 1215,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07406.fasta"
+    },
+    "K07468": {
+      "ko_id": "K07468",
+      "genes_found": 238,
+      "sequences_downloaded": 238,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07468.fasta"
+    },
+    "K07503": {
+      "ko_id": "K07503",
+      "genes_found": 1797,
+      "sequences_downloaded": 1797,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07503.fasta"
+    },
+    "K07559": {
+      "ko_id": "K07559",
+      "genes_found": 1538,
+      "sequences_downloaded": 1538,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07559.fasta"
+    },
+    "K07577": {
+      "ko_id": "K07577",
+      "genes_found": 2379,
+      "sequences_downloaded": 2379,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07577.fasta"
+    },
+    "K07739": {
+      "ko_id": "K07739",
+      "genes_found": 1720,
+      "sequences_downloaded": 1720,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07739.fasta"
+    },
+    "K07743": {
+      "ko_id": "K07743",
+      "genes_found": 314,
+      "sequences_downloaded": 314,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K07743.fasta"
+    },
+    "K08177": {
+      "ko_id": "K08177",
+      "genes_found": 3036,
+      "sequences_downloaded": 3036,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K08177.fasta"
+    },
+    "K08355": {
+      "ko_id": "K08355",
+      "genes_found": 195,
+      "sequences_downloaded": 195,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K08355.fasta"
+    },
+    "K08356": {
+      "ko_id": "K08356",
+      "genes_found": 152,
+      "sequences_downloaded": 152,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K08356.fasta"
+    },
+    "K08357": {
+      "ko_id": "K08357",
+      "genes_found": 456,
+      "sequences_downloaded": 456,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K08357.fasta"
+    },
+    "K08676": {
+      "ko_id": "K08676",
+      "genes_found": 1536,
+      "sequences_downloaded": 1536,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K08676.fasta"
+    },
+    "K09003": {
+      "ko_id": "K09003",
+      "genes_found": 631,
+      "sequences_downloaded": 631,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K09003.fasta"
+    },
+    "K09118": {
+      "ko_id": "K09118",
+      "genes_found": 2139,
+      "sequences_downloaded": 2139,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K09118.fasta"
+    },
+    "K09120": {
+      "ko_id": "K09120",
+      "genes_found": 503,
+      "sequences_downloaded": 503,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K09120.fasta"
+    },
+    "K09130": {
+      "ko_id": "K09130",
+      "genes_found": 44,
+      "sequences_downloaded": 44,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K09130.fasta"
+    },
+    "K09136": {
+      "ko_id": "K09136",
+      "genes_found": 2839,
+      "sequences_downloaded": 2839,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K09136.fasta"
+    },
+    "K09740": {
+      "ko_id": "K09740",
+      "genes_found": 561,
+      "sequences_downloaded": 561,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K09740.fasta"
+    },
+    "K10716": {
+      "ko_id": "K10716",
+      "genes_found": 9537,
+      "sequences_downloaded": 9537,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K10716.fasta"
+    },
+    "K10843": {
+      "ko_id": "K10843",
+      "genes_found": 3061,
+      "sequences_downloaded": 3061,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K10843.fasta"
+    },
+    "K11179": {
+      "ko_id": "K11179",
+      "genes_found": 1884,
+      "sequences_downloaded": 1884,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K11179.fasta"
+    },
+    "K11212": {
+      "ko_id": "K11212",
+      "genes_found": 1350,
+      "sequences_downloaded": 1350,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K11212.fasta"
+    },
+    "K13275": {
+      "ko_id": "K13275",
+      "genes_found": 401,
+      "sequences_downloaded": 401,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K13275.fasta"
+    },
+    "K13894": {
+      "ko_id": "K13894",
+      "genes_found": 2841,
+      "sequences_downloaded": 2841,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K13894.fasta"
+    },
+    "K13993": {
+      "ko_id": "K13993",
+      "genes_found": 16821,
+      "sequences_downloaded": 16821,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K13993.fasta"
+    },
+    "K14170": {
+      "ko_id": "K14170",
+      "genes_found": 3804,
+      "sequences_downloaded": 3804,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K14170.fasta"
+    },
+    "K14540": {
+      "ko_id": "K14540",
+      "genes_found": 3263,
+      "sequences_downloaded": 3263,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K14540.fasta"
+    },
+    "K15746": {
+      "ko_id": "K15746",
+      "genes_found": 1320,
+      "sequences_downloaded": 1320,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K15746.fasta"
+    },
+    "K15770": {
+      "ko_id": "K15770",
+      "genes_found": 2475,
+      "sequences_downloaded": 2475,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K15770.fasta"
+    },
+    "K16052": {
+      "ko_id": "K16052",
+      "genes_found": 1887,
+      "sequences_downloaded": 1887,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K16052.fasta"
+    },
+    "K16785": {
+      "ko_id": "K16785",
+      "genes_found": 7527,
+      "sequences_downloaded": 7527,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K16785.fasta"
+    },
+    "K16877": {
+      "ko_id": "K16877",
+      "genes_found": 162,
+      "sequences_downloaded": 162,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K16877.fasta"
+    },
+    "K17103": {
+      "ko_id": "K17103",
+      "genes_found": 6603,
+      "sequences_downloaded": 6603,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K17103.fasta"
+    },
+    "K17104": {
+      "ko_id": "K17104",
+      "genes_found": 484,
+      "sequences_downloaded": 484,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K17104.fasta"
+    },
+    "K17218": {
+      "ko_id": "K17218",
+      "genes_found": 3541,
+      "sequences_downloaded": 3541,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K17218.fasta"
+    },
+    "K17315": {
+      "ko_id": "K17315",
+      "genes_found": 2090,
+      "sequences_downloaded": 2090,
+      "errors": 0,
+      "file_path": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\sequences\\K17315.fasta"
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "title": "Four-billion-year biochemical invariant",
+  "epochs": [
+    "Murchison (1969)",
+    "Bennu (2023)",
+    "Chondrite mean",
+    "Miller-Urey",
+    "LUCA",
+    "E. coli",
+    "Hyperthermo. mean"
+  ],
+  "pairwise_spearman_rho": {
+    "Murchison (1969)": {
+      "Murchison (1969)": 1.0,
+      "Bennu (2023)": 0.9285714285714287,
+      "Chondrite mean": 0.9761904761904763,
+      "Miller-Urey": 0.9285714285714287,
+      "LUCA": 0.5476190476190477,
+      "E. coli": 0.4523809523809524,
+      "Hyperthermo. mean": 0.4047619047619048
+    },
+    "Bennu (2023)": {
+      "Murchison (1969)": 0.9285714285714287,
+      "Bennu (2023)": 1.0,
+      "Chondrite mean": 0.9604395604395607,
+      "Miller-Urey": 0.968097395497227,
+      "LUCA": 0.8241758241758241,
+      "E. coli": 0.7758241758241758,
+      "Hyperthermo. mean": 0.7142857142857143
+    },
+    "Chondrite mean": {
+      "Murchison (1969)": 0.9761904761904763,
+      "Bennu (2023)": 0.9604395604395607,
+      "Chondrite mean": 1.0,
+      "Miller-Urey": 0.9460951819631991,
+      "LUCA": 0.9032967032967033,
+      "E. coli": 0.8593406593406594,
+      "Hyperthermo. mean": 0.8285714285714285
+    },
+    "Miller-Urey": {
+      "Murchison (1969)": 0.9285714285714287,
+      "Bennu (2023)": 0.968097395497227,
+      "Chondrite mean": 0.9460951819631992,
+      "Miller-Urey": 1.0,
+      "LUCA": 0.6982805377905996,
+      "E. coli": 0.693731478912485,
+      "Hyperthermo. mean": 0.6626462432453682
+    },
+    "LUCA": {
+      "Murchison (1969)": 0.5476190476190477,
+      "Bennu (2023)": 0.8241758241758241,
+      "Chondrite mean": 0.9032967032967033,
+      "Miller-Urey": 0.6982805377905996,
+      "LUCA": 1.0,
+      "E. coli": 0.9849624060150375,
+      "Hyperthermo. mean": 0.9548872180451128
+    },
+    "E. coli": {
+      "Murchison (1969)": 0.4523809523809524,
+      "Bennu (2023)": 0.7758241758241758,
+      "Chondrite mean": 0.8593406593406594,
+      "Miller-Urey": 0.693731478912485,
+      "LUCA": 0.9849624060150375,
+      "E. coli": 1.0,
+      "Hyperthermo. mean": 0.9127819548872179
+    },
+    "Hyperthermo. mean": {
+      "Murchison (1969)": 0.4047619047619048,
+      "Bennu (2023)": 0.7142857142857143,
+      "Chondrite mean": 0.8285714285714285,
+      "Miller-Urey": 0.6626462432453682,
+      "LUCA": 0.9548872180451128,
+      "E. coli": 0.9127819548872179,
+      "Hyperthermo. mean": 1.0
+    }
+  },
+  "pairwise_p_values": {
+    "Murchison (1969)": {
+      "Murchison (1969)": 0.0,
+      "Bennu (2023)": 0.0008629681828999769,
+      "Chondrite mean": 3.3143960262001043e-05,
+      "Miller-Urey": 0.0008629681828999769,
+      "LUCA": 0.1600256425388966,
+      "E. coli": 0.260404767436885,
+      "Hyperthermo. mean": 0.3198886412288162
+    },
+    "Bennu (2023)": {
+      "Murchison (1969)": 0.0008629681828999769,
+      "Bennu (2023)": 0.0,
+      "Chondrite mean": 5.081053892329076e-08,
+      "Miller-Urey": 1.4209273660062962e-08,
+      "LUCA": 0.00028870384974594366,
+      "E. coli": 0.0011084786677787379,
+      "Hyperthermo. mean": 0.00410440916188023
+    },
+    "Chondrite mean": {
+      "Murchison (1969)": 3.3143960262001043e-05,
+      "Bennu (2023)": 5.081053892329076e-08,
+      "Chondrite mean": 0.0,
+      "Miller-Urey": 3.1517682847548155e-07,
+      "LUCA": 9.558659401055547e-06,
+      "E. coli": 8.200994666805756e-05,
+      "Hyperthermo. mean": 0.000250534270865576
+    },
+    "Miller-Urey": {
+      "Murchison (1969)": 0.0008629681828999769,
+      "Bennu (2023)": 1.4209273660062962e-08,
+      "Chondrite mean": 3.1517682847547816e-07,
+      "Miller-Urey": 0.0,
+      "LUCA": 0.0006168316487861233,
+      "E. coli": 0.0006926805704357187,
+      "Hyperthermo. mean": 0.0014534683533968598
+    },
+    "LUCA": {
+      "Murchison (1969)": 0.1600256425388966,
+      "Bennu (2023)": 0.00028870384974594366,
+      "Chondrite mean": 9.558659401055547e-06,
+      "Miller-Urey": 0.0006168316487861233,
+      "LUCA": 0.0,
+      "E. coli": 3.53643200208412e-15,
+      "Hyperthermo. mean": 6.237876047979233e-11
+    },
+    "E. coli": {
+      "Murchison (1969)": 0.260404767436885,
+      "Bennu (2023)": 0.0011084786677787379,
+      "Chondrite mean": 8.200994666805756e-05,
+      "Miller-Urey": 0.0006926805704357187,
+      "LUCA": 3.53643200208412e-15,
+      "E. coli": 0.0,
+      "Hyperthermo. mean": 2.0141858270661944e-08
+    },
+    "Hyperthermo. mean": {
+      "Murchison (1969)": 0.3198886412288162,
+      "Bennu (2023)": 0.00410440916188023,
+      "Chondrite mean": 0.000250534270865576,
+      "Miller-Urey": 0.0014534683533968598,
+      "LUCA": 6.237876047979233e-11,
+      "E. coli": 2.0141858270661944e-08,
+      "Hyperthermo. mean": 0.0
+    }
+  },
+  "pairwise_n": {
+    "Murchison (1969)": {
+      "Murchison (1969)": 8,
+      "Bennu (2023)": 8,
+      "Chondrite mean": 8,
+      "Miller-Urey": 8,
+      "LUCA": 8,
+      "E. coli": 8,
+      "Hyperthermo. mean": 8
+    },
+    "Bennu (2023)": {
+      "Murchison (1969)": 8,
+      "Bennu (2023)": 14,
+      "Chondrite mean": 14,
+      "Miller-Urey": 14,
+      "LUCA": 14,
+      "E. coli": 14,
+      "Hyperthermo. mean": 14
+    },
+    "Chondrite mean": {
+      "Murchison (1969)": 8,
+      "Bennu (2023)": 14,
+      "Chondrite mean": 14,
+      "Miller-Urey": 14,
+      "LUCA": 14,
+      "E. coli": 14,
+      "Hyperthermo. mean": 14
+    },
+    "Miller-Urey": {
+      "Murchison (1969)": 8,
+      "Bennu (2023)": 14,
+      "Chondrite mean": 14,
+      "Miller-Urey": 15,
+      "LUCA": 20,
+      "E. coli": 20,
+      "Hyperthermo. mean": 20
+    },
+    "LUCA": {
+      "Murchison (1969)": 8,
+      "Bennu (2023)": 14,
+      "Chondrite mean": 14,
+      "Miller-Urey": 20,
+      "LUCA": 20,
+      "E. coli": 20,
+      "Hyperthermo. mean": 20
+    },
+    "E. coli": {
+      "Murchison (1969)": 8,
+      "Bennu (2023)": 14,
+      "Chondrite mean": 14,
+      "Miller-Urey": 20,
+      "LUCA": 20,
+      "E. coli": 20,
+      "Hyperthermo. mean": 20
+    },
+    "Hyperthermo. mean": {
+      "Murchison (1969)": 8,
+      "Bennu (2023)": 14,
+      "Chondrite mean": 14,
+      "Miller-Urey": 20,
+      "LUCA": 20,
+      "E. coli": 20,
+      "Hyperthermo. mean": 20
+    }
+  },
+  "headline": {
+    "bennu_2023_vs_LUCA": {
+      "spearman_rho": 0.8241758241758241,
+      "p_value": 0.00028870384974594366,
+      "n_overlap": 14,
+      "note": "OSIRIS-REx pristine sample (returned 2023) predicts LUCA residue frequencies"
+    },
+    "murchison_vs_LUCA": {
+      "spearman_rho": 0.5476190476190477,
+      "n": 8
+    },
+    "prebiotic_chain": {
+      "chondrite_to_miller": 0.9460951819631991,
+      "miller_to_LUCA": 0.6982805377905996,
+      "LUCA_to_ecoli": 0.9849624060150375,
+      "LUCA_to_thermophiles": 0.9548872180451128
+    }
+  },
+  "biological_residuals_vs_chondrite_linear_fit": {
+    "description": "Over-selected (positive) = used by biology more than chemistry provides. Under-selected (negative) = used less.",
+    "values": [
+      {
+        "AA": "G",
+        "residual_luca_freq": -0.02204394328153625
+      },
+      {
+        "AA": "D",
+        "residual_luca_freq": -0.010666632997539012
+      },
+      {
+        "AA": "Y",
+        "residual_luca_freq": -0.0075927628121610705
+      },
+      {
+        "AA": "W",
+        "residual_luca_freq": -0.007420360497728484
+      },
+      {
+        "AA": "P",
+        "residual_luca_freq": -0.006952018056183992
+      },
+      {
+        "AA": "E",
+        "residual_luca_freq": -0.006478020189707542
+      },
+      {
+        "AA": "S",
+        "residual_luca_freq": -0.0022800189607291785
+      },
+      {
+        "AA": "T",
+        "residual_luca_freq": -0.0006728316224198366
+      },
+      {
+        "AA": "I",
+        "residual_luca_freq": 0.0006585142041567529
+      },
+      {
+        "AA": "F",
+        "residual_luca_freq": 0.0014659318340004557
+      },
+      {
+        "AA": "K",
+        "residual_luca_freq": 0.0036223833537034067
+      },
+      {
+        "AA": "V",
+        "residual_luca_freq": 0.00987498223453026
+      },
+      {
+        "AA": "A",
+        "residual_luca_freq": 0.01007331565011578
+      },
+      {
+        "AA": "L",
+        "residual_luca_freq": 0.038411461141498765
+      }
+    ],
+    "most_over_selected": [
+      {
+        "AA": "V",
+        "residual_luca_freq": 0.00987498223453026
+      },
+      {
+        "AA": "A",
+        "residual_luca_freq": 0.01007331565011578
+      },
+      {
+        "AA": "L",
+        "residual_luca_freq": 0.038411461141498765
+      }
+    ],
+    "most_under_selected": [
+      {
+        "AA": "G",
+        "residual_luca_freq": -0.02204394328153625
+      },
+      {
+        "AA": "D",
+        "residual_luca_freq": -0.010666632997539012
+      },
+      {
+        "AA": "Y",
+        "residual_luca_freq": -0.0075927628121610705
+      }
+    ]
+  },
+  "seed": 20260421
+}

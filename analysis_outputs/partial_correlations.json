@@ -1,0 +1,219 @@
+{
+  "title": "Partial correlations: does |\u0394G_syn| dominate over MW and biosynthetic cost?",
+  "n_amino_acids": 20,
+  "marginal_correlations_vs_LUCA_frequency": {
+    "|\u0394G_syn|": {
+      "column": "abs_dG_syn",
+      "pearson_r": -0.7606591808988201,
+      "pearson_p": 9.876961430520468e-05,
+      "spearman_rho": -0.724812030075188,
+      "spearman_p": 0.000300230546177394
+    },
+    "Molecular weight": {
+      "column": "MW",
+      "pearson_r": -0.5873414171300506,
+      "pearson_p": 0.006470963825204433,
+      "spearman_rho": -0.5377962020035851,
+      "spearman_p": 0.014454602252699778
+    },
+    "Akashi-Gojobori cost": {
+      "column": "AG_cost",
+      "pearson_r": -0.5133503658274271,
+      "pearson_p": 0.02061497361159477,
+      "spearman_rho": -0.519774933014484,
+      "spearman_p": 0.018824109575736474
+    },
+    "Chemical complexity": {
+      "column": "complexity",
+      "pearson_r": -0.7308254325126654,
+      "pearson_p": 0.0002521634585425949,
+      "spearman_rho": -0.712134449832514,
+      "spearman_p": 0.00042764609639572214
+    }
+  },
+  "partial_correlations": {
+    "|\u0394G_syn| vs LUCA controlling for MW": {
+      "pearson_r": -0.6465329466501758,
+      "pearson_p": 0.0027783954133188014,
+      "spearman_rho": -0.610657425136051,
+      "spearman_p": 0.005484478178622295,
+      "n": 20,
+      "df": 17
+    },
+    "MW vs LUCA controlling for |\u0394G_syn|": {
+      "pearson_r": 0.3087611741737541,
+      "pearson_p": 0.19837588020008654,
+      "spearman_rho": 0.24684797463196365,
+      "spearman_p": 0.30829049518415985,
+      "n": 20,
+      "df": 17
+    },
+    "|\u0394G_syn| vs LUCA controlling for AG cost": {
+      "pearson_r": -0.6570007690397152,
+      "pearson_p": 0.0022417051196570938,
+      "spearman_rho": -0.5994434754548075,
+      "spearman_p": 0.0066760430675954965,
+      "n": 20,
+      "df": 17
+    },
+    "AG cost vs LUCA controlling for |\u0394G_syn|": {
+      "pearson_r": -0.08186415238182891,
+      "pearson_p": 0.7390044117384327,
+      "spearman_rho": -0.12201654763657588,
+      "spearman_p": 0.6187542266515236,
+      "n": 20,
+      "df": 17
+    },
+    "|\u0394G_syn| vs LUCA controlling for complexity": {
+      "pearson_r": -0.3095497387747774,
+      "pearson_p": 0.19717249270684079,
+      "spearman_rho": -0.2093374980178607,
+      "spearman_p": 0.3897216848671755,
+      "n": 20,
+      "df": 17
+    },
+    "complexity vs LUCA controlling for |\u0394G_syn|": {
+      "pearson_r": 0.01860653830338064,
+      "pearson_p": 0.9397341489749904,
+      "spearman_rho": -0.084403899754604,
+      "spearman_p": 0.7311884786050556,
+      "n": 20,
+      "df": 17
+    }
+  },
+  "joint_OLS_standardized": {
+    "dGsyn + MW": {
+      "features": [
+        "abs_dG_syn",
+        "MW"
+      ],
+      "coefficients_standardized": {
+        "intercept": -9.71445146547012e-17,
+        "abs_dG_syn": -1.155117107573106,
+        "MW": 0.4424594323668414
+      },
+      "p_values": {
+        "intercept": 0.9999999999999996,
+        "abs_dG_syn": 0.0027783954133187984,
+        "MW": 0.19837588020008642
+      },
+      "ci95_lower": {
+        "intercept": -0.3079442747455839,
+        "abs_dG_syn": -1.852570307574256,
+        "MW": -0.2549937676343088
+      },
+      "ci95_upper": {
+        "intercept": 0.30794427474558367,
+        "abs_dG_syn": -0.45766390757195596,
+        "MW": 1.1399126323679916
+      },
+      "r2": 0.6187756828598747,
+      "adj_r2": 0.5739257631963306,
+      "f_statistic": 13.79658397388036,
+      "f_pvalue": 0.00027544510509801496
+    },
+    "dGsyn + AG_cost": {
+      "features": [
+        "abs_dG_syn",
+        "AG_cost"
+      ],
+      "coefficients_standardized": {
+        "intercept": -9.71445146547012e-17,
+        "abs_dG_syn": -0.7186585989258896,
+        "AG_cost": -0.06773585368591645
+      },
+      "p_values": {
+        "intercept": 0.9999999999999996,
+        "abs_dG_syn": 0.0022417051196570938,
+        "AG_cost": 0.7390044117384313
+      },
+      "ci95_lower": {
+        "intercept": -0.3226767754843875,
+        "abs_dG_syn": -1.1406316446777751,
+        "AG_cost": -0.4897088994378018
+      },
+      "ci95_upper": {
+        "intercept": 0.3226767754843873,
+        "abs_dG_syn": -0.2966855531740039,
+        "AG_cost": 0.35423719206596893
+      },
+      "r2": 0.581426486474159,
+      "adj_r2": 0.5321825437064129,
+      "f_statistic": 11.807066083566808,
+      "f_pvalue": 0.0006096208619543292
+    },
+    "dGsyn + complexity": {
+      "features": [
+        "abs_dG_syn",
+        "complexity"
+      ],
+      "coefficients_standardized": {
+        "intercept": -9.71445146547012e-17,
+        "abs_dG_syn": -0.805068442224282,
+        "complexity": 0.04602251319959477
+      },
+      "p_values": {
+        "intercept": 0.9999999999999996,
+        "abs_dG_syn": 0.19717249270684012,
+        "complexity": 0.93973414897499
+      },
+      "ci95_lower": {
+        "intercept": -0.32370743969275056,
+        "abs_dG_syn": -2.0705318554655454,
+        "complexity": -1.2194409000416686
+      },
+      "ci95_upper": {
+        "intercept": 0.32370743969275034,
+        "abs_dG_syn": 0.4603949710169817,
+        "complexity": 1.3114859264408583
+      },
+      "r2": 0.5787482787153977,
+      "adj_r2": 0.5291892526819151,
+      "f_statistic": 11.67795909315064,
+      "f_pvalue": 0.000643582685941571
+    },
+    "dGsyn + MW + AG_cost + complexity": {
+      "features": [
+        "abs_dG_syn",
+        "MW",
+        "AG_cost",
+        "complexity"
+      ],
+      "coefficients_standardized": {
+        "intercept": -6.938893903907228e-17,
+        "abs_dG_syn": -1.1148515176567524,
+        "MW": 1.1352505376027846,
+        "AG_cost": -0.49222124777942977,
+        "complexity": -0.3655005077017589
+      },
+      "p_values": {
+        "intercept": 0.9999999999999996,
+        "abs_dG_syn": 0.06204139518272124,
+        "MW": 0.027531413597280643,
+        "AG_cost": 0.07109299925730435,
+        "complexity": 0.5503262201081904
+      },
+      "ci95_lower": {
+        "intercept": -0.293289658830324,
+        "abs_dG_syn": -2.2933728095412107,
+        "MW": 0.14390499984181415,
+        "AG_cost": -1.0323225593142529,
+        "complexity": -1.640467325831238
+      },
+      "ci95_upper": {
+        "intercept": 0.2932896588303239,
+        "abs_dG_syn": 0.06366977422770614,
+        "MW": 2.126596075363755,
+        "AG_cost": 0.04788006375539344,
+        "complexity": 0.9094663104277202
+      },
+      "r2": 0.7010414069316591,
+      "adj_r2": 0.6213191154467681,
+      "f_statistic": 8.79354310913807,
+      "f_pvalue": 0.000730306588741121
+    }
+  },
+  "akashi_gojobori_cost_source": "Akashi & Gojobori (2002) PNAS 99:3695, Table 1",
+  "interpretation": "If |\u0394G_syn| is the dominant cause and MW / AG-cost are spurious confounds operating through their covariance with \u0394G_syn, then (a) the partial correlation of MW (or AG-cost) with LUCA frequency, controlling for |\u0394G_syn|, should be small and non-significant, and (b) in a joint OLS, the standardized coefficient on |\u0394G_syn| should remain large and significant while the others shrink toward zero.",
+  "seed": 20260422
+}

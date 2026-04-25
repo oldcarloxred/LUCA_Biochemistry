@@ -1,0 +1,582 @@
+{
+  "metadata": {
+    "project": "The Universal Biochemical Code",
+    "chapter": 5,
+    "description": "Comprehensive database of extraterrestrial amino acids",
+    "date": "2025-11-27T11:08:54.598254",
+    "sources": "Peer-reviewed scientific literature (2016-2025)"
+  },
+  "standard_aminoacids": {
+    "G": {
+      "name": "Glycine",
+      "name_es": "Glicina",
+      "mass": 75.07
+    },
+    "A": {
+      "name": "Alanine",
+      "name_es": "Alanina",
+      "mass": 89.09
+    },
+    "V": {
+      "name": "Valine",
+      "name_es": "Valina",
+      "mass": 117.15
+    },
+    "L": {
+      "name": "Leucine",
+      "name_es": "Leucina",
+      "mass": 131.17
+    },
+    "I": {
+      "name": "Isoleucine",
+      "name_es": "Isoleucina",
+      "mass": 131.17
+    },
+    "P": {
+      "name": "Proline",
+      "name_es": "Prolina",
+      "mass": 115.13
+    },
+    "F": {
+      "name": "Phenylalanine",
+      "name_es": "Fenilalanina",
+      "mass": 165.19
+    },
+    "M": {
+      "name": "Methionine",
+      "name_es": "Metionina",
+      "mass": 149.21
+    },
+    "W": {
+      "name": "Tryptophan",
+      "name_es": "Triptófano",
+      "mass": 204.23
+    },
+    "S": {
+      "name": "Serine",
+      "name_es": "Serina",
+      "mass": 105.09
+    },
+    "T": {
+      "name": "Threonine",
+      "name_es": "Treonina",
+      "mass": 119.12
+    },
+    "C": {
+      "name": "Cysteine",
+      "name_es": "Cisteína",
+      "mass": 121.16
+    },
+    "Y": {
+      "name": "Tyrosine",
+      "name_es": "Tirosina",
+      "mass": 181.19
+    },
+    "N": {
+      "name": "Asparagine",
+      "name_es": "Asparagina",
+      "mass": 132.12
+    },
+    "Q": {
+      "name": "Glutamine",
+      "name_es": "Glutamina",
+      "mass": 146.15
+    },
+    "D": {
+      "name": "Aspartic acid",
+      "name_es": "Ácido aspártico",
+      "mass": 133.1
+    },
+    "E": {
+      "name": "Glutamic acid",
+      "name_es": "Ácido glutámico",
+      "mass": 147.13
+    },
+    "K": {
+      "name": "Lysine",
+      "name_es": "Lisina",
+      "mass": 146.19
+    },
+    "R": {
+      "name": "Arginine",
+      "name_es": "Arginina",
+      "mass": 174.2
+    },
+    "H": {
+      "name": "Histidine",
+      "name_es": "Histidina",
+      "mass": 155.16
+    }
+  },
+  "proteinogenic_in_meteorites": [
+    "G",
+    "A",
+    "V",
+    "L",
+    "I",
+    "P",
+    "D",
+    "E"
+  ],
+  "meteorites": {
+    "Murchison": {
+      "type": "CM2 carbonaceous chondrite",
+      "fall_date": "1969-09-28",
+      "fall_location": "Victoria, Australia",
+      "total_aminoacids_detected": 70,
+      "proteinogenic_detected": 8,
+      "description": "El meteorito más estudiado para aminoácidos. Contiene >70 aminoácidos diferentes.",
+      "references": [
+        "Cronin & Pizzarello (1983)",
+        "Elsila et al. (2016)",
+        "Koga et al. (2017)"
+      ],
+      "abundances_ppb": {
+        "Glycine": 3000,
+        "Alanine": 1700,
+        "α-aminoisobutyric acid (AIB)": 1500,
+        "Isovaline": 1200,
+        "Valine": 400,
+        "Leucine": 200,
+        "Isoleucine": 150,
+        "Proline": 100,
+        "Aspartic acid": 300,
+        "Glutamic acid": 500,
+        "β-alanine": 800,
+        "γ-aminobutyric acid": 600
+      },
+      "proteinogenic_abundances_ppb": {
+        "G": 3000,
+        "A": 1700,
+        "V": 400,
+        "L": 200,
+        "I": 150,
+        "P": 100,
+        "D": 300,
+        "E": 500
+      },
+      "key_findings": [
+        "Glicina es el aminoácido más abundante (~3 ppm)",
+        "8 aminoácidos proteinogénicos detectados",
+        "Aminoácidos racémicos (D/L ≈ 1) confirman origen extraterrestre",
+        "Exceso enantiomérico L en algunos aminoácidos (hasta 20%)",
+        "Enriquecimiento en 13C confirma origen no terrestre"
+      ]
+    },
+    "Orgueil": {
+      "type": "CI1 carbonaceous chondrite",
+      "fall_date": "1864-05-14",
+      "fall_location": "Orgueil, Francia",
+      "total_aminoacids_detected": 20,
+      "proteinogenic_detected": 6,
+      "description": "Condrita CI muy primitiva, posible origen cometario.",
+      "references": [
+        "Ehrenfreund et al. (2001)",
+        "Glavin et al. (2006)"
+      ],
+      "abundances_ppb": {
+        "Glycine": 1500,
+        "β-alanine": 2000,
+        "γ-aminobutyric acid": 1800,
+        "Alanine": 150,
+        "α-aminoisobutyric acid": 100
+      },
+      "proteinogenic_abundances_ppb": {
+        "G": 1500,
+        "A": 150,
+        "V": 50,
+        "D": 100,
+        "E": 120
+      },
+      "key_findings": [
+        "β-alanina es más abundante que glicina (diferente a CM)",
+        "Posible origen cometario del cuerpo padre",
+        "Alteración acuosa más intensa que Murchison"
+      ]
+    },
+    "Murray": {
+      "type": "CM2 carbonaceous chondrite",
+      "fall_date": "1950-09-20",
+      "fall_location": "Kentucky, USA",
+      "total_aminoacids_detected": 40,
+      "proteinogenic_detected": 7,
+      "description": "Similar a Murchison, confirmó universalidad de aminoácidos en CM.",
+      "references": [
+        "Cronin et al. (1979)"
+      ],
+      "proteinogenic_abundances_ppb": {
+        "G": 2500,
+        "A": 1400,
+        "V": 350,
+        "L": 180,
+        "I": 120,
+        "D": 250,
+        "E": 400
+      },
+      "key_findings": [
+        "Distribución similar a Murchison",
+        "Confirmó que CM2 son ricos en aminoácidos α"
+      ]
+    },
+    "Ryugu": {
+      "type": "C-type asteroid (similar to CI/CM)",
+      "sample_date": "2020-12-06",
+      "sample_location": "Asteroid 162173 Ryugu",
+      "mission": "JAXA Hayabusa2",
+      "total_aminoacids_detected": 15,
+      "proteinogenic_detected": 5,
+      "description": "Muestras prístinas de asteroide, sin contaminación terrestre.",
+      "references": [
+        "Naraoka et al. (2023) Science",
+        "Potiszil et al. (2023) Nature Communications"
+      ],
+      "proteinogenic_abundances_ppb": {
+        "G": 800,
+        "A": 400,
+        "V": 100,
+        "D": 50,
+        "E": 40
+      },
+      "key_findings": [
+        "15 tipos de aminoácidos detectados",
+        "Aminoácidos racémicos (D/L ≈ 1) confirman origen extraterrestre",
+        "Primera muestra de asteroide sin contaminación terrestre",
+        "N,N-dimetilglicina abundante en algunas partículas",
+        "Evidencia de alteración acuosa en el cuerpo padre"
+      ]
+    },
+    "GRA 95229": {
+      "type": "CR2 carbonaceous chondrite",
+      "fall_location": "Graves Nunataks, Antarctica",
+      "description": "CR2 con abundancias muy altas de aminoácidos.",
+      "references": [
+        "Pizzarello et al. (2008)"
+      ],
+      "proteinogenic_abundances_ppb": {
+        "G": 8000,
+        "A": 3500,
+        "V": 600
+      },
+      "key_findings": [
+        "CR2 tienen hasta 100x más aminoácidos que CM",
+        "Condiciones más reducidas preservaron aminoácidos",
+        "Glicina y alanina dominan la distribución"
+      ]
+    }
+  },
+  "comets": {
+    "67P/Churyumov-Gerasimenko": {
+      "type": "Jupiter-family comet",
+      "mission": "ESA Rosetta",
+      "observation_date": "2014-2016",
+      "description": "Primera detección in situ de glicina en un cometa.",
+      "references": [
+        "Altwegg et al. (2016) Science Advances",
+        "Hadraoui et al. (2019) A&A"
+      ],
+      "aminoacids_detected": [
+        "Glycine"
+      ],
+      "glycine_abundance": "~170 ppb (estimado)",
+      "other_molecules": [
+        "Methylamine (CH3NH2) - precursor de glicina",
+        "Ethylamine (C2H5NH2) - precursor de glicina",
+        "Phosphorus - elemento esencial para vida"
+      ],
+      "key_findings": [
+        "Primera detección inequívoca de glicina en un cometa",
+        "Glicina correlacionada con polvo (liberada de granos)",
+        "Glicina puede formarse sin agua líquida",
+        "Cometas pueden transportar precursores prebióticos a planetas"
+      ]
+    },
+    "Wild 2 (81P)": {
+      "type": "Jupiter-family comet",
+      "mission": "NASA Stardust",
+      "sample_return": "2006-01-15",
+      "description": "Primera misión de retorno de muestras de un cometa.",
+      "references": [
+        "Elsila et al. (2009) Meteoritics & Planetary Science"
+      ],
+      "aminoacids_detected": [
+        "Glycine",
+        "β-alanine (tentativo)"
+      ],
+      "key_findings": [
+        "Glicina detectada en aerogel de captura",
+        "Firma isotópica 13C confirma origen extraterrestre",
+        "Ratio β-alanina/glicina: 0.05-0.5",
+        "Precursores de aminoácidos también presentes"
+      ]
+    },
+    "2I/Borisov": {
+      "type": "INTERSTELLAR COMET",
+      "origin": "Sistema estelar externo (posiblemente enana roja)",
+      "discovery_date": "2019-08-30",
+      "discoverer": "Gennady Borisov",
+      "description": "Primer cometa interestelar confirmado. Proviene de otro sistema estelar.",
+      "references": [
+        "Bodewits et al. (2020) Nature Astronomy",
+        "Cordiner et al. (2020) Nature Astronomy"
+      ],
+      "molecules_detected": [
+        "H2O (agua)",
+        "CO (monóxido de carbono) - extremadamente alto",
+        "HCN (cianuro de hidrógeno)",
+        "CN (cianógeno)",
+        "C2 (carbono diatómico)"
+      ],
+      "aminoacids_detected": [],
+      "aminoacid_precursors": [
+        "HCN - precursor de glicina via Strecker"
+      ],
+      "co_to_h2o_ratio": "35-155%",
+      "key_findings": [
+        "Ratio CO/H2O 9-26x mayor que cometas del Sistema Solar",
+        "HCN detectado - precursor de aminoácidos",
+        "Formado en región muy fría (<-250°C)",
+        "Química similar pero no idéntica a cometas locales",
+        "Demuestra que química orgánica es universal entre sistemas estelares"
+      ],
+      "significance": "Primer objeto de otro sistema estelar estudiado químicamente"
+    }
+  },
+  "interstellar_medium": {
+    "glycine_status": {
+      "directly_detected": false,
+      "isomer_detected": true,
+      "precursors_detected": true,
+      "recent_claim_2025": "Posible detección en IRAS 16293-2422B (pendiente confirmación)"
+    },
+    "detected_precursors": [
+      {
+        "molecule": "Methylamine (CH3NH2)",
+        "role": "Precursor directo de glicina",
+        "abundance": "Detectado en hot cores"
+      },
+      {
+        "molecule": "Formaldehyde (H2CO)",
+        "role": "Precursor en síntesis Strecker",
+        "abundance": "Muy abundante en ISM"
+      },
+      {
+        "molecule": "Hydrogen cyanide (HCN)",
+        "role": "Precursor en síntesis Strecker",
+        "abundance": "Abundante en nubes moleculares"
+      },
+      {
+        "molecule": "Ammonia (NH3)",
+        "role": "Fuente de nitrógeno para aminoácidos",
+        "abundance": "Muy abundante"
+      },
+      {
+        "molecule": "Glycolamide (NH2C(O)CH2OH)",
+        "role": "Isómero de glicina, detectado 2023",
+        "abundance": "~7.4 × 10^12 cm^-2 en G+0.693-0.027",
+        "reference": "Rivilla et al. (2023) ApJL"
+      }
+    ],
+    "key_findings": [
+      "Todos los precursores de glicina están presentes en el ISM",
+      "Glicolamida (isómero de glicina) detectada en 2023",
+      "Modelos predicen formación de glicina en granos de polvo helados",
+      "Glicina puede formarse por irradiación UV de hielos",
+      "Temperatura de formación: 40-120 K en granos de polvo"
+    ],
+    "references": [
+      "Rivilla et al. (2023) ApJL - First glycine isomer in ISM",
+      "Lattelais et al. (2011) A&A - Glycine detectability",
+      "Garrod (2013) ApJ - Chemical models of hot cores"
+    ]
+  },
+  "space_ranking": [
+    {
+      "rank": 1,
+      "code": "G",
+      "name": "Glycine",
+      "proteinogenic": true,
+      "typical_abundance_ppb": "1500-8000",
+      "detection_sources": [
+        "Meteoritos",
+        "Cometa 67P",
+        "Cometa Wild 2",
+        "Ryugu"
+      ],
+      "notes": "El más simple, puede formarse sin agua líquida"
+    },
+    {
+      "rank": 2,
+      "code": "A",
+      "name": "Alanine",
+      "proteinogenic": true,
+      "typical_abundance_ppb": "150-3500",
+      "detection_sources": [
+        "Meteoritos",
+        "Ryugu"
+      ],
+      "notes": "Segundo más abundante en CM2"
+    },
+    {
+      "rank": 3,
+      "code": "AIB",
+      "name": "α-aminoisobutyric acid",
+      "proteinogenic": false,
+      "typical_abundance_ppb": "100-1500",
+      "detection_sources": [
+        "Meteoritos"
+      ],
+      "notes": "No proteinogénico, indicador de origen extraterrestre"
+    },
+    {
+      "rank": 4,
+      "code": "β-Ala",
+      "name": "β-alanine",
+      "proteinogenic": false,
+      "typical_abundance_ppb": "600-2000",
+      "detection_sources": [
+        "Meteoritos",
+        "Wild 2"
+      ],
+      "notes": "Más abundante que glicina en CI chondrites"
+    },
+    {
+      "rank": 5,
+      "code": "E",
+      "name": "Glutamic acid",
+      "proteinogenic": true,
+      "typical_abundance_ppb": "40-500",
+      "detection_sources": [
+        "Meteoritos",
+        "Ryugu"
+      ],
+      "notes": "Aminoácido ácido"
+    },
+    {
+      "rank": 6,
+      "code": "V",
+      "name": "Valine",
+      "proteinogenic": true,
+      "typical_abundance_ppb": "50-600",
+      "detection_sources": [
+        "Meteoritos",
+        "Ryugu"
+      ],
+      "notes": "Aminoácido hidrofóbico ramificado"
+    },
+    {
+      "rank": 7,
+      "code": "D",
+      "name": "Aspartic acid",
+      "proteinogenic": true,
+      "typical_abundance_ppb": "50-300",
+      "detection_sources": [
+        "Meteoritos",
+        "Ryugu"
+      ],
+      "notes": "Aminoácido ácido"
+    },
+    {
+      "rank": 8,
+      "code": "L",
+      "name": "Leucine",
+      "proteinogenic": true,
+      "typical_abundance_ppb": "100-200",
+      "detection_sources": [
+        "Meteoritos"
+      ],
+      "notes": "Aminoácido hidrofóbico"
+    },
+    {
+      "rank": 9,
+      "code": "I",
+      "name": "Isoleucine",
+      "proteinogenic": true,
+      "typical_abundance_ppb": "50-150",
+      "detection_sources": [
+        "Meteoritos"
+      ],
+      "notes": "Aminoácido hidrofóbico ramificado"
+    },
+    {
+      "rank": 10,
+      "code": "P",
+      "name": "Proline",
+      "proteinogenic": true,
+      "typical_abundance_ppb": "50-100",
+      "detection_sources": [
+        "Meteoritos"
+      ],
+      "notes": "Aminoácido cíclico"
+    }
+  ],
+  "not_detected_in_space": [
+    {
+      "code": "F",
+      "name": "Phenylalanine",
+      "reason": "Biosíntesis compleja, anillo aromático"
+    },
+    {
+      "code": "W",
+      "name": "Tryptophan",
+      "reason": "Más complejo de los 20, requiere biosíntesis"
+    },
+    {
+      "code": "M",
+      "name": "Methionine",
+      "reason": "Contiene azufre, posible contaminante"
+    },
+    {
+      "code": "C",
+      "name": "Cysteine",
+      "reason": "Contiene azufre, muy reactivo"
+    },
+    {
+      "code": "Y",
+      "name": "Tyrosine",
+      "reason": "Derivado de fenilalanina"
+    },
+    {
+      "code": "H",
+      "name": "Histidine",
+      "reason": "Anillo imidazol complejo"
+    },
+    {
+      "code": "K",
+      "name": "Lysine",
+      "reason": "Cadena larga con grupo amino"
+    },
+    {
+      "code": "R",
+      "name": "Arginine",
+      "reason": "Grupo guanidino complejo"
+    },
+    {
+      "code": "N",
+      "name": "Asparagine",
+      "reason": "Amida, se degrada fácilmente"
+    },
+    {
+      "code": "Q",
+      "name": "Glutamine",
+      "reason": "Amida, se degrada fácilmente"
+    },
+    {
+      "code": "S",
+      "name": "Serine",
+      "reason": "Posible contaminante terrestre"
+    },
+    {
+      "code": "T",
+      "name": "Threonine",
+      "reason": "Posible contaminante terrestre"
+    }
+  ],
+  "summary_statistics": {
+    "total_meteorites_analyzed": 5,
+    "total_comets_analyzed": 3,
+    "proteinogenic_detected_count": 8,
+    "proteinogenic_not_detected_count": 12,
+    "most_abundant_space_aa": "Glycine",
+    "interstellar_comet_studied": "2I/Borisov (primer cometa interestelar)"
+  }
+}

@@ -1,0 +1,57 @@
+================================================================================
+RESUMEN: EXTRACCION DE IDs KO - LUCA
+================================================================================
+
+Fecha de extraccion: 2025-11-25 11:11:51
+
+ESTADISTICAS GENERALES
+----------------------
+- Total de filas en Excel: 365
+- Filas con al menos un KO: 198
+- IDs KO unicos extraidos: 187
+
+DISTRIBUCION DE KOs POR FILA
+----------------------------
+- Minimo KOs por fila: 1
+- Maximo KOs por fila: 1
+- Promedio KOs por fila: 1.00
+
+MUESTRA DE IDs KO EXTRAIDOS
+---------------------------
+K00096
+K00140
+K00194
+K00197
+K00200
+K00202
+K00215
+K00320
+K00338
+K00384
+K00389
+K00451
+K00527
+K00672
+K00694
+K00758
+K00759
+K00762
+K00806
+K00852
+...
+
+ARCHIVOS GENERADOS
+------------------
+- luca_ko_ids.txt - Lista de 187 IDs unicos (uno por linea)
+- luca_ko_details.json - Detalles completos de cada entrada
+- luca_ko_summary.txt - Este archivo
+
+SIGUIENTE PASO
+--------------
+Ejecutar Capitulo 3: python scripts/03_download_sequences.py
+Este script usara los 187 IDs KO para descargar secuencias desde KEGG.
+
+================================================================================
+Proyecto: The Universal Biochemical Code
+Fuente: Weiss et al. (2016) Nature Microbiology
+================================================================================

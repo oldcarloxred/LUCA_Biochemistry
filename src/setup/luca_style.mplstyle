@@ -1,0 +1,68 @@
+# LUCA_Biochemistry publication style
+# Load with: plt.style.use("src/setup/luca_style.mplstyle")
+
+# ---- figure ----
+figure.figsize      : 7.0, 5.0
+figure.dpi          : 120
+savefig.dpi         : 220
+figure.facecolor    : white
+savefig.facecolor   : white
+savefig.bbox        : tight
+savefig.pad_inches  : 0.08
+
+# ---- typography ----
+font.family         : sans-serif
+font.sans-serif     : Inter, Helvetica, Arial, DejaVu Sans
+font.size           : 11
+axes.titlesize      : 13
+axes.titleweight    : bold
+axes.labelsize      : 11
+axes.labelweight    : normal
+xtick.labelsize     : 10
+ytick.labelsize     : 10
+legend.fontsize     : 10
+legend.title_fontsize : 10
+mathtext.fontset    : stix
+
+# ---- axes / spines ----
+axes.facecolor      : white
+axes.edgecolor      : 222222
+axes.linewidth      : 1.0
+axes.spines.top     : False
+axes.spines.right   : False
+axes.grid           : True
+axes.grid.axis      : both
+axes.axisbelow      : True
+axes.titlepad       : 10
+
+# ---- grid ----
+grid.color          : BBBBBB
+grid.alpha          : 0.35
+grid.linestyle      : -
+grid.linewidth      : 0.6
+
+# ---- ticks ----
+xtick.direction     : out
+ytick.direction     : out
+xtick.color         : 222222
+ytick.color         : 222222
+xtick.major.size    : 4
+ytick.major.size    : 4
+xtick.major.width   : 0.8
+ytick.major.width   : 0.8
+
+# ---- lines / markers ----
+lines.linewidth     : 1.8
+lines.markersize    : 6
+scatter.edgecolors  : black
+
+# ---- legend ----
+legend.frameon      : True
+legend.framealpha   : 0.92
+legend.edgecolor    : CCCCCC
+legend.facecolor    : white
+legend.borderpad    : 0.5
+
+# ---- color cycle (warm -> cool, colorblind-safe, narrative) ----
+# meteorite gold / prebiotic amber / LUCA red / bacterial green / archaeal teal / modern slate
+axes.prop_cycle : cycler('color', ['C9A227', 'C46A3F', 'B03A3A', '6AB04C', '2E8E92', '4B6584', '8E44AD', 'C0392B'])

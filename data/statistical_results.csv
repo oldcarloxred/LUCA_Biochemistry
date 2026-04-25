@@ -1,0 +1,21 @@
+Code,Name,LUCA_Freq_%,Space_ppb,Detected_in_Space,LUCA_Rank,Space_Rank,Rank_Difference
+A,Alanine,0.1,1700.0,Yes,1,2,1
+L,Leucine,0.1,200.0,Yes,1,6,5
+G,Glycine,0.08,3000.0,Yes,3,1,2
+V,Valine,0.08,400.0,Yes,3,4,1
+S,Serine,0.06,0.0,No,6,9,3
+E,Glutamic acid,0.06,500.0,Yes,6,3,3
+R,Arginine,0.06,0.0,No,6,9,3
+I,Isoleucine,0.06,150.0,Yes,6,7,1
+P,Proline,0.05,100.0,Yes,10,8,2
+D,Aspartic acid,0.05,300.0,Yes,10,5,5
+K,Lysine,0.05,0.0,No,10,9,1
+T,Threonine,0.05,0.0,No,10,9,1
+F,Phenylalanine,0.04,0.0,No,13,9,4
+N,Asparagine,0.03,0.0,No,15,9,6
+Q,Glutamine,0.03,0.0,No,15,9,6
+M,Methionine,0.03,0.0,No,15,9,6
+Y,Tyrosine,0.03,0.0,No,15,9,6
+H,Histidine,0.02,0.0,No,18,9,9
+C,Cysteine,0.01,0.0,No,19,9,10
+W,Tryptophan,0.01,0.0,No,19,9,10

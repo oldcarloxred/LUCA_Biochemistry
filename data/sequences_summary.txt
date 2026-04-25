@@ -1,0 +1,25 @@
+================================================================================
+RESUMEN: DESCARGA DE SECUENCIAS KEGG
+================================================================================
+
+Fecha: 2025-11-26 20:05:47
+Duracion: 32.8h
+
+ESTADISTICAS
+------------
+- KOs procesados: 187
+- KOs con errores: 0
+- Genes encontrados: 1302200
+- Secuencias descargadas: 1302200
+
+ARCHIVOS
+--------
+- Archivos FASTA: 185
+- Tamano total: 638.10 MB
+- Directorio: C:\Users\Casa\Desktop\LUCA_Universal_Code\data\sequences
+
+SIGUIENTE PASO
+--------------
+Ejecutar Capitulo 4: python scripts/04_analyze_aminoacids.py
+
+================================================================================

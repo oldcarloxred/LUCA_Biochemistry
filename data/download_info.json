@@ -1,0 +1,171 @@
+{
+  "project": "The Universal Biochemical Code",
+  "chapter": 1,
+  "description": "Download LUCA genes data from Weiss et al. (2016)",
+  "source_paper": {
+    "title": "The physiology and habitat of the last universal common ancestor",
+    "authors": "Weiss MC, Sousa FL, Mrnjavac N, Neukirchen S, Roettger M, Nelson-Sathi S, Martin WF",
+    "journal": "Nature Microbiology",
+    "year": 2016,
+    "volume": 1,
+    "article_number": 16116,
+    "doi": "10.1038/nmicrobiol.2016.116",
+    "url": "https://www.nature.com/articles/nmicrobiol2016116"
+  },
+  "download_timestamp": "2025-11-25T11:01:08.787990",
+  "files": {
+    "luca_genes_weiss_2016.xlsx": {
+      "success": true,
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnmicrobiol.2016.116/MediaObjects/41564_2016_BFnmicrobiol2016116_MOESM152_ESM.xlsx",
+      "filepath": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\luca_genes_weiss_2016.xlsx",
+      "size_bytes": 97771,
+      "md5": "73f81f5d63822e6b347a5286aca61f8e",
+      "timestamp": "2025-11-25T11:01:07.969101"
+    },
+    "luca_supplementary_info.pdf": {
+      "success": true,
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnmicrobiol.2016.116/MediaObjects/41564_2016_BFnmicrobiol2016116_MOESM151_ESM.pdf",
+      "filepath": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\luca_supplementary_info.pdf",
+      "size_bytes": 1738842,
+      "md5": "09ca45ca183b66797527d45ae3e5402a",
+      "timestamp": "2025-11-25T11:01:08.390035"
+    },
+    "luca_sam_enzymes.xlsx": {
+      "success": true,
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnmicrobiol.2016.116/MediaObjects/41564_2016_BFnmicrobiol2016116_MOESM153_ESM.xlsx",
+      "filepath": "C:\\Users\\Casa\\Desktop\\LUCA_Universal_Code\\data\\luca_sam_enzymes.xlsx",
+      "size_bytes": 33466,
+      "md5": "d747b89890c78b5c75f7077649c0ddd4",
+      "timestamp": "2025-11-25T11:01:08.597028"
+    },
+    "validation": {
+      "valid": true,
+      "num_rows": 365,
+      "num_cols": 20,
+      "columns": [
+        "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.",
+        "Unnamed: 1",
+        "Unnamed: 2",
+        "Unnamed: 3",
+        "Unnamed: 4",
+        "Unnamed: 5",
+        "Unnamed: 6",
+        "Unnamed: 7",
+        "Unnamed: 8",
+        "Unnamed: 9",
+        "Unnamed: 10",
+        "Unnamed: 11",
+        "Unnamed: 12",
+        "Unnamed: 13",
+        "Unnamed: 14",
+        "Unnamed: 15",
+        "Unnamed: 16",
+        "Unnamed: 17",
+        "Unnamed: 18",
+        "Unnamed: 19"
+      ],
+      "sample_data": {
+        "Supplementary Table 2. Functional and taxonomic characterization of the 355 protein families potentially present in LUCA using a threshold of 25% global identity.": {
+          "0": NaN,
+          "1": "Functional category",
+          "2": "Ribosome biogenesis"
+        },
+        "Unnamed: 1": {
+          "0": "Functional characterization",
+          "1": "Gene name",
+          "2": "ychF"
+        },
+        "Unnamed: 2": {
+          "0": NaN,
+          "1": "Product",
+          "2": "Ribosome-binding ATPase YchF, GTP1/OBG family"
+        },
+        "Unnamed: 3": {
+          "0": NaN,
+          "1": "cofactora",
+          "2": "(NTP)"
+        },
+        "Unnamed: 4": {
+          "0": NaN,
+          "1": "COG-ID",
+          "2": "COG0012"
+        },
+        "Unnamed: 5": {
+          "0": NaN,
+          "1": "COG category",
+          "2": "Information (J)"
+        },
+        "Unnamed: 6": {
+          "0": NaN,
+          "1": "Kegg ortology (KO)",
+          "2": "K06942"
+        },
+        "Unnamed: 7": {
+          "0": NaN,
+          "1": "PFam",
+          "2": "PF01926.19|MMR_HSR1:PF08438.6|MMR_HSR1_C:PF02824.17|TGS"
+        },
+        "Unnamed: 8": {
+          "0": NaN,
+          "1": NaN,
+          "2": NaN
+        },
+        "Unnamed: 9": {
+          "0": "Taxonomic characterization",
+          "1": "No. prokaryotic sequences",
+          "2": 1250
+        },
+        "Unnamed: 10": {
+          "0": NaN,
+          "1": "Interdomain sequence identity ",
+          "2": 25.2751862581464
+        },
+        "Unnamed: 11": {
+          "0": NaN,
+          "1": "No. archaeal sequences ",
+          "2": 141
+        },
+        "Unnamed: 12": {
+          "0": NaN,
+          "1": "No. bacterial sequences",
+          "2": 1109
+        },
+        "Unnamed: 13": {
+          "0": NaN,
+          "1": "Normalized archaea-bacteria ratiob",
+          "2": 1.75246625304496
+        },
+        "Unnamed: 14": {
+          "0": NaN,
+          "1": "No. prokaryotic groups",
+          "2": 36
+        },
+        "Unnamed: 15": {
+          "0": NaN,
+          "1": "No. archaeal groups",
+          "2": 13
+        },
+        "Unnamed: 16": {
+          "0": NaN,
+          "1": "No. bacterial groups",
+          "2": 23
+        },
+        "Unnamed: 17": {
+          "0": NaN,
+          "1": "Group distribution ",
+          "2": "13:23"
+        },
+        "Unnamed: 18": {
+          "0": NaN,
+          "1": "Archaeal groupsc",
+          "2": "DE, MO, MS, MB, HA, TL, AR, OA, TC, TP, MC, MM, SU"
+        },
+        "Unnamed: 19": {
+          "0": NaN,
+          "1": "Bacterial groupsd",
+          "2": "AC, CY, BP, TE, CB, AT, OB, NE, FU, EP, BI, DT, DP, AP, PL, GP, CH, AQ, CF, TT, BA, SP, CL"
+        }
+      }
+    }
+  }
+}
